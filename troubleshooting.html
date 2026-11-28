@@ -6,7 +6,7 @@
   <link rel="canonical" href="https://mimusic.net/troubleshooting.html" /> 
   <title>Troubleshooting Mi Music App | Fix Playback & Bugs</title>
   <meta name="description" content="Comprehensive guide to fixing common Mi Music app problems. Resolve issues with local music not showing, background playback stopping, and app crashes.">
-  <link rel="icon" type="image/png" href="https://via.placeholder.com/32x32/4f46e5/ffffff?text=M">
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
   <style>
     /* Global Variables & Base */
     :root {
@@ -23,7 +23,7 @@
     .header-nav { width: 100%; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 1000; }
     .nav-inner { max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
     
-    /* استایل لوگو تایپ مدرن همراه با موج صوتی متحرک CSS */
+    /* Modern Logotype with Animated CSS Sound Wave */
     .brand-logotype {
       display: inline-flex;
       align-items: center;
@@ -95,6 +95,8 @@
 
     /* Content Area */
     .content-container { max-width: 800px; margin: 40px auto 80px; padding: 0 24px; }
+    .content-container a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; transition: 0.2s; }
+    .content-container a:hover { color: var(--accent-hover); }
     
     /* Issue Cards */
     .issue-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 30px; margin-bottom: 30px; box-shadow: var(--shadow-sm); }
@@ -144,6 +146,7 @@
         <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
       </a>
       <nav class="nav-links">
+        <a href="/blog/" class="nav-link">Blog</a>
         <a href="/about.html" class="nav-link">App Features</a>
         <a href="/install.html" class="nav-link">Installation</a>
         <a href="/troubleshooting.html" class="nav-link" style="color: var(--accent); font-weight: 700;">Troubleshooting</a>
@@ -162,7 +165,7 @@
   <main class="content-container">
     
     <div class="info-box">
-      <strong>Before you begin:</strong> Many app glitches can be solved simply by restarting your smartphone. Please try a quick reboot before attempting the more advanced fixes below.
+      <strong>Before you begin:</strong> If you are wondering why your <a href="/">Mi Music app</a> is not playing properly, many temporary glitches can be solved simply by restarting your smartphone. Please try a quick reboot before attempting the advanced fixes below.
     </div>
 
     <!-- Issue 1 -->
@@ -196,7 +199,7 @@
       <div class="solution-box">
         <h3>✅ How to Fix It:</h3>
         <ol>
-          <li>Go to your phone's main <strong>Settings > Apps > Manage Apps</strong>.</li>
+          <li>Go to your phone's main <strong>Settings &gt; Apps &gt; Manage Apps</strong>.</li>
           <li>Search for "Music" or "Mi Music" and tap on it.</li>
           <li>Tap on <strong>Clear Data</strong> at the bottom.</li>
           <li>Select <strong>Clear Cache</strong> (Do not select Clear All Data, as it might reset your custom playlists).</li>
@@ -216,10 +219,28 @@
       <div class="solution-box">
         <h3>✅ How to Fix It:</h3>
         <ol>
-          <li>Go to your phone's main <strong>Settings > Battery</strong>.</li>
+          <li>Go to your phone's main <strong>Settings &gt; Battery</strong>.</li>
           <li>Find the battery optimization or background activity settings for individual apps.</li>
           <li>Locate the Music app in the list.</li>
           <li>Change its background setting to <strong>No Restrictions</strong>. MIUI's aggressive battery saver often kills background audio to save power.</li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- Issue 4 -->
+    <div class="issue-card">
+      <div class="issue-header">
+        <div class="issue-icon">🔊</div>
+        <h2>Muffled Sound, Low Volume, or Bluetooth Delay</h2>
+      </div>
+      <p>Songs play without crashing, but the output sounds muffled through your phone speakers, spoken podcasts are hard to hear, or Bluetooth earbuds feel out of sync.</p>
+      
+      <div class="solution-box">
+        <h3>✅ How to Fix It:</h3>
+        <ol>
+          <li>If your speaker sounds muffled after dust or moisture exposure, run our browser-based <a href="/speaker-cleaner/">speaker cleaner</a> to eject trapped particles using safe sound pulses.</li>
+          <li>For wireless headphones experiencing lag, benchmark your exact delay in milliseconds with our <a href="/audio-latency/">audio latency test</a> before switching Bluetooth codecs.</li>
+          <li>If a recorded lecture or podcast sounds quiet or muddy, enhance <a href="/vocal-clarity/">vocal clarity</a> directly in your browser to make dialogue louder without distortion.</li>
         </ol>
       </div>
     </div>
@@ -252,7 +273,7 @@
         <span>▼</span>
       </button>
       <div class="faq-answer">
-        If a specific track refuses to play but others work fine, the file might be corrupted. Try uploading that specific file to our free <a href="/tools.html" style="color: var(--accent); text-decoration: none;">Audio Tools</a> (like the Volume Booster) to see if the browser engine can decode it. If it fails there too, the file is broken.
+        If a specific track refuses to play but others work fine, the file might be corrupted. Try loading that track into our free <a href="/volume-booster/">volume booster online</a> or any of our browser <a href="/tools.html">Audio Tools</a> to see if the web audio engine can decode it. If it fails there too, the file is broken.
       </div>
     </div>
 
@@ -269,7 +290,7 @@
           <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
         </a>
         <p style="margin-bottom: 16px; line-height: 1.6;">Your independent guide to mobile audio playback and a suite of privacy-first, browser-based DSP utilities.</p>
-        <p style="font-weight: 600; color: var(--text-dark);">Contact: info@mimusic.net</p>
+        <p style="font-weight: 600; color: var(--text-dark);">Contact: sobl5910@gmail.com</p>
       </div>
       <div class="footer-col">
         <h5>Popular Tools</h5>
@@ -292,6 +313,7 @@
       <div class="footer-col">
         <h5>Resources</h5>
         <ul>
+          <li><a href="/blog/">Blog Articles</a></li>
           <li><a href="/about.html">About Mi Music</a></li>
           <li><a href="/install.html">Installation Guide</a></li>
           <li><a href="/troubleshooting.html" style="color: var(--accent);">Troubleshooting</a></li>
