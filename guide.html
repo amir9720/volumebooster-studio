@@ -6,7 +6,7 @@
   <link rel="canonical" href="https://mimusic.net/guide" /> 
   <title>Platform User Guide & Help Center | MiMusic.net</title>
   <meta name="description" content="Learn how to use MiMusic web tools. Official user guide for our browser-based audio utilities, privacy policies, and troubleshooting tips.">
-  <link rel="icon" type="image/png" href="https://via.placeholder.com/32x32/4f46e5/ffffff?text=M">
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
   <style>
     :root {
       /* MiMusic Clean Light Theme */
@@ -33,7 +33,7 @@
     .header-nav { width: 100%; border-bottom: 1px solid var(--border); background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(8px); position: sticky; top: 0; z-index: 100; }
     .nav-inner { max-width: 1000px; margin: 0 auto; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; }
     
-    /* استایل لوگو تایپ مدرن همراه با موج صوتی متحرک CSS */
+    /* Modern Logotype with Animated CSS Sound Wave */
     .brand-logotype {
       display: inline-flex;
       align-items: center;
@@ -121,6 +121,8 @@
     .article-section p { margin-bottom: 16px; font-size: 1rem; color: var(--text); }
     .article-section ul { padding-left: 20px; margin-bottom: 16px; }
     .article-section li { margin-bottom: 8px; font-size: 1rem; }
+    .article-section a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; transition: 0.2s; }
+    .article-section a:hover { color: var(--accent-hover); }
 
     .info-box { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 24px 0; font-size: 0.95rem; color: #1e3a8a; }
     .warning-box { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 24px 0; font-size: 0.95rem; color: #92400e; }
@@ -162,7 +164,7 @@
 
       <section class="article-section" id="welcome">
         <h2>👋 Welcome to the Web Studio</h2>
-        <p>MiMusic.net is a comprehensive <strong>browser-based web application</strong> designed to provide studio-grade digital signal processing (DSP) without the need to install any mobile apps or desktop software. Whether you are using an Android smartphone, an iPhone, or a desktop computer, our suite of 12 tools is accessible directly through your web browser.</p>
+        <p>Alongside our resources for the <a href="/">Mi Music app</a>, MiMusic.net is a comprehensive <strong>browser-based web application</strong> designed to provide studio-grade digital signal processing (DSP) without the need to install any mobile apps or desktop software. Whether you are using an Android smartphone, an iPhone, or a desktop computer, our suite of 18 tools is accessible directly through your web browser.</p>
         <p>Our platform focuses on utility and speed. Instead of relying on slow cloud servers, we bring the power of an audio editing studio directly into your active browser tab.</p>
       </section>
 
@@ -172,7 +174,7 @@
         <p>Our website utilizes the <strong>HTML5 Web Audio API</strong>. When you select an audio or video file on our site:</p>
         <ul>
           <li>The file is loaded securely into your device's temporary memory (RAM).</li>
-          <li>Your local CPU performs the mathematical calculations (like volume boosting, pitch shifting, or spatial panning).</li>
+          <li>Your local CPU performs the mathematical calculations (such as our <a href="/volume-booster/">audio volume booster</a>, pitch shifting, or <a href="/8d-audio/">spatial audio online</a> panning).</li>
           <li>The resulting audio is synthesized directly on your device, allowing you to instantly export it.</li>
         </ul>
         <div class="info-box">
@@ -183,12 +185,12 @@
       <section class="article-section" id="privacy">
         <h2>🔒 Privacy & Data Security</h2>
         <p>Data security is a fundamental design principle of the MiMusic web studio. Because our tools operate 100% client-side (inside your browser), <strong>your files are never uploaded, stored, or analyzed by our servers.</strong></p>
-        <p>If you are using our Vocal Clarity tool to edit a private business lecture, or our Voice Changer to record a personal voice memo, you can do so with the absolute guarantee that no third party will ever have access to your raw media. The moment you close the browser tab, the audio data is wiped from memory.</p>
+        <p>If you are using our <a href="/vocal-clarity/">vocal clarity</a> tool to make dialogue louder without distortion in a private business lecture, or our Voice Changer to record a personal voice memo, you can do so with the absolute guarantee that no third party will ever have access to your raw media. The moment you close the browser tab, the audio data is wiped from memory.</p>
       </section>
 
       <section class="article-section" id="troubleshooting">
         <h2>🛠️ Web Troubleshooting</h2>
-        <p>If you encounter issues while using the platform, it is usually related to browser limitations. Here are the most common issues and how to fix them:</p>
+        <p>If you encounter issues while using the platform, it is usually related to browser limitations. For mobile player errors or a step-by-step <a href="/troubleshooting">music app fix</a>, check our dedicated troubleshooting guide. Here are the most common web tool issues and how to fix them:</p>
 
         <h3>1. "Browser Out of Memory / Page Crash"</h3>
         <p>Since we process files locally, loading massive video files (e.g., a 2GB 4K video) into a mobile browser might exceed your phone's available RAM, causing the browser tab to crash.</p>
