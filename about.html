@@ -6,13 +6,14 @@
   <link rel="canonical" href="https://mimusic.net/about.html" /> 
   <title>About Us | Mi Music - Free Web Audio Utilities</title>
   <meta name="description" content="Learn about Mi Music and our mission to provide high-quality, privacy-first, browser-based digital audio tools without requiring downloads.">
-  <link rel="icon" type="image/png" href="https://via.placeholder.com/32x32/4f46e5/ffffff?text=M">
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
   <style>
     :root {
       --bg-gradient: radial-gradient(circle at 15% 15%, #e0e7ff 0%, #f8fafc 45%, #dbeafe 85%, #eff6ff 100%);
       --surface-glass: rgba(255, 255, 255, 0.75);
       --glass-border: rgba(255, 255, 255, 0.85);
       --accent: #4f46e5;
+      --accent-hover: #4338ca;
       --accent-gradient: linear-gradient(135deg, #4f46e5 0%, #6366f1 50%, #3b82f6 100%);
       --text-dark: #0f172a;
       --text-main: #334155;
@@ -23,7 +24,7 @@
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.8; min-height: 100vh; }
 
-    /* هدر ناوبری شیشه‌ای */
+    /* Glass Navigation Header */
     .header-nav { 
       width: 100%; 
       background: rgba(255, 255, 255, 0.75); 
@@ -36,7 +37,7 @@
     }
     .nav-inner { max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
     
-    /* استایل لوگو تایپ مدرن همراه با موج صوتی متحرک CSS */
+    /* Modern Logotype with Animated CSS Sound Wave */
     .brand-logotype {
       display: inline-flex;
       align-items: center;
@@ -115,6 +116,8 @@
     h1 { font-size: 2.5rem; font-weight: 900; color: var(--text-dark); margin-bottom: 20px; letter-spacing: -0.02em; }
     h2 { font-size: 1.5rem; font-weight: 800; color: var(--text-dark); margin: 30px 0 12px; }
     p { font-size: 1.05rem; line-height: 1.85; margin-bottom: 16px; }
+    .glass-card p a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; transition: 0.2s; }
+    .glass-card p a:hover { color: var(--accent-hover); }
 
     .contact-badge {
       background: rgba(79, 70, 229, 0.08);
@@ -130,7 +133,7 @@
     }
     .contact-badge a { color: var(--accent); text-decoration: none; font-weight: 800; }
 
-    /* فوتر کریستالی */
+    /* Crystal Footer */
     footer { 
       border-top: 1px solid var(--glass-border); 
       background: rgba(255, 255, 255, 0.75); 
@@ -160,7 +163,7 @@
 </head>
 <body>
 
-  <!-- هدر شیشه‌ای با لوگوتایپ متحرک -->
+  <!-- Glass Header with Animated Logotype -->
   <header class="header-nav">
     <div class="nav-inner">
       <a href="/" class="brand-logotype">
@@ -182,25 +185,25 @@
   <main class="main-container">
     <div class="glass-card">
       <h1>About Mi Music</h1>
-      <p>Welcome to <strong>MiMusic.net</strong>, your premier online destination for client-side digital signal processing (DSP) utilities and comprehensive mobile audio guides. Our mission is to make advanced audio processing accessible to everyone directly through the browser, without mandatory app downloads or subscriptions.</p>
+      <p>Welcome to <strong>MiMusic.net</strong>, your premier online destination for client-side digital signal processing (DSP) utilities and comprehensive guides for the <a href="/">Mi Music player</a>. Our mission is to make advanced audio processing accessible to everyone directly through the browser, without mandatory app downloads or subscriptions.</p>
 
       <h2>Our Core Mission</h2>
-      <p>Traditional audio modification often requires heavy software installations, costly licenses, or cloud converters that upload your personal media to third-party servers. We created Mi Music to revolutionize that workflow: harnessing the powerful Web Audio API to process all audio calculations directly inside your device's memory (RAM), ensuring zero bandwidth waste and uncompromising privacy.</p>
+      <p>Traditional audio modification often requires heavy software installations, costly licenses, or cloud converters that upload your personal media to third-party servers. We created Mi Music to revolutionize that workflow: harnessing the powerful Web Audio API to process all audio calculations directly inside your device's memory (RAM), ensuring zero bandwidth waste and uncompromising privacy. Whether you need to boost <a href="/vocal-clarity/">vocal clarity</a> in recorded dialogue or run a quick <a href="/audio-latency/">audio latency test</a> for your wireless earbuds, everything runs instantaneously in your browser.</p>
 
       <h2>Privacy-First Audio DSP</h2>
-      <p>Whether you are cleaning water from phone speaker grilles, converting videos to MP3, transforming vocal pitch, or measuring room noise, your data remains 100% on your device. We do not store, listen to, or log your personal media files.</p>
+      <p>Whether you are ejecting water from phone grilles with our <a href="/speaker-cleaner/">speaker cleaner</a>, converting videos to MP3, adjusting <a href="/pitch-shifter/">MP3 pitch</a> online, or running a quick <a href="/decibel-meter/">sound decibel test</a> to measure room noise, your data remains 100% on your device. We do not store, listen to, or log your personal media files.</p>
 
       <h2>Get in Touch</h2>
       <p>Have questions, suggestions, or feedback regarding our platform or tools? We would love to hear from you.</p>
       
       <div class="contact-badge">
         <span>📧 Official Contact:</span>
-        <a href="mailto:info@mimusic.net">info@mimusic.net</a>
+        <a href="mailto:sobl5910@gmail.com">sobl5910@gmail.com</a>
       </div>
     </div>
   </main>
 
-  <!-- فوتر شیشه‌ای با لوگوتایپ متحرک -->
+  <!-- Crystal Footer with Animated Logotype -->
   <footer>
     <div class="footer-grid">
       <div class="footer-col">
@@ -211,7 +214,7 @@
           <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
         </a>
         <p style="margin-bottom: 16px; line-height: 1.6;">Your independent educational guide to mobile audio playback and a suite of privacy-first, browser-based DSP utilities.</p>
-        <p style="font-weight: 600; color: var(--text-dark);">Contact: info@mimusic.net</p>
+        <p style="font-weight: 600; color: var(--text-dark);">Contact: sobl5910@gmail.com</p>
       </div>
       <div class="footer-col">
         <h5>Popular Tools</h5>
@@ -235,6 +238,7 @@
         <h5>Explore & Legal</h5>
         <ul>
           <li><a href="/blog/">Blog Articles</a></li>
+          <li><a href="/guide">User Guide</a></li>
           <li><a href="/privacy.html">Privacy Policy</a></li>
           <li><a href="/terms.html">Terms of Service</a></li>
           <li><a href="/contact.html">Contact Us</a></li>
