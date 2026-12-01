@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Canonical, Title, Keywords & Meta Description -->
+  <link rel="canonical" href="https://mimusic.net/blog/hearing-frequency-test-by-age" /> 
+  <title>What Frequencies Should You Hear? How an Online Hearing Frequency Test Works</title>
+  <meta name="keywords" content="hearing frequency test, sound frequency test, frequency hearing test, hearing range by age chart, online hearing test hz, high frequency hearing test, 20hz to 20000hz sound test, check ear frequency range">
+  <meta name="description" content="What frequencies can your ears still hear? Learn how an online hearing frequency test works, check the typical hearing range by age chart in Hertz, and test safely in your browser.">
+
+  <link rel="icon" type="image/jpeg" href="/logo.jpg">
+  
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; background-color: #f2f4f7; color: #333; line-height: 1.6; }
+    a { text-decoration: none; color: #333; }
+    a:hover { color: #4f46e5; }
+    img { max-width: 100%; height: auto; display: block; border-radius: 8px; }
+    
+    .top-bar { background-color: #4f46e5; color: white; padding: 8px 20px; font-size: 13px; display: flex; gap: 15px; }
+    .top-bar a { color: white; }
+
+    .site-header { background: #fff; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eaeaea; }
+    
+    /* Modern Logotype with Animated CSS Sound Wave */
+    .brand-logotype {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      padding: 6px 0;
+    }
+    .brand-logotype:hover {
+      transform: translateY(-2px);
+    }
+    .logo-wave {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 3px;
+      margin-right: 10px;
+      height: 24px;
+    }
+    .logo-wave span {
+      display: block;
+      width: 5px;
+      border-radius: 6px;
+      background: linear-gradient(to top, #4f46e5, #3b82f6);
+      transition: height 0.3s ease;
+      box-shadow: 0 2px 6px rgba(79, 70, 229, 0.3);
+    }
+    .logo-wave span:nth-child(1) { height: 12px; }
+    .logo-wave span:nth-child(2) { height: 24px; }
+    .logo-wave span:nth-child(3) { height: 16px; }
+    
+    .brand-logotype:hover .logo-wave span:nth-child(1) { height: 22px; }
+    .brand-logotype:hover .logo-wave span:nth-child(2) { height: 14px; }
+    .brand-logotype:hover .logo-wave span:nth-child(3) { height: 24px; }
+
+    .brand-logotype .text-mi {
+      font-size: 30px;
+      font-weight: 900;
+      text-transform: uppercase;
+      background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -1px;
+      filter: drop-shadow(0 2px 4px rgba(79, 70, 229, 0.15));
+    }
+    .brand-logotype .text-music {
+      font-size: 28px;
+      font-weight: 800;
+      color: #0f172a; 
+      letter-spacing: -0.5px;
+      margin-left: 2px;
+    }
+    .brand-logotype .text-dot {
+      font-size: 16px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-left: 3px;
+    }
+    
+    .main-nav { display: flex; gap: 20px; font-weight: 600; font-size: 15px; align-items: center; }
+
+    .container { max-width: 1140px; margin: 30px auto; display: flex; gap: 30px; padding: 0 15px; }
+    .main-content { flex: 1; background: #fff; padding: 40px; border: 1px solid #e0e0e0; border-radius: 8px; }
+    
+    .breadcrumbs { font-size: 13px; color: #777; margin-bottom: 20px; }
+    .post-title { font-size: 36px; line-height: 1.25; margin: 0 0 20px 0; color: #111; font-weight: 800; }
+    
+    .post-meta { display: flex; align-items: center; gap: 15px; font-size: 14px; color: #666; margin-bottom: 25px; border-bottom: 1px solid #eaeaea; padding-bottom: 20px; }
+    .post-meta img { width: 40px; height: 40px; border-radius: 50%; }
+    .category-badge { background: #4f46e5; color: #fff; padding: 4px 12px; border-radius: 4px; font-weight: bold; margin-left: auto; font-size: 12px; letter-spacing: 0.5px; }
+
+    .social-share { display: flex; align-items: center; gap: 10px; margin-bottom: 30px; }
+    .share-label { font-weight: bold; font-size: 14px; display: flex; align-items: center; gap: 5px; }
+    .share-btn { width: 35px; height: 35px; display: flex; justify-content: center; align-items: center; color: white; font-weight: bold; font-size: 18px; border-radius: 4px; background: #000000; }
+
+    .entry-content { font-size: 18px; line-height: 1.8; color: #374151; }
+    .entry-content h2 { font-size: 26px; color: #111; margin-top: 40px; margin-bottom: 15px; border-bottom: 2px solid #f3f4f6; padding-bottom: 10px; }
+    .entry-content h3 { font-size: 22px; color: #222; margin-top: 30px; margin-bottom: 12px; }
+    .entry-content p { margin-bottom: 22px; }
+    .entry-content ul, .entry-content ol { margin-bottom: 22px; padding-left: 25px; }
+    .entry-content li { margin-bottom: 12px; }
+    .entry-content a { color: #4f46e5; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; transition: 0.2s; }
+    .entry-content a:hover { color: #4338ca; }
+
+    .table-wrap { overflow-x: auto; margin: 28px 0; }
+    .data-table { width: 100%; border-collapse: collapse; font-size: 16px; background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; overflow: hidden; }
+    .data-table th { background: #f8fafc; color: #111; font-weight: 700; text-align: left; padding: 14px 16px; border-bottom: 2px solid #e5e7eb; }
+    .data-table td { padding: 13px 16px; border-bottom: 1px solid #f1f5f9; color: #374151; }
+    .data-table tr:last-child td { border-bottom: none; }
+    
+    .faq-box { background: #f8fafc; border-left: 4px solid #4f46e5; padding: 20px; margin: 30px 0; border-radius: 0 8px 8px 0; }
+    .faq-box h4 { margin: 0 0 10px 0; font-size: 18px; color: #1e293b; }
+    .faq-box p { margin: 0; font-size: 16px; color: #475569; }
+
+    .author-box { display: flex; gap: 20px; padding: 30px; background: #f9fafb; border: 1px solid #eaeaea; margin-top: 60px; border-radius: 8px; }
+    .author-box img { width: 90px; height: 90px; border-radius: 50%; }
+    .author-info h4 { margin: 0 0 10px 0; font-size: 20px; color: #111; }
+    .author-info p { margin: 0; font-size: 16px; color: #4b5563; line-height: 1.6; }
+
+    .related-posts { margin-top: 60px; }
+    .related-posts h3 { font-size: 22px; border-bottom: 2px solid #eaeaea; padding-bottom: 10px; margin-bottom: 25px; }
+    .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
+    .related-item { border: 1px solid #eaeaea; padding-bottom: 15px; border-radius: 8px; overflow: hidden; transition: 0.2s; }
+    .related-item:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .related-item img { width: 100%; height: 160px; object-fit: cover; margin-bottom: 15px; border-radius: 0; }
+    .related-item h4 { font-size: 16px; margin: 0 15px; line-height: 1.5; }
+
+    .comments-area { margin-top: 60px; }
+    .comments-area h3 { font-size: 22px; border-bottom: 2px solid #eaeaea; padding-bottom: 10px; margin-bottom: 25px; }
+
+    .sidebar { width: 340px; flex-shrink: 0; }
+    .widget { background: #fff; padding: 30px; margin-bottom: 30px; border: 1px solid #e0e0e0; border-radius: 8px; }
+    .widget-title { font-size: 18px; border-bottom: 2px solid #eaeaea; padding-bottom: 12px; margin-bottom: 25px; font-weight: 700; }
+    .recent-post-item { display: flex; gap: 15px; margin-bottom: 20px; align-items: flex-start; }
+    .recent-post-item img { width: 80px; height: 80px; object-fit: cover; border-radius: 6px; }
+    .recent-post-item h4 { margin: 0; font-size: 15px; line-height: 1.4; color: #333; }
+
+    @media (max-width: 800px) {
+      .container { flex-direction: column; padding: 10px; margin: 10px auto; }
+      .sidebar { width: 100%; }
+      .main-content { padding: 20px; }
+      .main-nav { display: none; }
+      .post-title { font-size: 28px; }
+      .related-grid { grid-template-columns: 1fr; }
+      .author-box { flex-direction: column; align-items: center; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <a href="/about">About</a>
+    <a href="mailto:info@mimusic.net">Contact Us</a>
+    <a href="/privacy">Privacy Policy</a>
+  </div>
+
+  <header class="site-header">
+    <a href="/" class="brand-logotype">
+      <div class="logo-wave">
+        <span></span><span></span><span></span>
+      </div>
+      <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
+    </a>
+    <nav class="main-nav">
+      <a href="/">Home</a>
+      <a href="/blog/">Guides</a>
+      <a href="/#tools">Audio Tools</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <main class="main-content">
+      <div class="breadcrumbs"><a href="/">Home</a> &raquo; <a href="/blog/">Guides</a> &raquo; Acoustic Diagnostics</div>
+
+      <h1 class="post-title">What Frequencies Should You Hear? How an Online Hearing Frequency Test Works</h1>
+      
+      <div class="post-meta">
+        <img src="/logo.jpg" alt="Mi Music Author">
+        <span>By <strong>Mi Music Team</strong></span>
+        <span>- Last updated Dec 1, 2026</span>
+        <span class="category-badge">ACOUSTICS</span>
+      </div>
+
+      <div class="social-share">
+        <div class="share-label"><span>🔗 Share:</span></div>
+        <a href="https://twitter.com/intent/tweet?url=https://mimusic.net/blog/hearing-frequency-test-by-age&text=What+Frequencies+Should+You+Hear" target="_blank" class="share-btn tw" title="Share on X">𝕏</a>
+      </div>
+
+      <img src="hearing-frequency-test-headphones.jpg" alt="Wired over-ear headphones plugged into a smartphone on a wooden study desk ready for a hearing frequency test" style="width: 100%; margin-bottom: 30px;">
+
+      <article class="entry-content">
+        <p>Have you ever wondered how high your ears can still hear—or why teenagers can hear a sharp, mosquito-like buzz that adults in the same room completely miss? Running a quick <strong>hearing frequency test</strong> in your browser is one of the easiest ways to explore the upper and lower limits of human pitch perception as well as the frequency response of your headphones.</p>
+        
+        <p>Human ears do not hear every sound wave equally across our lifetime. Inside the inner ear (the cochlea), thousands of microscopic sensory hair cells respond to different pitches measured in <strong>Hertz (Hz)</strong>. Over decades of everyday noise exposure, the cells responsible for the highest frequencies naturally wear down first—a gradual process known as presbycusis.</p>
+
+        <h2>Understanding the Human Hearing Range (20 Hz to 20,000 Hz)</h2>
+        <p>On paper, a young, healthy human ear can detect acoustic vibrations from <strong>20 Hz</strong> (deep sub-bass rumble) all the way up to <strong>20,000 Hz (20 kHz)</strong> (piercing high treble). However, almost nobody keeps that full 20 kHz ceiling into adulthood.</p>
+        <p>When you run a browser-based <a href="/hearing-test/">sound frequency test</a>, pure sine-wave oscillators sweep upward step by step so you can identify the exact point where the tone fades into silence. Here is what typical high-frequency thresholds look like across different age groups:</p>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Typical Age Group</th>
+                <th>Common Upper Limit (Hz)</th>
+                <th>What It Means in Everyday Audio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Under 20 Years</strong></td>
+                <td>17,000 Hz – 20,000 Hz</td>
+                <td>Can still hear ultra-high electronic whines, dog whistles, and extreme cymbal "air."</td>
+              </tr>
+              <tr>
+                <td><strong>20 – 30 Years</strong></td>
+                <td>15,000 Hz – 17,000 Hz</td>
+                <td>Full musical clarity and crisp speech consonants; ultra-high electronic hums begin fading.</td>
+              </tr>
+              <tr>
+                <td><strong>30 – 45 Years</strong></td>
+                <td>13,000 Hz – 15,000 Hz</td>
+                <td>Normal adult range; music still sounds rich because most instruments peak well below 12 kHz.</td>
+              </tr>
+              <tr>
+                <td><strong>45 – 60 Years</strong></td>
+                <td>10,000 Hz – 12,000 Hz</td>
+                <td>Everyday conversation remains clear, though faint sparkle in hi-hats softens slightly.</td>
+              </tr>
+              <tr>
+                <td><strong>Over 60 Years</strong></td>
+                <td>8,000 Hz – 10,000 Hz</td>
+                <td>Core speech band (300 Hz – 4,000 Hz) is still covered, though noisy rooms may require focus.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p><em>Important note:</em> An online <strong>frequency hearing test</strong> is an educational and audio-equipment reference tool, not a clinical medical diagnosis. Because headphone drivers, room noise, and volume settings vary widely, always consult a licensed audiologist for an official audiogram if you suspect hearing loss or ringing in your ears.</p>
+
+        <img src="quiet-room-earbuds-hearing-check.jpg" alt="Coiled white wired earphones next to a smartphone and ceramic cup on a wooden desk in a quiet room" style="width: 100%; margin: 30px 0;">
+
+        <h2>How to Take a Sound Frequency Test Accurately at Home</h2>
+        <p>Many people panic during an online sweep simply because their phone speaker or budget Bluetooth codec rolls off high frequencies before their ears do. For a reliable home check on <a href="/">Mi Music</a>, follow these five practical steps:</p>
+        <ol>
+          <li><strong>Check Ambient Room Noise First:</strong> Even a quiet fan or street hum can mask subtle high tones. Measure your room quickly with our <a href="/decibel-meter/">decibel meter online</a> and aim for a calm environment below 35–40 dB.</li>
+          <li><strong>Use Wired Headphones When Possible:</strong> Standard Bluetooth codecs like SBC aggressively compress and cut frequencies above 14–16 kHz. Direct 3.5mm or USB-C headphones reproduce high sine waves far more cleanly.</li>
+          <li><strong>Verify Left and Right Balance:</strong> Before testing frequencies, run a 10-second check with our <a href="/stereo-test/">left-right stereo test</a> to make sure both headphone drivers are functioning at equal volume.</li>
+          <li><strong>Set Volume to a Safe, Moderate Level (30%–50%):</strong> Never crank your volume to 100% during a <strong>hearing frequency test</strong>. Pure sine waves carry concentrated energy that can feel harsh and fatiguing at high loudness.</li>
+          <li><strong>Run the Frequency Sweep:</strong> Open the free <a href="/hearing-test/">hearing frequency test</a> tool, start from a comfortable midrange tone like 1,000 Hz, and gradually sweep upward to note the highest pitch you hear clearly.</li>
+        </ol>
+
+        <h2>Why Your Headphones Might Be Hiding Frequencies</h2>
+        <p>If your test suddenly cuts off at 14,000 Hz or 15,000 Hz, do not assume your ears stopped there. Smartphone speakers are physically tiny and struggle to project clean tones below 150 Hz or above 14 kHz. Similarly, older wireless earbuds compress treble heavily to save bandwidth. Testing the exact same sweep with a wired over-ear headset often reveals an extra 2,000 to 3,000 Hz instantly.</p>
+        <p>Browser audio engines can also help you explore lower frequencies safely: while pure high-frequency sweeps test your treble ceiling, gentle low-frequency stereo offsets are used in our <a href="/binaural-waves/">binaural waves</a> generator for focus and relaxation sessions.</p>
+
+        <div class="faq-box">
+          <h4>FAQ: Can an online frequency hearing test damage my ears?</h4>
+          <p>Not when used at a normal, comfortable listening volume. The only risk comes from turning your device up to maximum volume trying to force yourself to hear a silent 18 kHz or 19 kHz tone—even if you cannot hear an ultra-high tone, loud acoustic pressure can still stress your inner ear. Always keep your volume at a safe midrange level.</p>
+        </div>
+
+        <div class="faq-box">
+          <h4>FAQ: Why can I hear different upper frequencies in my left and right ears?</h4>
+          <p>Minor differences between your left and right ear are common due to earwax buildup, temporary sinus congestion, or uneven noise exposure (such as sitting next to an open car window or a loud speaker on one side). Try flipping your headphones backward (left cup on right ear) to confirm whether the difference comes from the headphone driver or your ear.</p>
+        </div>
+
+      </article>
+
+      <div class="author-box">
+        <img src="/logo.jpg" alt="Avatar">
+        <div class="author-info">
+          <h4>Mi Music Engineering</h4>
+          <p>Hello, we are the engineering team at Mi Music. We aim to explain everything about audio processing, acoustic tricks, and hardware maintenance. You are welcome to ask us any questions in the comments below.</p>
+        </div>
+      </div>
+
+      <div class="related-posts">
+        <h3>Related Educational Guides</h3>
+        <div class="related-grid">
+          <div class="related-item">
+            <a href="audio-latency-test-guide">
+              <img src="audio-latency-test-setup.jpg" alt="Audio Latency Test Setup">
+            </a>
+            <h4><a href="audio-latency-test-guide">How Do You Run an Audio Latency Test? Measuring Sound Delay in Milliseconds</a></h4>
+          </div>
+          <div class="related-item">
+            <a href="how-voice-transformers-work">
+              <img src="voice-transformer-microphone-desk.jpg" alt="Voice Transformer Microphone Desk">
+            </a>
+            <h4><a href="how-voice-transformers-work">How Does an Online Voice Transformer Work? Pitch vs. Formant Shifting Explained</a></h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="comments-area">
+        <h3>Leave A Reply</h3>
+        <script src="https://giscus.app/client.js"
+                data-repo="amir9720/volumebooster-studio"
+                data-repo-id="R_kgDOU-wnMg"
+                data-category="General"
+                data-category-id="DIC_kwDOU-wnMs4DKdBS"
+                data-mapping="pathname"
+                data-strict="0"
+                data-reactions-enabled="1"
+                data-emit-metadata="0"
+                data-input-position="bottom"
+                data-theme="light"
+                data-lang="en"
+                crossorigin="anonymous"
+                async>
+        </script>
+      </div>
+
+    </main>
+
+    <aside class="sidebar">
+      <div class="widget">
+        <h3 class="widget-title">Latest Guides</h3>
+        
+        <div class="recent-post-item">
+          <a href="how-voice-transformers-work">
+            <img src="voice-transformer-microphone-desk.jpg" alt="Voice Transformer Guide">
+          </a>
+          <h4><a href="how-voice-transformers-work">How Does an Online Voice Transformer Work?</a></h4>
+        </div>
+        
+        <div class="recent-post-item">
+          <a href="audio-latency-test-guide">
+            <img src="audio-latency-test-setup.jpg" alt="Audio Latency Test">
+          </a>
+          <h4><a href="audio-latency-test-guide">How Do You Run an Audio Latency Test? Measuring Sound Delay</a></h4>
+        </div>
+        
+        <div class="recent-post-item">
+          <a href="safe-volume-amplification-without-distortion">
+            <img src="volume-amplification-clipping-waveform.jpg" alt="Volume Clipping">
+          </a>
+          <h4><a href="safe-volume-amplification-without-distortion">How to Boost Audio Volume Without Harsh Clipping or Distortion</a></h4>
+        </div>
+
+      </div>
+    </aside>
+
+  </div>
+</body>
+</html>
