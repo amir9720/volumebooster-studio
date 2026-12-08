@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Canonical, Title, Keywords & Meta Description -->
+  <link rel="canonical" href="https://mimusic.net/blog/subwoofer-test-tones-guide" /> 
+  <title>How to Test a Subwoofer at Home: Best Subwoofer Test Tones (20Hz–100Hz)</title>
+  <meta name="keywords" content="subwoofer test, subwoofer test tones, how to test a subwoofer, bass subwoofer test, bass test for subwoofer, subwoofer test frequency, subwoofer crawl test, best subwoofer test songs, how to test if a subwoofer is blown, subwoofer polarity test, subwoofer test 20hz 30hz 40hz 60hz">
+  <meta name="description" content="Learn how to test a subwoofer at home using pure 20Hz–100Hz subwoofer test tones. Run a subwoofer crawl test, compare bass test songs and movie scenes, and spot a blown sub.">
+
+  <link rel="icon" type="image/jpeg" href="/logo.jpg">
+  
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; background-color: #f2f4f7; color: #333; line-height: 1.6; }
+    a { text-decoration: none; color: #333; }
+    a:hover { color: #4f46e5; }
+    img { max-width: 100%; height: auto; display: block; border-radius: 8px; }
+    
+    .top-bar { background-color: #4f46e5; color: white; padding: 8px 20px; font-size: 13px; display: flex; gap: 15px; }
+    .top-bar a { color: white; }
+
+    .site-header { background: #fff; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eaeaea; }
+    
+    /* Modern Logotype with Animated CSS Sound Wave */
+    .brand-logotype {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      padding: 6px 0;
+    }
+    .brand-logotype:hover {
+      transform: translateY(-2px);
+    }
+    .logo-wave {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 3px;
+      margin-right: 10px;
+      height: 24px;
+    }
+    .logo-wave span {
+      display: block;
+      width: 5px;
+      border-radius: 6px;
+      background: linear-gradient(to top, #4f46e5, #3b82f6);
+      transition: height 0.3s ease;
+      box-shadow: 0 2px 6px rgba(79, 70, 229, 0.3);
+    }
+    .logo-wave span:nth-child(1) { height: 12px; }
+    .logo-wave span:nth-child(2) { height: 24px; }
+    .logo-wave span:nth-child(3) { height: 16px; }
+    
+    .brand-logotype:hover .logo-wave span:nth-child(1) { height: 22px; }
+    .brand-logotype:hover .logo-wave span:nth-child(2) { height: 14px; }
+    .brand-logotype:hover .logo-wave span:nth-child(3) { height: 24px; }
+
+    .brand-logotype .text-mi {
+      font-size: 30px;
+      font-weight: 900;
+      text-transform: uppercase;
+      background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -1px;
+      filter: drop-shadow(0 2px 4px rgba(79, 70, 229, 0.15));
+    }
+    .brand-logotype .text-music {
+      font-size: 28px;
+      font-weight: 800;
+      color: #0f172a; 
+      letter-spacing: -0.5px;
+      margin-left: 2px;
+    }
+    .brand-logotype .text-dot {
+      font-size: 16px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-left: 3px;
+    }
+    
+    .main-nav { display: flex; gap: 20px; font-weight: 600; font-size: 15px; align-items: center; }
+
+    .container { max-width: 1140px; margin: 30px auto; display: flex; gap: 30px; padding: 0 15px; }
+    .main-content { flex: 1; background: #fff; padding: 40px; border: 1px solid #e0e0e0; border-radius: 8px; }
+    
+    .breadcrumbs { font-size: 13px; color: #777; margin-bottom: 20px; }
+    .post-title { font-size: 36px; line-height: 1.25; margin: 0 0 20px 0; color: #111; font-weight: 800; }
+    
+    .post-meta { display: flex; align-items: center; gap: 15px; font-size: 14px; color: #666; margin-bottom: 25px; border-bottom: 1px solid #eaeaea; padding-bottom: 20px; }
+    .post-meta img { width: 40px; height: 40px; border-radius: 50%; }
+    .category-badge { background: #4f46e5; color: #fff; padding: 4px 12px; border-radius: 4px; font-weight: bold; margin-left: auto; font-size: 12px; letter-spacing: 0.5px; }
+
+    .social-share { display: flex; align-items: center; gap: 10px; margin-bottom: 30px; }
+    .share-label { font-weight: bold; font-size: 14px; display: flex; align-items: center; gap: 5px; }
+    .share-btn { width: 35px; height: 35px; display: flex; justify-content: center; align-items: center; color: white; font-weight: bold; font-size: 18px; border-radius: 4px; background: #000000; }
+
+    .entry-content { font-size: 18px; line-height: 1.8; color: #374151; }
+    .entry-content h2 { font-size: 26px; color: #111; margin-top: 40px; margin-bottom: 15px; border-bottom: 2px solid #f3f4f6; padding-bottom: 10px; }
+    .entry-content h3 { font-size: 22px; color: #222; margin-top: 30px; margin-bottom: 12px; }
+    .entry-content p { margin-bottom: 22px; }
+    .entry-content ul, .entry-content ol { margin-bottom: 22px; padding-left: 25px; }
+    .entry-content li { margin-bottom: 12px; }
+    .entry-content a { color: #4f46e5; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; transition: 0.2s; }
+    .entry-content a:hover { color: #4338ca; }
+
+    .table-wrap { overflow-x: auto; margin: 28px 0; }
+    .data-table { width: 100%; border-collapse: collapse; font-size: 16px; background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; overflow: hidden; }
+    .data-table th { background: #f8fafc; color: #111; font-weight: 700; text-align: left; padding: 14px 16px; border-bottom: 2px solid #e5e7eb; }
+    .data-table td { padding: 13px 16px; border-bottom: 1px solid #f1f5f9; color: #374151; }
+    .data-table tr:last-child td { border-bottom: none; }
+    
+    .faq-box { background: #f8fafc; border-left: 4px solid #4f46e5; padding: 20px; margin: 30px 0; border-radius: 0 8px 8px 0; }
+    .faq-box h4 { margin: 0 0 10px 0; font-size: 18px; color: #1e293b; }
+    .faq-box p { margin: 0; font-size: 16px; color: #475569; }
+
+    .author-box { display: flex; gap: 20px; padding: 30px; background: #f9fafb; border: 1px solid #eaeaea; margin-top: 60px; border-radius: 8px; }
+    .author-box img { width: 90px; height: 90px; border-radius: 50%; }
+    .author-info h4 { margin: 0 0 10px 0; font-size: 20px; color: #111; }
+    .author-info p { margin: 0; font-size: 16px; color: #4b5563; line-height: 1.6; }
+
+    .related-posts { margin-top: 60px; }
+    .related-posts h3 { font-size: 22px; border-bottom: 2px solid #eaeaea; padding-bottom: 10px; margin-bottom: 25px; }
+    .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
+    .related-item { border: 1px solid #eaeaea; padding-bottom: 15px; border-radius: 8px; overflow: hidden; transition: 0.2s; }
+    .related-item:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .related-item img { width: 100%; height: 160px; object-fit: cover; margin-bottom: 15px; border-radius: 0; }
+    .related-item h4 { font-size: 16px; margin: 0 15px; line-height: 1.5; }
+
+    .comments-area { margin-top: 60px; }
+    .comments-area h3 { font-size: 22px; border-bottom: 2px solid #eaeaea; padding-bottom: 10px; margin-bottom: 25px; }
+
+    .sidebar { width: 340px; flex-shrink: 0; }
+    .widget { background: #fff; padding: 30px; margin-bottom: 30px; border: 1px solid #e0e0e0; border-radius: 8px; }
+    .widget-title { font-size: 18px; border-bottom: 2px solid #eaeaea; padding-bottom: 12px; margin-bottom: 25px; font-weight: 700; }
+    .recent-post-item { display: flex; gap: 15px; margin-bottom: 20px; align-items: flex-start; }
+    .recent-post-item img { width: 80px; height: 80px; object-fit: cover; border-radius: 6px; }
+    .recent-post-item h4 { margin: 0; font-size: 15px; line-height: 1.4; color: #333; }
+
+    @media (max-width: 800px) {
+      .container { flex-direction: column; padding: 10px; margin: 10px auto; }
+      .sidebar { width: 100%; }
+      .main-content { padding: 20px; }
+      .main-nav { display: none; }
+      .post-title { font-size: 28px; }
+      .related-grid { grid-template-columns: 1fr; }
+      .author-box { flex-direction: column; align-items: center; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <a href="/about">About</a>
+    <a href="mailto:info@mimusic.net">Contact Us</a>
+    <a href="/privacy">Privacy Policy</a>
+  </div>
+
+  <header class="site-header">
+    <a href="/" class="brand-logotype">
+      <div class="logo-wave">
+        <span></span><span></span><span></span>
+      </div>
+      <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
+    </a>
+    <nav class="main-nav">
+      <a href="/">Home</a>
+      <a href="/blog/">Guides</a>
+      <a href="/#tools">Audio Tools</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <main class="main-content">
+      <div class="breadcrumbs"><a href="/">Home</a> &raquo; <a href="/blog/">Guides</a> &raquo; Bass &amp; Acoustics</div>
+
+      <h1 class="post-title">How to Test a Subwoofer at Home: Best Subwoofer Test Tones (20Hz–100Hz)</h1>
+      
+      <div class="post-meta">
+        <img src="/logo.jpg" alt="Mi Music Author">
+        <span>By <strong>Mi Music Team</strong></span>
+        <span>- Last updated Dec 8, 2026</span>
+        <span class="category-badge">BASS TEST</span>
+      </div>
+
+      <div class="social-share">
+        <div class="share-label"><span>🔗 Share:</span></div>
+        <a href="https://twitter.com/intent/tweet?url=https://mimusic.net/blog/subwoofer-test-tones-guide&text=How+to+Test+a+Subwoofer+at+Home+Using+Subwoofer+Test+Tones" target="_blank" class="share-btn tw" title="Share on X">𝕏</a>
+      </div>
+
+      <img src="subwoofer-test-home-audio-setup.jpg" alt="Home theater subwoofer placed beside a wooden TV console in a bright living room ready for a bass frequency test" style="width: 100%; margin-bottom: 30px;">
+
+      <article class="entry-content">
+        <div style="background: #f0f4ff; border-left: 4px solid #4f46e5; padding: 18px 20px; border-radius: 0 8px 8px 0; margin: 0 0 28px 0; color: #1e293b; font-size: 16px; line-height: 1.65;">
+          <strong>Quick Answer:</strong> To run a safe subwoofer test at home, start with your receiver or amplifier volume around <strong>40%–50%</strong>, disable heavy bass-boost EQ presets, and play pure sine wave <strong>subwoofer test tones</strong> sweeping from <strong>100 Hz down to 20 Hz</strong>. Listen for clean, smooth low-end output without port chuffing, buzzing furniture, or mechanical knocking—especially around <strong>30 Hz, 40 Hz, and 60 Hz</strong>. You can generate uncompressed, real-time sine waves directly in your browser using our <a href="/subwoofer-test/">Online Subwoofer Bass Test</a>.
+        </div>
+
+        <p>Setting up a new home theater subwoofer, soundbar sub, or car audio woofer can be tricky. Bass waves are huge—a single 30 Hz sound wave is over 37 feet long—so even an expensive subwoofer can sound weak, boomy, or uneven if it is placed in the wrong corner, set to the wrong crossover frequency, or suffering from a damaged voice coil.</p>
+        
+        <p>Playing random songs rarely shows you what is actually happening in the sub-bass spectrum. Running a structured <strong>subwoofer test</strong> with pure low-frequency sine waves lets you measure true depth, expose hidden room rattles, and tune your system accurately in under two minutes.</p>
+
+        <h2>Subwoofer Test Frequency Chart: What Each Hz Band Reveals</h2>
+        <p>Before blasting maximum volume, always begin a <strong>bass test for subwoofer</strong> drivers at moderate loudness. Pure sine waves deliver sustained electrical power—much higher average energy than normal music—so gradual sweeps protect your speaker cone while revealing exact acoustic limits:</p>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Frequency Range</th>
+                <th>What You Should Hear &amp; Feel</th>
+                <th>What It Tests</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>20 Hz – 25 Hz</strong></td>
+                <td>Deep physical chest rumble and subtle air pressure rather than a loud musical note</td>
+                <td>True infrasonic extension for home theater LFE (only capable 10"–15" subs reach here cleanly).</td>
+              </tr>
+              <tr>
+                <td><strong>30 Hz – 40 Hz</strong></td>
+                <td>Powerful, weighty sub-bass foundation felt across the floor and couch</td>
+                <td>Core hip-hop, EDM, and cinema impact—also exposes loose wall frames, doors, and cabinet port chuffing.</td>
+              </tr>
+              <tr>
+                <td><strong>50 Hz – 60 Hz</strong></td>
+                <td>Loud, tight, punchy bass with strong clarity and quick start/stop control</td>
+                <td>Kick drum slam, car subwoofer output, and compact desktop/soundbar subwoofers.</td>
+              </tr>
+              <tr>
+                <td><strong>80 Hz – 100 Hz</strong></td>
+                <td>Warm upper bass blending smoothly toward your main speakers</td>
+                <td><strong>Crossover handoff</strong>—helps ensure there is no volume dip or muddy overlap between your sub and main speakers.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p><em>Tip for consistent tuning:</em> Keep a room loudness reference while sweeping frequencies using our <a href="/decibel-meter/">online decibel meter</a>. If 40 Hz measures 10 dB louder than 60 Hz at your couch, your room's acoustic standing waves—not the subwoofer itself—are causing uneven bass. You can also verify your main left and right speakers blend evenly using our <a href="/stereo-test/">left/right stereo test</a>.</p>
+
+        <h2>How to Do a Subwoofer Crawl Test for Perfect Room Placement</h2>
+        <p>If your bass sounds loud in the hallway yet strangely quiet on your couch, you are sitting in a room acoustic "null" (where reflected bass waves cancel each other out). Audio engineers solve this in five minutes with the classic <strong>subwoofer crawl test</strong>:</p>
+        <ol>
+          <li><strong>Place the Subwoofer on Your Main Seat:</strong> Temporarily unplug and lift your subwoofer directly onto the exact couch cushion or chair where you normally sit (use a towel underneath to protect fabric).</li>
+          <li><strong>Loop a Bass Test Tone or Repeat Bassline:</strong> Open our <a href="/subwoofer-test/">subwoofer bass test</a> on your phone or laptop connected to the receiver, and play a steady 40 Hz–60 Hz sweep or a repetitive bass-heavy groove at comfortable volume.</li>
+          <li><strong>Crawl Around the Room Perimeter:</strong> Move slowly around the floor at speaker height along every wall and corner where you could realistically place the sub.</li>
+          <li><strong>Mark the Tightest, Smoothest Spot:</strong> Notice how the bass booms in some spots and vanishes in others. Pick the spot where the bass sounds strongest <em>and</em> cleanest—without muddy resonance.</li>
+          <li><strong>Swap the Subwoofer Into That Exact Spot:</strong> Because acoustic paths work identically in reverse, moving your subwoofer to that spot guarantees the cleanest bass right at your listening seat.</li>
+        </ol>
+
+        <img src="subwoofer-bass-frequency-room-setup.jpg" alt="Close-up of a matte black subwoofer driver cone beside a modern floor speaker on a hardwood floor in natural daylight" style="width: 100%; margin: 30px 0;">
+
+        <h2>Subwoofer Test Tones vs. Bass Test Songs &amp; Movie Scenes</h2>
+        <p>Many listeners wonder whether to test a sub with pure tones, music tracks, or blockbuster movies—and where to find lossless test audio without YouTube compression. Each method reveals something different:</p>
+        <ul>
+          <li><strong>Pure Browser Sine Waves (Zero Compression):</strong> You do not need to hunt sketchy websites to download huge lossless WAV test files. Because <a href="/">Mi Music</a> synthesizes live <strong>subwoofer test tones</strong> mathematically inside your browser's Web Audio API, every frequency from 20 Hz to 100 Hz is 100% uncompressed, zero-loss, and completely free of YouTube's audio codec roll-off.</li>
+          <li><strong>Best Subwoofer Test Songs:</strong> After pure tones confirm clean hardware, test real-world musical punch with tracks featuring sustained 808 sub-bass drops, deep electronic basslines, and tight acoustic kick drums (genres like modern hip-hop, dubstep, synthwave, and acoustic jazz upright bass). Listen for tight, crisp bass notes that stop cleanly rather than smearing into one muddy hum.</li>
+          <li><strong>Testing with Movie Scenes (LFE Track):</strong> Action and sci-fi scenes—such as rocket launches, thunderclaps, spacecraft engine rumbles, or sudden low-frequency impacts—stress-test dynamic headroom far more than music. A properly tuned home theater sub should deliver sudden chest-thumping bursts without clipping, rattling grilles, or drowning out dialogue. If dialogue gets buried under heavy bass, see our <a href="mi-music-player-high-fidelity-settings">Hi-Fi EQ optimization guide</a> or dial back low-mid muddiness with our <a href="/audio-equalizer/">online audio equalizer</a>.</li>
+        </ul>
+
+        <div class="faq-box">
+          <h4>FAQ: How can I tell if my subwoofer is blown?</h4>
+          <p>Run a gentle 40 Hz–60 Hz sine tone at low volume and listen close to the woofer cone. A blown subwoofer typically produces a dry scratching, buzzing, or metallic clacking sound even at quiet levels—or outputs total silence. With the power turned off, gently press the center of the cone straight inward with two fingers; if you feel gritty rubbing or resistance, the internal voice coil has overheated and warped. Remember that severe <a href="safe-volume-amplification-without-distortion">amplifier clipping and distortion</a> is the #1 cause of blown subs, so never push gain knobs into red distortion.</p>
+        </div>
+
+        <div class="faq-box">
+          <h4>FAQ: How do I test a subwoofer without an amp or with a multimeter?</h4>
+          <p>For a raw, unpowered passive car or home subwoofer driver, you can check electrical continuity using a digital multimeter set to Ohms (&Omega;): touch the red and black probes to the speaker terminals—a healthy 4-ohm sub normally reads roughly <strong>3.2 to 4.2 ohms</strong>, while an infinite/OL reading means a broken coil. Without a multimeter, briefly tapping a fresh 9V battery across the speaker wires for half a second should make the cone smoothly pop outward (if positive matches positive) with a soft thump; never hold the battery connected for more than a split second.</p>
+        </div>
+
+        <div class="faq-box">
+          <h4>FAQ: What does the 0° / 180° phase switch on my subwoofer do?</h4>
+          <p>The phase (polarity) switch aligns your subwoofer's cone movement with your main left and right speakers at the crossover frequency (usually 80 Hz). Play an 80 Hz test tone while sitting on your couch and have a helper toggle the switch between <strong>0°</strong> and <strong>180°</strong>. Keep whichever setting sounds noticeably fuller and louder—that means your sub and main speakers are working together in phase rather than cancelling each other out.</p>
+        </div>
+
+      </article>
+
+      <div class="author-box">
+        <img src="/logo.jpg" alt="Avatar">
+        <div class="author-info">
+          <h4>Mi Music Engineering</h4>
+          <p>Hello, we are the engineering team at Mi Music. We aim to explain everything about audio processing, acoustic tricks, and hardware maintenance. You are welcome to ask us any questions in the comments below.</p>
+        </div>
+      </div>
+
+      <div class="related-posts">
+        <h3>Related Educational Guides</h3>
+        <div class="related-grid">
+          <div class="related-item">
+            <a href="mi-music-player-high-fidelity-settings">
+              <img src="high-fidelity-audio-settings.jpg" alt="High-Fidelity Audio Settings">
+            </a>
+            <h4><a href="mi-music-player-high-fidelity-settings">How to Optimize Your Phone for High-Fidelity (Hi-Fi) Audio Playback</a></h4>
+          </div>
+          <div class="related-item">
+            <a href="safe-volume-amplification-without-distortion">
+              <img src="volume-amplification-clipping-waveform.jpg" alt="Safe Volume Amplification">
+            </a>
+            <h4><a href="safe-volume-amplification-without-distortion">How to Boost Audio Volume Without Harsh Clipping or Distortion</a></h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="comments-area">
+        <h3>Leave A Reply</h3>
+        <script src="https://giscus.app/client.js"
+                data-repo="amir9720/volumebooster-studio"
+                data-repo-id="R_kgDOU-wnMg"
+                data-category="General"
+                data-category-id="DIC_kwDOU-wnMs4DKdBS"
+                data-mapping="pathname"
+                data-strict="0"
+                data-reactions-enabled="1"
+                data-emit-metadata="0"
+                data-input-position="bottom"
+                data-theme="light"
+                data-lang="en"
+                crossorigin="anonymous"
+                async>
+        </script>
+      </div>
+
+    </main>
+
+    <aside class="sidebar">
+      <div class="widget">
+        <h3 class="widget-title">Latest Guides</h3>
+        
+        <div class="recent-post-item">
+          <a href="decibel-meter-online-guide">
+            <img src="decibel-meter-room-setup.jpg" alt="Online Decibel Meter">
+          </a>
+          <h4><a href="decibel-meter-online-guide">How Accurate Is an Online Decibel Meter? Safe Sound Levels</a></h4>
+        </div>
+        
+        <div class="recent-post-item">
+          <a href="how-low-frequencies-clear-smartphone-speakers">
+            <img src="speaker-water-ejection.jpg" alt="Speaker Water Ejection">
+          </a>
+          <h4><a href="how-low-frequencies-clear-smartphone-speakers">How to Get Water Out of Your Phone Speaker Safely</a></h4>
+        </div>
+        
+        <div class="recent-post-item">
+          <a href="safe-volume-amplification-without-distortion">
+            <img src="volume-amplification-clipping-waveform.jpg" alt="Volume Clipping">
+          </a>
+          <h4><a href="safe-volume-amplification-without-distortion">How to Boost Audio Volume Without Harsh Clipping or Distortion</a></h4>
+        </div>
+
+      </div>
+    </aside>
+
+  </div>
+</body>
+</html>
