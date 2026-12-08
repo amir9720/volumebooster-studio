@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://mimusic.net/text-to-speech/" />
+
+  <!-- Primary SEO Title, Keywords, and Description -->
+  <title>Text to Speech Online: Free AI Voice Generator | MiMusic.net</title>
+  <meta name="keywords" content="text to speech, free text to speech online, ai voice generator, online tts, text to speech wav download, realistic ai voices, browser text reader, convert text to audio, free voiceover generator, client-side tts, web speech api reader, natural speech synthesis">
+  <meta name="description" content="Convert text to natural speech online for free. Use our Instant Reader for immediate playback or our client-side AI Voice Generator to download WAV audio with zero server uploads.">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mimusic.net/text-to-speech/">
+  <meta property="og:title" content="Text to Speech Online: Free AI Voice Generator | MiMusic.net">
+  <meta property="og:description" content="Free browser-based Text to Speech with both Instant Playback and downloadable natural AI voices. 100% private and client-side.">
+  <meta property="og:site_name" content="MiMusic.net">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-size='20' font-weight='900' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+
+  <!-- Structured Data: WebApplication + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "MiMusic Online Text to Speech & AI Voice Generator",
+        "url": "https://mimusic.net/text-to-speech/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires modern browser with JavaScript and WebAssembly support",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Free client-side text-to-speech utility offering instant browser voice playback and downloadable AI-generated WAV audio with complete privacy."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this online text to speech tool completely free and private?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Both Instant Reader and AI Voice Generator run 100% locally inside your web browser. Your text is never uploaded to external servers, and there are no subscriptions or hidden fees."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the AI Voice Generator take a few seconds the first time I use it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because the neural voice engine runs directly on your device instead of a remote server, your browser downloads and caches the compact AI voice model once during your first generation. After it is cached, future voiceovers generate much faster."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why can I download audio in AI Voice Generator but not in Instant Reader?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Instant Reader uses your browser's built-in Web Speech API, which routes audio directly to your speakers without exposing raw audio data for saving. AI Voice Generator synthesizes raw PCM waveforms locally, allowing direct lossless WAV file downloads."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the downloaded WAV voiceovers for YouTube videos or podcasts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The synthesized WAV audio files are clean, uncompressed 24kHz audio ready to import into video editors, podcast timelines, presentations, or e-learning modules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do if AI Voice Generator feels slow on an older smartphone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Keep each script under 1,000 characters per export for faster processing on mobile CPUs, or switch to the Instant Reader tab for zero-latency reading on any device."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* Theme color variables and glassmorphism tokens */
+    :root {
+      --bg-gradient: radial-gradient(circle at 15% 15%, #e0e7ff 0%, #f8fafc 45%, #dbeafe 85%, #eff6ff 100%);
+      --surface-glass: rgba(255, 255, 255, 0.72);
+      --surface-glass-hover: rgba(255, 255, 255, 0.92);
+      --glass-border: rgba(255, 255, 255, 0.85);
+      --accent: #4f46e5;
+      --accent-gradient: linear-gradient(135deg, #4f46e5 0%, #6366f1 50%, #3b82f6 100%);
+      --text-dark: #0f172a;
+      --text-main: #334155;
+      --text-muted: #64748b;
+      --glass-shadow: 0 12px 35px -5px rgba(148, 163, 184, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+      --glass-shadow-hover: 0 20px 45px -4px rgba(79, 70, 229, 0.22), 0 0 0 1.5px rgba(255, 255, 255, 0.95) inset;
+    }
+
+    html { scroll-behavior: smooth; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.8; min-height: 100vh; overflow-x: hidden; }
+
+    /* Sticky Glass Header */
+    .header-nav { width: 100%; background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom: 1px solid var(--glass-border); position: sticky; top: 0; z-index: 1000; }
+    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
+
+    /* Animated Brand Logotype */
+    .brand-logotype {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      padding: 6px 0;
+    }
+    .brand-logotype:hover { transform: translateY(-2px); }
+    .logo-wave {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 3px;
+      margin-right: 10px;
+      height: 24px;
+    }
+    .logo-wave span {
+      display: block;
+      width: 5px;
+      border-radius: 6px;
+      background: linear-gradient(to top, #4f46e5, #3b82f6);
+      transition: height 0.3s ease;
+      box-shadow: 0 2px 6px rgba(79, 70, 229, 0.3);
+    }
+    .logo-wave span:nth-child(1) { height: 12px; }
+    .logo-wave span:nth-child(2) { height: 24px; }
+    .logo-wave span:nth-child(3) { height: 16px; }
+    .brand-logotype:hover .logo-wave span:nth-child(1) { height: 22px; }
+    .brand-logotype:hover .logo-wave span:nth-child(2) { height: 14px; }
+    .brand-logotype:hover .logo-wave span:nth-child(3) { height: 24px; }
+
+    .brand-logotype .text-mi {
+      font-size: 30px;
+      font-weight: 900;
+      text-transform: uppercase;
+      background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -1px;
+      filter: drop-shadow(0 2px 4px rgba(79, 70, 229, 0.15));
+    }
+    .brand-logotype .text-music { font-size: 28px; font-weight: 800; color: #0f172a; letter-spacing: -0.5px; margin-left: 2px; }
+    .brand-logotype .text-dot {
+      font-size: 16px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-left: 3px;
+    }
+
+    .nav-links { display: flex; gap: 28px; align-items: center; }
+    .nav-link { color: var(--text-main); text-decoration: none; font-size: 0.95rem; font-weight: 600; transition: 0.2s; }
+    .nav-link:hover { color: var(--accent); }
+
+    .hamburger { display: none; background: none; border: none; font-size: 1.8rem; color: var(--text-dark); cursor: pointer; z-index: 1001; }
+    .mobile-menu { position: fixed; top: 0; right: -100%; width: 290px; height: 100vh; background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(25px); box-shadow: -15px 0 35px rgba(0, 0, 0, 0.1); transition: right 0.3s; padding: 80px 24px 24px; display: flex; flex-direction: column; gap: 20px; z-index: 999; }
+    .mobile-menu.open { right: 0; }
+    .mobile-menu .nav-link { font-size: 1.1rem; border-bottom: 1px solid rgba(0,0,0,0.06); padding-bottom: 12px; }
+    .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.35); opacity: 0; visibility: hidden; transition: 0.3s; z-index: 998; }
+    .overlay.active { opacity: 1; visibility: visible; }
+
+    /* Interactive Workspace */
+    .workspace { padding: 50px 24px 35px; text-align: center; }
+    .tool-container { max-width: 820px; margin: 0 auto; background: var(--surface-glass); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-radius: 30px; padding: 40px 34px; box-shadow: var(--glass-shadow); border: 1px solid var(--glass-border); position: relative; }
+    .tool-title { font-size: 2.25rem; font-weight: 900; color: var(--text-dark); margin-bottom: 12px; letter-spacing: -0.03em; }
+    .tool-desc { font-size: 1.03rem; color: var(--text-muted); margin-bottom: 24px; line-height: 1.65; max-width: 640px; margin-left: auto; margin-right: auto; }
+
+    /* Quick Note Box */
+    .notice-box {
+      text-align: left;
+      background: linear-gradient(135deg, rgba(238, 242, 255, 0.92) 0%, rgba(239, 246, 255, 0.92) 100%);
+      border: 1.5px solid rgba(99, 102, 241, 0.32);
+      border-radius: 18px;
+      padding: 16px 20px;
+      margin-bottom: 26px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      box-shadow: 0 4px 14px rgba(79, 70, 229, 0.06);
+    }
+    .notice-icon {
+      font-size: 1.35rem;
+      line-height: 1.2;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .notice-content { font-size: 0.91rem; color: var(--text-main); line-height: 1.6; }
+    .notice-content strong { color: var(--text-dark); }
+
+    /* Mode Switcher Tabs */
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px solid var(--glass-border);
+      padding: 7px;
+      border-radius: 20px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 12px rgba(148, 163, 184, 0.12);
+    }
+    .mode-tab {
+      background: transparent;
+      border: none;
+      border-radius: 14px;
+      padding: 13px 16px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      color: var(--text-main);
+    }
+    .mode-tab .tab-title { font-size: 1rem; font-weight: 800; }
+    .mode-tab .tab-sub { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+    .mode-tab:hover:not(.active) { background: rgba(255, 255, 255, 0.85); color: var(--text-dark); }
+    .mode-tab.active {
+      background: var(--accent-gradient);
+      color: #ffffff;
+      box-shadow: 0 8px 20px -4px rgba(79, 70, 229, 0.45);
+    }
+    .mode-tab.active .tab-sub { color: rgba(255, 255, 255, 0.88); }
+
+    /* Textarea & Presets */
+    .text-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      text-align: left;
+    }
+    .preset-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+    .chip-btn {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      color: var(--text-main);
+      padding: 5px 12px;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .chip-btn:hover { border-color: var(--accent); color: var(--accent); background: #ffffff; }
+    .char-counter { font-size: 0.82rem; font-weight: 700; color: var(--text-muted); }
+
+    .tts-textarea {
+      width: 100%;
+      min-height: 155px;
+      resize: vertical;
+      border-radius: 20px;
+      border: 1.5px solid rgba(148, 163, 184, 0.28);
+      background: rgba(255, 255, 255, 0.9);
+      padding: 18px 20px;
+      font-size: 1.02rem;
+      line-height: 1.65;
+      color: var(--text-dark);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      margin-bottom: 22px;
+    }
+    .tts-textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+      background: #ffffff;
+    }
+
+    /* Controls Panel */
+    .mode-panel { display: none; text-align: left; }
+    .mode-panel.active { display: block; }
+
+    .controls-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .control-group {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+    .control-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+    .control-val {
+      color: var(--accent);
+      font-weight: 800;
+      background: rgba(79, 70, 229, 0.1);
+      padding: 2px 8px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+    }
+    .control-select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      background: #ffffff;
+      color: var(--text-dark);
+      font-size: 0.92rem;
+      font-weight: 600;
+      outline: none;
+      cursor: pointer;
+    }
+    .control-select:focus { border-color: var(--accent); }
+    .control-range {
+      width: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
+      height: 6px;
+    }
+
+    /* Action Buttons */
+    .action-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn-main {
+      background: var(--accent-gradient);
+      color: #fff;
+      border: none;
+      padding: 15px 34px;
+      border-radius: 50px;
+      font-size: 1.05rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      box-shadow: 0 10px 25px -4px rgba(79, 70, 229, 0.4);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-main:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 15px 30px -4px rgba(79, 70, 229, 0.52); }
+    .btn-main:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--text-dark);
+      border: 1.5px solid rgba(148, 163, 184, 0.35);
+      padding: 14px 24px;
+      border-radius: 50px;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-secondary:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); background: #f8fafc; }
+    .btn-secondary:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .btn-danger { color: #dc2626; border-color: rgba(220, 38, 38, 0.28); }
+    .btn-danger:hover:not(:disabled) { background: #fef2f2; border-color: #dc2626; color: #b91c1c; }
+
+    .status-pill {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      min-height: 24px;
+    }
+    .status-pill.active { color: var(--accent); }
+    .status-pill.error { color: #dc2626; }
+
+    /* AI Progress & Output Card */
+    .progress-wrap {
+      display: none;
+      margin-top: 18px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      padding: 14px 18px;
+    }
+    .progress-wrap.visible { display: block; }
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent-gradient);
+      border-radius: 99px;
+      transition: width 0.25s ease;
+    }
+
+    .ai-result-card {
+      display: none;
+      margin-top: 22px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid rgba(79, 70, 229, 0.28);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 10px 25px rgba(79, 70, 229, 0.08);
+      text-align: center;
+    }
+    .ai-result-card.visible { display: block; }
+    .ai-result-meta {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 12px;
+    }
+    .ai-audio-player {
+      width: 100%;
+      margin-bottom: 16px;
+      border-radius: 12px;
+    }
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 13px 28px;
+      border-radius: 50px;
+      font-size: 0.98rem;
+      font-weight: 800;
+      box-shadow: 0 8px 20px -4px rgba(16, 185, 129, 0.45);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-download:hover { transform: translateY(-2px); box-shadow: 0 12px 24px -4px rgba(16, 185, 129, 0.55); }
+
+    /* Key Feature Cards */
+    .features-row { max-width: 1000px; margin: 10px auto 50px; padding: 0 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+    .feature-box { background: var(--surface-glass); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--glass-border); border-radius: 20px; padding: 22px 18px; box-shadow: var(--glass-shadow); transition: all 0.3s ease; display: flex; gap: 14px; align-items: flex-start; }
+    .feature-box:hover { transform: translateY(-4px); background: var(--surface-glass-hover); box-shadow: var(--glass-shadow-hover); }
+    .feature-box .f-icon { font-size: 1.8rem; line-height: 1; background: #ffffff; border: 1px solid var(--glass-border); padding: 10px; border-radius: 14px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03); }
+    .feature-box h4 { font-size: 1.05rem; font-weight: 800; color: var(--text-dark); margin-bottom: 4px; }
+    .feature-box p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.55; }
+
+    /* SEO Article Layout */
+    .content-container { max-width: 1000px; margin: 0 auto 70px; padding: 0 24px; }
+    .content-hero-card { background: var(--surface-glass); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border: 1px solid var(--glass-border); border-radius: 26px; padding: 38px; box-shadow: var(--glass-shadow); margin-bottom: 26px; }
+    .content-hero-card h2 { font-size: 2rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.02em; }
+    .content-hero-card p { font-size: 1.05rem; color: var(--text-main); line-height: 1.9; margin-bottom: 12px; }
+
+    .steps-container { background: var(--surface-glass); border: 1px solid var(--glass-border); border-radius: 26px; padding: 38px; margin-bottom: 26px; box-shadow: var(--glass-shadow); }
+    .steps-container h3 { font-size: 1.5rem; font-weight: 800; color: var(--text-dark); margin-bottom: 14px; }
+    .step-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 22px; }
+    .step-card { background: rgba(255, 255, 255, 0.85); border: 1px solid var(--glass-border); border-radius: 18px; padding: 22px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02); transition: 0.3s; }
+    .step-card:hover { transform: translateY(-3px); background: #ffffff; }
+    .step-badge { display: inline-block; background: var(--accent); color: #ffffff; padding: 4px 10px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; margin-bottom: 10px; }
+    .step-card h4 { font-size: 1.1rem; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
+    .step-card p { font-size: 0.95rem; color: var(--text-main); line-height: 1.65; }
+
+    .topics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 22px; margin-bottom: 26px; }
+    .topic-card { background: rgba(255, 255, 255, 0.82); border: 1px solid var(--glass-border); border-radius: 22px; padding: 30px; box-shadow: var(--glass-shadow); transition: 0.3s; }
+    .topic-card:hover { transform: translateY(-3px); background: #ffffff; }
+    .topic-card h3 { font-size: 1.28rem; font-weight: 800; color: var(--text-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    .topic-card p { font-size: 0.98rem; color: var(--text-main); line-height: 1.85; }
+
+    .callout-box { background: linear-gradient(135deg, rgba(238, 242, 255, 0.9) 0%, rgba(255, 255, 255, 0.9) 100%); border: 1.5px solid rgba(99, 102, 241, 0.3); border-radius: 22px; padding: 30px; margin-bottom: 26px; box-shadow: var(--glass-shadow); }
+    .callout-box h3 { font-size: 1.35rem; font-weight: 900; color: var(--text-dark); margin-bottom: 12px; }
+    .callout-box p { font-size: 1rem; color: var(--text-main); line-height: 1.85; margin-bottom: 14px; }
+    .callout-box ul { padding-left: 20px; }
+    .callout-box li { font-size: 0.96rem; color: var(--text-main); margin-bottom: 8px; }
+
+    /* FAQ Accordion */
+    .faq-wrapper-card { background: var(--surface-glass); border: 1px solid var(--glass-border); border-radius: 26px; padding: 38px; box-shadow: var(--glass-shadow); }
+    .faq-container { margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+    .faq-item { background: rgba(255, 255, 255, 0.85); border: 1px solid var(--glass-border); border-radius: 16px; overflow: hidden; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02); transition: all 0.2s ease; }
+    .faq-item:hover { border-color: rgba(99, 102, 241, 0.4); }
+    .faq-question { width: 100%; background: none; border: none; padding: 20px 24px; text-align: left; font-size: 1.05rem; font-weight: 800; color: var(--text-dark); display: flex; justify-content: space-between; align-items: center; cursor: pointer; transition: 0.2s; gap: 14px; }
+    .faq-question:hover { color: var(--accent); }
+    .faq-icon { font-size: 0.85rem; transition: transform 0.3s ease; color: var(--accent); flex-shrink: 0; }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease, padding 0.35s ease; padding: 0 24px; color: var(--text-main); font-size: 0.98rem; line-height: 1.8; }
+    .faq-item.active .faq-answer { max-height: 300px; padding: 0 24px 22px 24px; }
+    .faq-item.active .faq-icon { transform: rotate(180deg); }
+
+    /* Footer */
+    footer { border-top: 1px solid var(--glass-border); background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); padding: 65px 24px 45px; color: var(--text-muted); font-size: 0.95rem; margin-top: 80px; }
+    .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 40px; margin-bottom: 50px; }
+    .footer-col h5 { color: var(--text-dark); font-size: 1.05rem; font-weight: 800; margin-bottom: 20px; text-transform: uppercase; }
+    .footer-col ul { list-style: none; padding: 0; }
+    .footer-col li { margin-bottom: 12px; }
+    .footer-col a { color: var(--text-muted); text-decoration: none; transition: 0.2s; }
+    .footer-col a:hover { color: var(--accent); }
+    .footer-bottom { max-width: 1200px; margin: 0 auto; border-top: 1px solid rgba(0,0,0,0.06); padding-top: 24px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hamburger { display: block; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .topics-grid { grid-template-columns: 1fr; }
+      .content-hero-card, .steps-container, .callout-box, .faq-wrapper-card { padding: 24px; }
+      .tool-container { padding: 30px 20px; }
+      .tool-title { font-size: 1.85rem; }
+    }
+    @media (max-width: 600px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .features-row { grid-template-columns: 1fr; }
+      .mode-tabs { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="header-nav">
+    <div class="nav-inner">
+      <a href="/" class="brand-logotype">
+        <div class="logo-wave">
+          <span></span><span></span><span></span>
+        </div>
+        <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/about.html" class="nav-link">About App</a>
+        <a href="/install.html" class="nav-link">Installation</a>
+        <a href="/troubleshooting.html" class="nav-link">Troubleshooting</a>
+        <a href="/#tools" class="nav-link" style="color: var(--accent); font-weight: 800;">Free Audio Tools</a>
+      </nav>
+      <button class="hamburger" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Menu -->
+  <div class="overlay" id="overlay"></div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="/" class="brand-logotype" style="margin-bottom: 20px;">
+      <div class="logo-wave">
+        <span></span><span></span><span></span>
+      </div>
+      <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
+    </a>
+    <a href="/about.html" class="nav-link">About App</a>
+    <a href="/install.html" class="nav-link">Installation</a>
+    <a href="/troubleshooting.html" class="nav-link">Troubleshooting</a>
+    <a href="/#tools" class="nav-link" style="color: var(--accent); font-weight: 800;">Free Audio Tools</a>
+  </nav>
+
+  <!-- Interactive Text-to-Speech Workspace -->
+  <main class="workspace">
+    <div class="tool-container">
+      <h1 class="tool-title">Online Text to Speech</h1>
+      <p class="tool-desc">Convert written text into clear spoken audio right in your browser. Choose instant playback for quick reading or generate natural AI voiceovers with free WAV download.</p>
+
+      <!-- Important User Notice Box -->
+      <div class="notice-box" role="note" aria-label="Quick Note">
+        <span class="notice-icon">ℹ️</span>
+        <div class="notice-content">
+          <strong>Quick Note:</strong> Everything runs <strong>100% locally in your browser</strong> with complete privacy and zero server uploads.
+          <strong>Instant Reader</strong> starts speaking immediately with no wait (live playback only, no file download).
+          <strong>AI Voice Generator</strong> creates natural studio-style English speech with a <strong>WAV download</strong> button—first-time use takes a few seconds to cache the voice model on your device, after which it runs smoothly.
+        </div>
+      </div>
+
+      <!-- Dual-Engine Mode Tabs -->
+      <div class="mode-tabs" role="tablist">
+        <button class="mode-tab active" id="tabInstant" role="tab" aria-selected="true" type="button">
+          <span class="tab-title">⚡ Instant Reader</span>
+          <span class="tab-sub">Zero wait • Multi-language playback</span>
+        </button>
+        <button class="mode-tab" id="tabAi" role="tab" aria-selected="false" type="button">
+          <span class="tab-title">🎙️ AI Voice Generator</span>
+          <span class="tab-sub">Natural English AI • WAV Download</span>
+        </button>
+      </div>
+
+      <!-- Shared Text Input -->
+      <div class="text-header">
+        <div class="preset-chips">
+          <button type="button" class="chip-btn" data-preset="welcome">Sample Intro</button>
+          <button type="button" class="chip-btn" data-preset="youtube">YouTube Hook</button>
+          <button type="button" class="chip-btn" data-preset="podcast">Podcast Outro</button>
+          <button type="button" class="chip-btn" id="btnClearText">Clear</button>
+        </div>
+        <span class="char-counter" id="charCounter">0 chars • 0 words</span>
+      </div>
+
+      <textarea id="ttsText" class="tts-textarea" placeholder="Type or paste your text here..." maxlength="5000">Welcome to MiMusic.net! Type or paste any script here to hear it read aloud instantly, or switch to the AI Voice Generator tab to synthesize natural studio-quality speech and download it as a clean WAV audio file.</textarea>
+
+      <!-- PANEL 1: Instant Reader (Web Speech API) -->
+      <div class="mode-panel active" id="panelInstant">
+        <div class="controls-grid">
+          <div class="control-group">
+            <label class="control-label" for="instantVoice">
+              <span>Voice & Language</span>
+            </label>
+            <select id="instantVoice" class="control-select">
+              <option value="">Loading browser voices...</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="instantRate">
+              <span>Reading Speed</span>
+              <span class="control-val" id="instantRateVal">1.0x</span>
+            </label>
+            <input type="range" id="instantRate" class="control-range" min="0.5" max="2.0" step="0.1" value="1.0">
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="instantPitch">
+              <span>Voice Pitch</span>
+              <span class="control-val" id="instantPitchVal">1.0</span>
+            </label>
+            <input type="range" id="instantPitch" class="control-range" min="0.5" max="1.8" step="0.1" value="1.0">
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button type="button" class="btn-main" id="btnInstantPlay">▶ Speak Now</button>
+          <button type="button" class="btn-secondary" id="btnInstantPause" disabled>⏸ Pause</button>
+          <button type="button" class="btn-secondary btn-danger" id="btnInstantStop" disabled>■ Stop</button>
+        </div>
+        <div class="status-pill" id="instantStatus">Ready for instant playback</div>
+      </div>
+
+      <!-- PANEL 2: AI Voice Generator (Client-Side Neural TTS + WAV Download) -->
+      <div class="mode-panel" id="panelAi">
+        <div class="controls-grid">
+          <div class="control-group">
+            <label class="control-label" for="aiVoice">
+              <span>Studio AI Voice (English)</span>
+            </label>
+            <select id="aiVoice" class="control-select">
+              <option value="af_heart">Heart — US Female (Warm & Natural)</option>
+              <option value="af_bella">Bella — US Female (Clear & Expressive)</option>
+              <option value="af_sarah">Sarah — US Female (Calm Narration)</option>
+              <option value="am_adam">Adam — US Male (Deep Narration)</option>
+              <option value="am_michael">Michael — US Male (Conversational)</option>
+              <option value="bf_emma">Emma — UK Female (Crisp & Clear)</option>
+              <option value="bm_george">George — UK Male (Documentary)</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="aiSpeed">
+              <span>Voice Speed</span>
+              <span class="control-val" id="aiSpeedVal">1.0x</span>
+            </label>
+            <input type="range" id="aiSpeed" class="control-range" min="0.7" max="1.5" step="0.05" value="1.0">
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button type="button" class="btn-main" id="btnAiGenerate">✨ Generate AI Voice & WAV</button>
+        </div>
+
+        <div class="progress-wrap" id="aiProgressWrap">
+          <div class="progress-header">
+            <span id="aiProgressLabel">Initializing local AI voice model...</span>
+            <span id="aiProgressPct">0%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="aiProgressFill"></div>
+          </div>
+        </div>
+
+        <div class="status-pill" id="aiStatus">Select a voice and click Generate to synthesize downloadable WAV audio</div>
+
+        <div class="ai-result-card" id="aiResultCard">
+          <div class="ai-result-meta" id="aiResultMeta">Audio ready • 24kHz Uncompressed WAV</div>
+          <audio id="aiAudioPlayer" class="ai-audio-player" controls></audio>
+          <div>
+            <a id="aiDownloadBtn" class="btn-download" href="#" download="mimusic-ai-voice.wav">⬇ Download WAV File</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Key Feature Highlights -->
+  <section class="features-row">
+    <div class="feature-box">
+      <span class="f-icon">🔒</span>
+      <div>
+        <h4>100% Client-Side Privacy</h4>
+        <p>Your scripts never leave your device. Both speech engines execute directly inside your browser sandbox.</p>
+      </div>
+    </div>
+    <div class="feature-box">
+      <span class="f-icon">🎛️</span>
+      <div>
+        <h4>Dual Speech Engines</h4>
+        <p>Switch seamlessly between zero-latency browser reading and studio-grade neural voice synthesis.</p>
+      </div>
+    </div>
+    <div class="feature-box">
+      <span class="f-icon">💾</span>
+      <div>
+        <h4>Lossless WAV Export</h4>
+        <p>Download clean 24kHz WAV voiceovers ready for video editing, podcasts, and slide narrations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comprehensive SEO Guide Content -->
+  <section class="content-container">
+
+    <!-- Analytical Overview Card -->
+    <div class="content-hero-card">
+      <h2>Free Online Text to Speech: Natural Voice Synthesis in Your Browser</h2>
+      <p>Converting written content into clear, natural-sounding speech used to require expensive desktop software or paid cloud subscriptions with strict character limits. Today, modern browser technologies—including the native <strong>Web Speech API</strong> and <strong>WebAssembly neural audio engines</strong>—allow you to run a complete <strong>free text to speech online</strong> studio directly inside Chrome, Edge, Safari, or Firefox with zero sign-up required.</p>
+      <p>Our dual-mode <strong>online TTS tool</strong> is built for creators, students, and professionals who need both speed and output quality. If you want to listen to an essay, proofread an article, or hear text in multiple global languages immediately, the <strong>Instant Reader</strong> responds in milliseconds. When you need a polished voiceover file for a video, presentation, or podcast intro, the <strong>AI Voice Generator</strong> synthesizes realistic American and British voices locally on your hardware and exports a ready-to-use <strong>WAV audio file</strong>.</p>
+    </div>
+
+    <!-- Step-by-Step Guide -->
+    <div class="steps-container">
+      <h3>Step-by-Step Guide: How to Convert Text to Speech Online</h3>
+      <p style="color: var(--text-muted); font-size: 1.02rem;">Follow these four quick steps to listen to your text or export a clean AI voiceover in seconds:</p>
+
+      <div class="step-cards-grid">
+        <div class="step-card">
+          <span class="step-badge">Step 1</span>
+          <h4>Choose Your Mode</h4>
+          <p>Select <strong>Instant Reader</strong> for immediate multi-language playback, or pick <strong>AI Voice Generator</strong> if you want realistic narration with a downloadable WAV file.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-badge">Step 2</span>
+          <h4>Paste Your Script</h4>
+          <p>Type or paste your text into the editor. Use commas and periods naturally so the speech engine adds realistic breathing pauses between phrases.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-badge">Step 3</span>
+          <h4>Pick Voice & Speed</h4>
+          <p>Select your preferred narrator and adjust reading speed (from 0.7x slow narration up to 1.5x–2.0x brisk pacing) to match your project tone.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-badge">Step 4</span>
+          <h4>Listen or Download WAV</h4>
+          <p>Click <strong>Speak Now</strong> for live playback, or click <strong>Generate AI Voice</strong> to preview the synthesized clip in the audio player and download the WAV file.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Two-Column Specialized Topics -->
+    <div class="topics-grid">
+      <div class="topic-card">
+        <h3>⚡ Instant Reader vs. AI Voice Generator</h3>
+        <p>Choosing the right mode depends on your goal. <strong>Instant Reader</strong> taps directly into your operating system's speech voices, making it lightweight, instantaneous, and compatible with dozens of languages—ideal for proofreading or accessibility. <strong>AI Voice Generator</strong> runs an on-device neural voice model specifically tuned for natural English intonation, rhythm, and studio clarity, producing raw audio waveforms you can save permanently.</p>
+      </div>
+
+      <div class="topic-card">
+        <h3>🎬 Voiceovers for YouTube, Shorts & Podcasts</h3>
+        <p>Creators regularly pair our <strong>AI voice generator</strong> with other utilities on MiMusic.net to build complete audio workflows. After downloading your 24kHz WAV narration, you can trim dead silence with our <a href="/audio-trimmer/" style="color: var(--accent); font-weight: 700; text-decoration: none;">Audio Trimmer</a>, fine-tune presence with our <a href="/vocal-clarity/" style="color: var(--accent); font-weight: 700; text-decoration: none;">Vocal Clarity</a> processor, or balance loudness using our <a href="/volume-booster/" style="color: var(--accent); font-weight: 700; text-decoration: none;">Volume Booster</a>.</p>
+      </div>
+
+      <div class="topic-card">
+        <h3>📖 Proofreading & Accessibility Benefits</h3>
+        <p>Listening to your own writing is one of the fastest ways to spot awkward phrasing, repeated words, and missing punctuation that your eyes skip over on screen. Students, writers, and non-native English speakers also use browser-based <strong>text readers</strong> to study long notes hands-free, practice pronunciation, and reduce eye strain during extended reading sessions.</p>
+      </div>
+
+      <div class="topic-card">
+        <h3>🛡️ Why Client-Side TTS Protects Your Scripts</h3>
+        <p>Most online text-to-speech websites transmit every sentence you type to third-party cloud APIs, where scripts may be logged or rate-limited. Because MiMusic.net processes speech synthesis locally inside your browser using WebAssembly and cached model weights, confidential business drafts, private study notes, and unreleased scripts stay strictly on your own device.</p>
+      </div>
+    </div>
+
+    <!-- Pro Tips Callout Box -->
+    <div class="callout-box">
+      <h3>🎙️ Pro Tips for Natural-Sounding AI Voiceovers</h3>
+      <p>Small formatting adjustments inside your script can dramatically improve the rhythm and realism of any neural <strong>text to speech</strong> voice:</p>
+      <ul>
+        <li><strong>Use Punctuation Intentionally:</strong> Add commas for brief breaths, periods for full stops, and question marks to trigger natural upward inflection at the end of a sentence.</li>
+        <li><strong>Spell Out Tricky Acronyms:</strong> If an abbreviation sounds unnatural, write it phonetically or add spaces (for example, writing "U S A" or "A I" instead of compact letters when needed).</li>
+        <li><strong>Break Up Long Paragraphs:</strong> Shorter sentences (12–22 words) consistently produce smoother pacing and clearer emphasis than run-on sentences.</li>
+        <li><strong>Export in Clean Segments:</strong> For multi-minute narrations on mobile devices, generating 2 to 3 paragraphs per WAV file keeps synthesis fast and makes video timeline editing easier.</li>
+      </ul>
+    </div>
+
+    <!-- Frequently Asked Questions Accordion -->
+    <div class="faq-wrapper-card">
+      <h2 style="font-size: 1.8rem; font-weight: 900; color: var(--text-dark); margin-bottom: 10px;">Frequently Asked Questions</h2>
+      <div class="faq-container">
+        <div class="faq-item">
+          <button class="faq-question" type="button" onclick="toggleFaq(this)">
+            <span>Is this online text to speech tool completely free and private?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Both Instant Reader and AI Voice Generator run 100% locally inside your web browser. Your text is never uploaded to external servers, and there are no accounts, watermarks, or paid tiers required.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" onclick="toggleFaq(this)">
+            <span>Why does AI Voice Generator take a few seconds on first use?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>To keep the tool completely free and private without remote servers, your browser downloads and caches the compact neural voice model locally the first time you generate AI audio. Once cached, subsequent generations start right away.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" onclick="toggleFaq(this)">
+            <span>Why can I download WAV files in AI Voice Generator but not in Instant Reader?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Instant Reader relies on the browser's built-in Web Speech API, which streams speech straight to your speakers without allowing web pages to capture the audio stream. AI Voice Generator renders raw PCM audio locally, enabling direct lossless WAV downloads.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" onclick="toggleFaq(this)">
+            <span>Can I use the downloaded WAV voiceovers in YouTube videos or podcasts?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. The exported 24kHz uncompressed WAV files are clean and compatible with all major video editors (CapCut, Premiere Pro, DaVinci Resolve) and audio workstations without needing conversion.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" onclick="toggleFaq(this)">
+            <span>What if AI Voice Generator feels slow on an older phone?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Neural synthesis uses your device's CPU. On older smartphones, keep scripts under 800–1,000 characters per export for smooth performance, or use the Instant Reader tab for effortless zero-latency playback.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logotype" style="margin-bottom: 16px;">
+          <div class="logo-wave">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
+        </a>
+        <p style="margin-bottom: 16px; line-height: 1.6;">Your independent educational guide to mobile audio playback and a suite of privacy-first, browser-based DSP utilities.</p>
+        <p style="font-weight: 600; color: var(--text-dark);">Contact: info@mimusic.net</p>
+      </div>
+      <div class="footer-col">
+        <h5>Popular Tools</h5>
+        <ul>
+          <li><a href="/volume-booster/">Volume Booster</a></li>
+          <li><a href="/speaker-cleaner/">Speaker Cleaner</a></li>
+          <li><a href="/8d-audio/">8D Spatial Audio</a></li>
+          <li><a href="/pitch-shifter/">Pitch & Tempo</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Analysis & Fixes</h5>
+        <ul>
+          <li><a href="/vocal-clarity/">Vocal Clarity</a></li>
+          <li><a href="/video-to-audio/">Video to Audio</a></li>
+          <li><a href="/decibel-meter/">Decibel Meter</a></li>
+          <li><a href="/audio-latency/">Latency Test</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Legal & Resources</h5>
+        <ul>
+          <li><a href="/privacy.html">Privacy Policy</a></li>
+          <li><a href="/terms.html">Terms of Service</a></li>
+          <li><a href="/contact.html">Contact Us</a></li>
+          <li><a href="/about.html">About Mi Music</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 MiMusic.net. Independent audio guides and web tools.</p>
+    </div>
+  </footer>
+
+  <!-- Client-Side Dual TTS Logic (Instant Web Speech API + Local AI WASM Generator) -->
+  <script type="module">
+    // Mobile Menu Controls
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const overlay = document.getElementById('overlay');
+    function toggleMenu() {
+      mobileMenu.classList.toggle('open');
+      overlay.classList.toggle('active');
+    }
+    menuBtn.addEventListener('click', toggleMenu);
+    overlay.addEventListener('click', toggleMenu);
+
+    // Expose FAQ Toggle Globally
+    window.toggleFaq = function (button) {
+      button.parentElement.classList.toggle('active');
+    };
+
+    // Shared Textarea & Presets
+    const ttsText = document.getElementById('ttsText');
+    const charCounter = document.getElementById('charCounter');
+    const btnClearText = document.getElementById('btnClearText');
+
+    const presets = {
+      welcome: "Welcome to MiMusic.net! Type or paste any script here to hear it read aloud instantly, or switch to the AI Voice Generator tab to synthesize natural studio-quality speech and download it as a clean WAV audio file.",
+      youtube: "Did you know your browser can generate studio-quality voiceovers without uploading a single word to the cloud? Today, we are testing a free client-side audio toolkit that runs right on your device.",
+      podcast: "Thanks for listening to today's episode. If you enjoyed this breakdown, make sure to share it with a friend and visit MiMusic dot net for free browser-based sound testing and audio tools."
+    };
+
+    function updateCounter() {
+      const val = ttsText.value.trim();
+      const chars = ttsText.value.length;
+      const words = val ? val.split(/\s+/).length : 0;
+      charCounter.textContent = `${chars.toLocaleString()} chars • ${words.toLocaleString()} words`;
+    }
+    ttsText.addEventListener('input', updateCounter);
+    updateCounter();
+
+    document.querySelectorAll('.chip-btn[data-preset]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        ttsText.value = presets[btn.dataset.preset] || '';
+        updateCounter();
+      });
+    });
+
+    btnClearText.addEventListener('click', () => {
+      ttsText.value = '';
+      updateCounter();
+      ttsText.focus();
+    });
+
+    // Mode Tabs Switching
+    const tabInstant = document.getElementById('tabInstant');
+    const tabAi = document.getElementById('tabAi');
+    const panelInstant = document.getElementById('panelInstant');
+    const panelAi = document.getElementById('panelAi');
+
+    function switchMode(mode) {
+      const isInstant = mode === 'instant';
+      tabInstant.classList.toggle('active', isInstant);
+      tabAi.classList.toggle('active', !isInstant);
+      tabInstant.setAttribute('aria-selected', String(isInstant));
+      tabAi.setAttribute('aria-selected', String(!isInstant));
+      panelInstant.classList.toggle('active', isInstant);
+      panelAi.classList.toggle('active', !isInstant);
+    }
+
+    tabInstant.addEventListener('click', () => switchMode('instant'));
+    tabAi.addEventListener('click', () => switchMode('ai'));
+
+    // =========================================================
+    // ENGINE 1: INSTANT READER (Web Speech API)
+    // =========================================================
+    const instantVoiceSelect = document.getElementById('instantVoice');
+    const instantRate = document.getElementById('instantRate');
+    const instantRateVal = document.getElementById('instantRateVal');
+    const instantPitch = document.getElementById('instantPitch');
+    const instantPitchVal = document.getElementById('instantPitchVal');
+    const btnInstantPlay = document.getElementById('btnInstantPlay');
+    const btnInstantPause = document.getElementById('btnInstantPause');
+    const btnInstantStop = document.getElementById('btnInstantStop');
+    const instantStatus = document.getElementById('instantStatus');
+
+    let availableVoices = [];
+    let isPaused = false;
+
+    instantRate.addEventListener('input', () => {
+      instantRateVal.textContent = `${parseFloat(instantRate.value).toFixed(1)}x`;
+    });
+    instantPitch.addEventListener('input', () => {
+      instantPitchVal.textContent = parseFloat(instantPitch.value).toFixed(1);
+    });
+
+    function populateInstantVoices() {
+      if (!('speechSynthesis' in window)) {
+        instantVoiceSelect.innerHTML = '<option value="">Not supported in this browser</option>';
+        btnInstantPlay.disabled = true;
+        instantStatus.textContent = 'Web Speech API is unavailable in this browser. Try AI Voice Generator.';
+        instantStatus.className = 'status-pill error';
+        return;
+      }
+
+      const voices = window.speechSynthesis.getVoices();
+      if (!voices.length) return;
+
+      // Prioritize English voices at the top while keeping all languages available
+      availableVoices = [...voices].sort((a, b) => {
+        const aEn = a.lang.toLowerCase().startsWith('en') ? 0 : 1;
+        const bEn = b.lang.toLowerCase().startsWith('en') ? 0 : 1;
+        if (aEn !== bEn) return aEn - bEn;
+        return a.name.localeCompare(b.name);
+      });
+
+      const prevValue = instantVoiceSelect.value;
+      instantVoiceSelect.innerHTML = '';
+
+      availableVoices.forEach((voice, idx) => {
+        const opt = document.createElement('option');
+        opt.value = String(idx);
+        opt.textContent = `${voice.name} (${voice.lang})`;
+        instantVoiceSelect.appendChild(opt);
+      });
+
+      if (prevValue && instantVoiceSelect.options[prevValue]) {
+        instantVoiceSelect.value = prevValue;
+      }
+    }
+
+    if ('speechSynthesis' in window) {
+      populateInstantVoices();
+      window.speechSynthesis.onvoiceschanged = populateInstantVoices;
+    } else {
+      populateInstantVoices();
+    }
+
+    function resetInstantUI(msg = 'Ready for instant playback', isErr = false) {
+      isPaused = false;
+      btnInstantPlay.textContent = '▶ Speak Now';
+      btnInstantPause.textContent = '⏸ Pause';
+      btnInstantPause.disabled = true;
+      btnInstantStop.disabled = true;
+      instantStatus.textContent = msg;
+      instantStatus.className = isErr ? 'status-pill error' : 'status-pill';
+    }
+
+    btnInstantPlay.addEventListener('click', () => {
+      const text = ttsText.value.trim();
+      if (!text) {
+        resetInstantUI('Please enter some text first.', true);
+        return;
+      }
+
+      if (!('speechSynthesis' in window)) return;
+
+      if (isPaused && window.speechSynthesis.paused) {
+        window.speechSynthesis.resume();
+        isPaused = false;
+        btnInstantPause.textContent = '⏸ Pause';
+        instantStatus.textContent = 'Speaking...';
+        instantStatus.className = 'status-pill active';
+        return;
+      }
+
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      const selectedIdx = parseInt(instantVoiceSelect.value, 10);
+      if (!isNaN(selectedIdx) && availableVoices[selectedIdx]) {
+        utterance.voice = availableVoices[selectedIdx];
+      }
+      utterance.rate = parseFloat(instantRate.value);
+      utterance.pitch = parseFloat(instantPitch.value);
+
+      utterance.onstart = () => {
+        isPaused = false;
+        btnInstantPause.disabled = false;
+        btnInstantStop.disabled = false;
+        btnInstantPause.textContent = '⏸ Pause';
+        instantStatus.textContent = 'Speaking live in browser...';
+        instantStatus.className = 'status-pill active';
+      };
+      utterance.onend = () => resetInstantUI('Finished speaking.');
+      utterance.onerror = (e) => {
+        if (e.error !== 'interrupted' && e.error !== 'canceled') {
+          resetInstantUI('Playback error occurred. Please try another voice.', true);
+        }
+      };
+
+      window.speechSynthesis.speak(utterance);
+    });
+
+    btnInstantPause.addEventListener('click', () => {
+      if (!('speechSynthesis' in window)) return;
+      if (!isPaused && window.speechSynthesis.speaking) {
+        window.speechSynthesis.pause();
+        isPaused = true;
+        btnInstantPause.textContent = '▶ Resume';
+        instantStatus.textContent = 'Playback paused.';
+        instantStatus.className = 'status-pill';
+      } else if (isPaused) {
+        window.speechSynthesis.resume();
+        isPaused = false;
+        btnInstantPause.textContent = '⏸ Pause';
+        instantStatus.textContent = 'Speaking live in browser...';
+        instantStatus.className = 'status-pill active';
+      }
+    });
+
+    btnInstantStop.addEventListener('click', () => {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+      resetInstantUI('Playback stopped.');
+    });
+
+    // =========================================================
+    // ENGINE 2: AI VOICE GENERATOR (Client-Side Neural WASM + WAV)
+    // =========================================================
+    const aiVoiceSelect = document.getElementById('aiVoice');
+    const aiSpeed = document.getElementById('aiSpeed');
+    const aiSpeedVal = document.getElementById('aiSpeedVal');
+    const btnAiGenerate = document.getElementById('btnAiGenerate');
+    const aiProgressWrap = document.getElementById('aiProgressWrap');
+    const aiProgressLabel = document.getElementById('aiProgressLabel');
+    const aiProgressPct = document.getElementById('aiProgressPct');
+    const aiProgressFill = document.getElementById('aiProgressFill');
+    const aiStatus = document.getElementById('aiStatus');
+    const aiResultCard = document.getElementById('aiResultCard');
+    const aiResultMeta = document.getElementById('aiResultMeta');
+    const aiAudioPlayer = document.getElementById('aiAudioPlayer');
+    const aiDownloadBtn = document.getElementById('aiDownloadBtn');
+
+    let aiEngine = null;
+    let currentBlobUrl = null;
+
+    aiSpeed.addEventListener('input', () => {
+      aiSpeedVal.textContent = `${parseFloat(aiSpeed.value).toFixed(2)}x`;
+    });
+
+    function setAiProgress(percent, label) {
+      const clamped = Math.max(0, Math.min(100, Math.round(percent)));
+      aiProgressWrap.classList.add('visible');
+      aiProgressFill.style.width = `${clamped}%`;
+      aiProgressPct.textContent = `${clamped}%`;
+      if (label) aiProgressLabel.textContent = label;
+    }
+
+    // Split longer text into natural sentence chunks for fast, reliable client-side synthesis
+    function splitTextIntoChunks(text, maxLen = 280) {
+      const sentences = text.match(/[^.!?]+[.!?]*\s*/g) || [text];
+      const chunks = [];
+      let current = '';
+
+      for (const s of sentences) {
+        const clean = s.trim();
+        if (!clean) continue;
+        if ((current + ' ' + clean).trim().length <= maxLen) {
+          current = (current + ' ' + clean).trim();
+        } else {
+          if (current) chunks.push(current);
+          if (clean.length <= maxLen) {
+            current = clean;
+          } else {
+            // Hard-split exceptionally long run-on sentences by words
+            const words = clean.split(/\s+/);
+            let sub = '';
+            for (const w of words) {
+              if ((sub + ' ' + w).trim().length <= maxLen) {
+                sub = (sub + ' ' + w).trim();
+              } else {
+                if (sub) chunks.push(sub);
+                sub = w;
+              }
+            }
+            current = sub;
+          }
+        }
+      }
+      if (current) chunks.push(current);
+      return chunks;
+    }
+
+    // Encode Float32Array PCM samples into a standard 16-bit mono WAV Blob
+    function encodeWAV(samples, sampleRate) {
+      const buffer = new ArrayBuffer(44 + samples.length * 2);
+      const view = new DataView(buffer);
+
+      function writeStr(offset, str) {
+        for (let i = 0; i < str.length; i++) {
+          view.setUint8(offset + i, str.charCodeAt(i));
+        }
+      }
+
+      writeStr(0, 'RIFF');
+      view.setUint32(4, 36 + samples.length * 2, true);
+      writeStr(8, 'WAVE');
+      writeStr(12, 'fmt ');
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true); // PCM
+      view.setUint16(22, 1, true); // Mono
+      view.setUint32(24, sampleRate, true);
+      view.setUint32(28, sampleRate * 2, true);
+      view.setUint16(32, 2, true);
+      view.setUint16(34, 16, true);
+      writeStr(36, 'data');
+      view.setUint32(40, samples.length * 2, true);
+
+      let offset = 44;
+      for (let i = 0; i < samples.length; i++, offset += 2) {
+        const s = Math.max(-1, Math.min(1, samples[i]));
+        view.setInt16(offset, s < 0 ? s * 0x8000 : s * 0x7FFF, true);
+      }
+      return new Blob([view], { type: 'audio/wav' });
+    }
+
+    function mergeAudioChunks(arrays, sampleRate) {
+      const gapSamples = Math.floor(sampleRate * 0.18);
+      const totalLength = arrays.reduce((sum, arr) => sum + arr.length, 0) + gapSamples * Math.max(0, arrays.length - 1);
+      const merged = new Float32Array(totalLength);
+      let pos = 0;
+      arrays.forEach((arr, idx) => {
+        merged.set(arr, pos);
+        pos += arr.length;
+        if (idx < arrays.length - 1) pos += gapSamples;
+      });
+      return merged;
+    }
+
+    btnAiGenerate.addEventListener('click', async () => {
+      const text = ttsText.value.trim();
+      if (!text) {
+        aiStatus.textContent = 'Please enter some English text before generating.';
+        aiStatus.className = 'status-pill error';
+        return;
+      }
+
+      btnAiGenerate.disabled = true;
+      aiResultCard.classList.remove('visible');
+      aiStatus.className = 'status-pill active';
+
+      try {
+        // Load & cache neural voice engine on first run
+        if (!aiEngine) {
+          aiStatus.textContent = 'First-time setup: downloading and caching local AI voice model...';
+          setAiProgress(5, 'Loading AI voice runtime...');
+
+          const { KokoroTTS } = await import('https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/+esm');
+
+          aiEngine = await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', {
+            dtype: 'q8',
+            device: 'wasm',
+            progress_callback: (info) => {
+              if (info && typeof info.progress === 'number') {
+                setAiProgress(info.progress, `Caching AI voice model locally (${Math.round(info.progress)}%)...`);
+              } else if (info && info.status === 'ready') {
+                setAiProgress(100, 'AI voice model cached and ready!');
+              }
+            }
+          });
+        }
+
+        const voice = aiVoiceSelect.value;
+        const speed = parseFloat(aiSpeed.value);
+        const chunks = splitTextIntoChunks(text, 280);
+        const audioParts = [];
+        let sampleRate = 24000;
+
+        for (let i = 0; i < chunks.length; i++) {
+          const pct = Math.round(((i) / chunks.length) * 100);
+          setAiProgress(Math.max(10, pct), `Synthesizing audio segment ${i + 1} of ${chunks.length}...`);
+          aiStatus.textContent = `Synthesizing voice locally (${i + 1}/${chunks.length})...`;
+
+          const result = await aiEngine.generate(chunks[i], { voice, speed });
+          if (result && result.audio) {
+            audioParts.push(result.audio);
+            if (result.sampling_rate) sampleRate = result.sampling_rate;
+          }
+        }
+
+        setAiProgress(100, 'Encoding lossless WAV file...');
+        const mergedSamples = mergeAudioChunks(audioParts, sampleRate);
+        const wavBlob = encodeWAV(mergedSamples, sampleRate);
+
+        if (currentBlobUrl) URL.revokeObjectURL(currentBlobUrl);
+        currentBlobUrl = URL.createObjectURL(wavBlob);
+
+        const durationSec = (mergedSamples.length / sampleRate).toFixed(1);
+        const sizeKb = Math.round(wavBlob.size / 1024);
+        const sizeLabel = sizeKb > 1024 ? `${(sizeKb / 1024).toFixed(2)} MB` : `${sizeKb} KB`;
+
+        aiAudioPlayer.src = currentBlobUrl;
+        aiDownloadBtn.href = currentBlobUrl;
+        aiDownloadBtn.download = `mimusic-${voice}-voice.wav`;
+        aiResultMeta.textContent = `Ready • ${durationSec}s duration • ${sizeLabel} (24kHz WAV)`;
+
+        aiResultCard.classList.add('visible');
+        aiProgressWrap.classList.remove('visible');
+        aiStatus.textContent = 'Voice synthesis complete! Preview or download below.';
+        aiStatus.className = 'status-pill active';
+
+      } catch (err) {
+        console.error('AI TTS Error:', err);
+        aiProgressWrap.classList.remove('visible');
+        aiStatus.textContent = 'Could not load the local AI model on this connection/device. Try Instant Reader for immediate playback, or refresh and retry.';
+        aiStatus.className = 'status-pill error';
+      } finally {
+        btnAiGenerate.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
