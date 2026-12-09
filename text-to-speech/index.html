@@ -16,6 +16,7 @@
   <meta property="og:title" content="Text to Speech Online: Free AI Voice Generator | MiMusic.net">
   <meta property="og:description" content="Free browser-based Text to Speech with both Instant Playback and downloadable natural AI voices. 100% private and client-side.">
   <meta property="og:site_name" content="MiMusic.net">
+  <meta property="og:image" content="https://mimusic.net/text-to-speech/text-to-speech-banner.jpg">
 
   <!-- Inline SVG Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-size='20' font-weight='900' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
@@ -29,6 +30,7 @@
         "@type": "WebApplication",
         "name": "MiMusic Online Text to Speech & AI Voice Generator",
         "url": "https://mimusic.net/text-to-speech/",
+        "image": "https://mimusic.net/text-to-speech/text-to-speech-banner.jpg",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "All",
         "browserRequirements": "Requires modern browser with JavaScript and WebAssembly support",
@@ -472,6 +474,10 @@
     .feature-box h4 { font-size: 1.05rem; font-weight: 800; color: var(--text-dark); margin-bottom: 4px; }
     .feature-box p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.55; }
 
+    /* Feature Banner Image */
+    .feature-wrapper { max-width: 880px; margin: 10px auto 50px; padding: 0 24px; text-align: center; }
+    .feature-image { width: 100%; border-radius: 28px; box-shadow: 0 22px 45px -10px rgba(79, 70, 229, 0.18), 0 0 0 1.5px var(--glass-border); display: block; }
+
     /* SEO Article Layout */
     .content-container { max-width: 1000px; margin: 0 auto 70px; padding: 0 24px; }
     .content-hero-card { background: var(--surface-glass); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border: 1px solid var(--glass-border); border-radius: 26px; padding: 38px; box-shadow: var(--glass-shadow); margin-bottom: 26px; }
@@ -729,6 +735,11 @@
       </div>
     </div>
   </section>
+
+  <!-- Tool Feature Banner -->
+  <div class="feature-wrapper">
+    <img src="text-to-speech-banner.jpg" alt="Online text to speech and AI voice generator audio waveform visualizer" class="feature-image" loading="lazy">
+  </div>
 
   <!-- Comprehensive SEO Guide Content -->
   <section class="content-container">
@@ -1016,7 +1027,6 @@
       const voices = window.speechSynthesis.getVoices();
       if (!voices.length) return;
 
-      // Prioritize English voices at the top while keeping all languages available
       availableVoices = [...voices].sort((a, b) => {
         const aEn = a.lang.toLowerCase().startsWith('en') ? 0 : 1;
         const bEn = b.lang.toLowerCase().startsWith('en') ? 0 : 1;
@@ -1157,7 +1167,6 @@
       if (label) aiProgressLabel.textContent = label;
     }
 
-    // Split longer text into natural sentence chunks for fast, reliable client-side synthesis
     function splitTextIntoChunks(text, maxLen = 280) {
       const sentences = text.match(/[^.!?]+[.!?]*\s*/g) || [text];
       const chunks = [];
@@ -1173,7 +1182,6 @@
           if (clean.length <= maxLen) {
             current = clean;
           } else {
-            // Hard-split exceptionally long run-on sentences by words
             const words = clean.split(/\s+/);
             let sub = '';
             for (const w of words) {
@@ -1192,7 +1200,6 @@
       return chunks;
     }
 
-    // Encode Float32Array PCM samples into a standard 16-bit mono WAV Blob
     function encodeWAV(samples, sampleRate) {
       const buffer = new ArrayBuffer(44 + samples.length * 2);
       const view = new DataView(buffer);
@@ -1208,8 +1215,8 @@
       writeStr(8, 'WAVE');
       writeStr(12, 'fmt ');
       view.setUint32(16, 16, true);
-      view.setUint16(20, 1, true); // PCM
-      view.setUint16(22, 1, true); // Mono
+      view.setUint16(20, 1, true);
+      view.setUint16(22, 1, true);
       view.setUint32(24, sampleRate, true);
       view.setUint32(28, sampleRate * 2, true);
       view.setUint16(32, 2, true);
@@ -1251,7 +1258,6 @@
       aiStatus.className = 'status-pill active';
 
       try {
-        // Load & cache neural voice engine on first run
         if (!aiEngine) {
           aiStatus.textContent = 'First-time setup: downloading and caching local AI voice model...';
           setAiProgress(5, 'Loading AI voice runtime...');
@@ -1278,7 +1284,7 @@
         let sampleRate = 24000;
 
         for (let i = 0; i < chunks.length; i++) {
-          const pct = Math.round(((i) / chunks.length) * 100);
+          const pct = Math.round((i / chunks.length) * 100);
           setAiProgress(Math.max(10, pct), `Synthesizing audio segment ${i + 1} of ${chunks.length}...`);
           aiStatus.textContent = `Synthesizing voice locally (${i + 1}/${chunks.length})...`;
 
