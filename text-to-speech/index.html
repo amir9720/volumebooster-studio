@@ -17,14 +17,14 @@
 
   <!-- Primary SEO Title, Keywords, and Description -->
   <title>Text to Speech Online: Free AI Voice Generator | MiMusic.net</title>
-  <meta name="keywords" content="text to speech, free text to speech online, ai voice generator, online tts, text to speech wav download, realistic ai voices, browser text reader, convert text to audio, free voiceover generator, client-side tts, web speech api reader, natural speech synthesis">
-  <meta name="description" content="Convert text to natural speech online for free. Use our Instant Reader for immediate playback or our client-side AI Voice Generator to download WAV audio with zero server uploads.">
+  <meta name="keywords" content="text to speech, free text to speech online, ai voice generator, online tts, text to speech wav download, realistic ai voices, share voice note telegram whatsapp, browser text reader, convert text to audio, free voiceover generator, client-side tts, natural speech synthesis">
+  <meta name="description" content="Convert text to natural speech online for free. Generate studio-quality AI voiceovers with WAV download and direct sharing to Telegram, WhatsApp, and Instagram, or use Instant Reader with zero server uploads.">
 
   <!-- Open Graph Metadata -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mimusic.net/text-to-speech/">
   <meta property="og:title" content="Text to Speech Online: Free AI Voice Generator | MiMusic.net">
-  <meta property="og:description" content="Free browser-based Text to Speech with both Instant Playback and downloadable natural AI voices. 100% private and client-side.">
+  <meta property="og:description" content="Free browser-based Text to Speech with downloadable natural AI voices, instant sharing to messaging apps, and live browser reading. 100% private.">
   <meta property="og:site_name" content="MiMusic.net">
   <meta property="og:image" content="https://mimusic.net/text-to-speech/text-to-speech-banner.jpg">
 
@@ -48,7 +48,7 @@
           "price": "0",
           "priceCurrency": "USD"
         },
-        "description": "Free client-side text-to-speech utility offering instant browser voice playback and downloadable AI-generated WAV audio with complete privacy."
+        "description": "Free client-side text-to-speech utility offering downloadable AI-generated WAV audio, direct mobile sharing to Telegram, WhatsApp, and Instagram, plus instant browser voice playback."
       },
       {
         "@type": "FAQPage",
@@ -58,7 +58,15 @@
             "name": "Is this online text to speech tool completely free and private?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Both Instant Reader and AI Voice Generator run 100% locally inside your web browser. Your text is never uploaded to external servers, and there are no subscriptions or hidden fees."
+              "text": "Yes. Both AI Voice Generator and Instant Reader run 100% locally inside your web browser. Your text is never uploaded to external servers, and there are no subscriptions or hidden fees."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I share generated voice audio directly to Telegram, WhatsApp, or Instagram?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. After generating audio in AI Voice Generator, tap the Share Voice button on your smartphone to open your device's native share sheet and send the audio file directly into Telegram, WhatsApp, Instagram Direct, or any installed messenger."
             }
           },
           {
@@ -71,18 +79,10 @@
           },
           {
             "@type": "Question",
-            "name": "Why can I download audio in AI Voice Generator but not in Instant Reader?",
+            "name": "Why can I download and share audio in AI Voice Generator but not in Instant Reader?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Instant Reader uses your browser's built-in Web Speech API, which routes audio directly to your speakers without exposing raw audio data for saving. AI Voice Generator synthesizes raw PCM waveforms locally, allowing direct lossless WAV file downloads."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I use the downloaded WAV voiceovers for YouTube videos or podcasts?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The synthesized WAV audio files are clean, uncompressed 24kHz audio ready to import into video editors, podcast timelines, presentations, or e-learning modules."
+              "text": "Instant Reader uses your browser's built-in Web Speech API, which routes audio directly to your speakers without exposing raw audio data for saving. AI Voice Generator synthesizes raw PCM waveforms locally, allowing direct lossless WAV file downloads and sharing."
             }
           },
           {
@@ -404,7 +404,35 @@
     .status-pill.active { color: var(--accent); }
     .status-pill.error { color: #dc2626; }
 
-    /* AI Progress & Output Card */
+    /* Switch Helper inside Instant Reader */
+    .instant-hint-bar {
+      margin-top: 18px;
+      padding: 13px 18px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px dashed rgba(99, 102, 241, 0.4);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+    .btn-switch-inline {
+      background: rgba(79, 70, 229, 0.1);
+      color: var(--accent);
+      border: 1px solid rgba(79, 70, 229, 0.25);
+      padding: 7px 14px;
+      border-radius: 50px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .btn-switch-inline:hover { background: var(--accent); color: #ffffff; }
+
+    /* AI Progress & Persistent Export/Share Card */
     .progress-wrap {
       display: none;
       margin-top: 18px;
@@ -438,42 +466,127 @@
     }
 
     .ai-result-card {
-      display: none;
-      margin-top: 22px;
-      background: rgba(255, 255, 255, 0.92);
-      border: 1.5px solid rgba(79, 70, 229, 0.28);
-      border-radius: 20px;
+      margin-top: 20px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1.5px solid rgba(79, 70, 229, 0.22);
+      border-radius: 22px;
       padding: 20px;
-      box-shadow: 0 10px 25px rgba(79, 70, 229, 0.08);
+      box-shadow: 0 10px 25px rgba(79, 70, 229, 0.06);
       text-align: center;
+      transition: border-color 0.25s ease;
     }
-    .ai-result-card.visible { display: block; }
+    .ai-result-card.ready {
+      border-color: rgba(16, 185, 129, 0.45);
+      background: rgba(255, 255, 255, 0.96);
+    }
     .ai-result-meta {
       font-size: 0.88rem;
       font-weight: 700;
-      color: var(--text-dark);
-      margin-bottom: 12px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
     }
+    .ai-result-card.ready .ai-result-meta { color: #059669; }
+
     .ai-audio-player {
+      display: none;
       width: 100%;
       margin-bottom: 16px;
       border-radius: 12px;
     }
+    .ai-result-card.ready .ai-audio-player { display: block; }
+
+    .export-actions {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
     .btn-download {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 8px;
       background: linear-gradient(135deg, #059669 0%, #10b981 100%);
       color: #ffffff;
-      text-decoration: none;
-      padding: 13px 28px;
+      border: none;
+      padding: 13px 26px;
       border-radius: 50px;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       font-weight: 800;
-      box-shadow: 0 8px 20px -4px rgba(16, 185, 129, 0.45);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      cursor: pointer;
+      box-shadow: 0 8px 20px -4px rgba(16, 185, 129, 0.42);
+      transition: all 0.2s ease;
     }
-    .btn-download:hover { transform: translateY(-2px); box-shadow: 0 12px 24px -4px rgba(16, 185, 129, 0.55); }
+    .btn-download:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 12px 24px -4px rgba(16, 185, 129, 0.55); }
+    .btn-download:disabled {
+      background: #cbd5e1;
+      color: #64748b;
+      box-shadow: none;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-share {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+      color: #ffffff;
+      border: none;
+      padding: 13px 26px;
+      border-radius: 50px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 8px 20px -4px rgba(37, 99, 235, 0.42);
+      transition: all 0.2s ease;
+    }
+    .btn-share:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 12px 24px -4px rgba(37, 99, 235, 0.55); }
+    .btn-share:disabled {
+      background: #cbd5e1;
+      color: #64748b;
+      box-shadow: none;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .share-subtext {
+      margin-top: 10px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Desktop / Fallback Quick Messenger Links */
+    .share-fallback-row {
+      display: none;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .share-fallback-row.visible { display: flex; }
+    .messenger-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 50px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: #ffffff;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    .messenger-chip:hover { transform: translateY(-2px); opacity: 0.92; }
+    .messenger-chip.tg { background: #229ED9; }
+    .messenger-chip.wa { background: #25D366; }
+    .messenger-chip.ig { background: linear-gradient(135deg, #f58529 0%, #dd2a7b 55%, #8134af 100%); }
 
     /* Key Feature Cards */
     .features-row { max-width: 1000px; margin: 10px auto 50px; padding: 0 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
@@ -577,6 +690,8 @@
       .footer-grid { grid-template-columns: 1fr; }
       .features-row { grid-template-columns: 1fr; }
       .mode-tabs { grid-template-columns: 1fr; }
+      .export-actions { flex-direction: column; width: 100%; }
+      .btn-download, .btn-share { width: 100%; }
     }
   </style>
 </head>
@@ -622,27 +737,27 @@
   <main class="workspace">
     <div class="tool-container">
       <h1 class="tool-title">Online Text to Speech</h1>
-      <p class="tool-desc">Convert written text into clear spoken audio right in your browser. Choose instant playback for quick reading or generate natural AI voiceovers with free WAV download.</p>
+      <p class="tool-desc">Convert written text into clear spoken audio right in your browser. Generate natural AI voiceovers to download as WAV or share directly to messaging apps, or use Instant Reader for immediate playback.</p>
 
       <!-- Important User Notice Box -->
       <div class="notice-box" role="note" aria-label="Quick Note">
         <span class="notice-icon">ℹ️</span>
         <div class="notice-content">
           <strong>Quick Note:</strong> Everything runs <strong>100% locally in your browser</strong> with complete privacy and zero server uploads.
-          <strong>Instant Reader</strong> starts speaking immediately with no wait (live playback only, no file download).
-          <strong>AI Voice Generator</strong> creates natural studio-style English speech with a <strong>WAV download</strong> button—first-time use takes a few seconds to cache the voice model on your device, after which it runs smoothly.
+          <strong>AI Voice Generator</strong> creates natural English audio with <strong>WAV Download</strong> and <strong>Direct Share</strong> to Telegram, WhatsApp, Instagram, and other messengers—first-time use takes a few seconds to cache the voice model on your device, after which it runs smoothly.
+          <strong>Instant Reader</strong> speaks immediately in multiple languages with no wait (live playback only).
         </div>
       </div>
 
-      <!-- Dual-Engine Mode Tabs -->
+      <!-- Dual-Engine Mode Tabs (AI Voice Generator Active by Default) -->
       <div class="mode-tabs" role="tablist">
-        <button class="mode-tab active" id="tabInstant" role="tab" aria-selected="true" type="button">
+        <button class="mode-tab active" id="tabAi" role="tab" aria-selected="true" type="button">
+          <span class="tab-title">🎙️ AI Voice Generator</span>
+          <span class="tab-sub">Natural English AI • Download & Share WAV</span>
+        </button>
+        <button class="mode-tab" id="tabInstant" role="tab" aria-selected="false" type="button">
           <span class="tab-title">⚡ Instant Reader</span>
           <span class="tab-sub">Zero wait • Multi-language playback</span>
-        </button>
-        <button class="mode-tab" id="tabAi" role="tab" aria-selected="false" type="button">
-          <span class="tab-title">🎙️ AI Voice Generator</span>
-          <span class="tab-sub">Natural English AI • WAV Download</span>
         </button>
       </div>
 
@@ -657,10 +772,74 @@
         <span class="char-counter" id="charCounter">0 chars • 0 words</span>
       </div>
 
-      <textarea id="ttsText" class="tts-textarea" placeholder="Type or paste your text here..." maxlength="5000">Welcome to MiMusic.net! Type or paste any script here to hear it read aloud instantly, or switch to the AI Voice Generator tab to synthesize natural studio-quality speech and download it as a clean WAV audio file.</textarea>
+      <textarea id="ttsText" class="tts-textarea" placeholder="Type or paste your text here..." maxlength="5000">Welcome to MiMusic.net! Type or paste any script here to generate natural studio-quality speech, download it as a clean WAV file, or share the audio directly to Telegram, WhatsApp, and Instagram.</textarea>
 
-      <!-- PANEL 1: Instant Reader (Web Speech API) -->
-      <div class="mode-panel active" id="panelInstant">
+      <!-- PANEL 1 (Default): AI Voice Generator (Client-Side Neural TTS + Download & Share) -->
+      <div class="mode-panel active" id="panelAi">
+        <div class="controls-grid">
+          <div class="control-group">
+            <label class="control-label" for="aiVoice">
+              <span>Studio AI Voice (English)</span>
+            </label>
+            <select id="aiVoice" class="control-select">
+              <option value="af_heart">Heart — US Female (Warm & Natural)</option>
+              <option value="af_bella">Bella — US Female (Clear & Expressive)</option>
+              <option value="af_sarah">Sarah — US Female (Calm Narration)</option>
+              <option value="am_adam">Adam — US Male (Deep Narration)</option>
+              <option value="am_michael">Michael — US Male (Conversational)</option>
+              <option value="bf_emma">Emma — UK Female (Crisp & Clear)</option>
+              <option value="bm_george">George — UK Male (Documentary)</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="aiSpeed">
+              <span>Voice Speed</span>
+              <span class="control-val" id="aiSpeedVal">1.0x</span>
+            </label>
+            <input type="range" id="aiSpeed" class="control-range" min="0.7" max="1.5" step="0.05" value="1.0">
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button type="button" class="btn-main" id="btnAiGenerate">✨ Generate AI Voice</button>
+        </div>
+
+        <div class="progress-wrap" id="aiProgressWrap">
+          <div class="progress-header">
+            <span id="aiProgressLabel">Initializing local AI voice model...</span>
+            <span id="aiProgressPct">0%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="aiProgressFill"></div>
+          </div>
+        </div>
+
+        <div class="status-pill" id="aiStatus">Click "Generate AI Voice" to unlock preview, WAV download, and direct messenger sharing</div>
+
+        <!-- Always-Visible Audio Output, Download & Share Panel -->
+        <div class="ai-result-card" id="aiResultCard">
+          <div class="ai-result-meta" id="aiResultMeta">Generate your voice above to enable Download WAV & Direct Share</div>
+          <audio id="aiAudioPlayer" class="ai-audio-player" controls></audio>
+
+          <div class="export-actions">
+            <button type="button" id="aiDownloadBtn" class="btn-download" disabled>⬇ Download WAV</button>
+            <button type="button" id="aiShareBtn" class="btn-share" disabled>📤 Share Voice</button>
+          </div>
+
+          <p class="share-subtext">On mobile, <strong>Share Voice</strong> opens your share menu to send the audio file directly into <strong>Telegram, WhatsApp, Instagram</strong>, or any chat app.</p>
+
+          <!-- Fallback Quick Links (shown automatically if browser lacks direct file share) -->
+          <div class="share-fallback-row" id="shareFallbackRow">
+            <a href="https://t.me/share/url?url=https%3A%2F%2Fmimusic.net%2Ftext-to-speech%2F&text=Listen%20to%20this%20AI%20voiceover%20created%20on%20MiMusic.net" target="_blank" rel="noopener" class="messenger-chip tg">Open Telegram</a>
+            <a href="https://api.whatsapp.com/send?text=Listen%20to%20this%20AI%20voiceover%20created%20on%20MiMusic.net%20https%3A%2F%2Fmimusic.net%2Ftext-to-speech%2F" target="_blank" rel="noopener" class="messenger-chip wa">Open WhatsApp</a>
+            <a href="https://www.instagram.com/direct/inbox/" target="_blank" rel="noopener" class="messenger-chip ig">Open Instagram</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANEL 2: Instant Reader (Web Speech API) -->
+      <div class="mode-panel" id="panelInstant">
         <div class="controls-grid">
           <div class="control-group">
             <label class="control-label" for="instantVoice">
@@ -694,57 +873,10 @@
           <button type="button" class="btn-secondary btn-danger" id="btnInstantStop" disabled>■ Stop</button>
         </div>
         <div class="status-pill" id="instantStatus">Ready for instant playback</div>
-      </div>
 
-      <!-- PANEL 2: AI Voice Generator (Client-Side Neural TTS + WAV Download) -->
-      <div class="mode-panel" id="panelAi">
-        <div class="controls-grid">
-          <div class="control-group">
-            <label class="control-label" for="aiVoice">
-              <span>Studio AI Voice (English)</span>
-            </label>
-            <select id="aiVoice" class="control-select">
-              <option value="af_heart">Heart — US Female (Warm & Natural)</option>
-              <option value="af_bella">Bella — US Female (Clear & Expressive)</option>
-              <option value="af_sarah">Sarah — US Female (Calm Narration)</option>
-              <option value="am_adam">Adam — US Male (Deep Narration)</option>
-              <option value="am_michael">Michael — US Male (Conversational)</option>
-              <option value="bf_emma">Emma — UK Female (Crisp & Clear)</option>
-              <option value="bm_george">George — UK Male (Documentary)</option>
-            </select>
-          </div>
-
-          <div class="control-group">
-            <label class="control-label" for="aiSpeed">
-              <span>Voice Speed</span>
-              <span class="control-val" id="aiSpeedVal">1.0x</span>
-            </label>
-            <input type="range" id="aiSpeed" class="control-range" min="0.7" max="1.5" step="0.05" value="1.0">
-          </div>
-        </div>
-
-        <div class="action-row">
-          <button type="button" class="btn-main" id="btnAiGenerate">✨ Generate AI Voice & WAV</button>
-        </div>
-
-        <div class="progress-wrap" id="aiProgressWrap">
-          <div class="progress-header">
-            <span id="aiProgressLabel">Initializing local AI voice model...</span>
-            <span id="aiProgressPct">0%</span>
-          </div>
-          <div class="progress-track">
-            <div class="progress-fill" id="aiProgressFill"></div>
-          </div>
-        </div>
-
-        <div class="status-pill" id="aiStatus">Select a voice and click Generate to synthesize downloadable WAV audio</div>
-
-        <div class="ai-result-card" id="aiResultCard">
-          <div class="ai-result-meta" id="aiResultMeta">Audio ready • 24kHz Uncompressed WAV</div>
-          <audio id="aiAudioPlayer" class="ai-audio-player" controls></audio>
-          <div>
-            <a id="aiDownloadBtn" class="btn-download" href="#" download="mimusic-ai-voice.wav">⬇ Download WAV File</a>
-          </div>
+        <div class="instant-hint-bar">
+          <span>Want to <strong>download WAV</strong> or <strong>share the voice</strong> to Telegram, WhatsApp & Instagram?</span>
+          <button type="button" class="btn-switch-inline" id="btnSwitchToAi">Switch to AI Voice Generator →</button>
         </div>
       </div>
     </div>
@@ -760,10 +892,10 @@
       </div>
     </div>
     <div class="feature-box">
-      <span class="f-icon">🎛️</span>
+      <span class="f-icon">📤</span>
       <div>
-        <h4>Dual Speech Engines</h4>
-        <p>Switch seamlessly between zero-latency browser reading and studio-grade neural voice synthesis.</p>
+        <h4>Direct Messenger Sharing</h4>
+        <p>Send synthesized voice audio directly to Telegram, WhatsApp, Instagram, and mobile chat apps in one tap.</p>
       </div>
     </div>
     <div class="feature-box">
@@ -786,38 +918,38 @@
     <!-- Analytical Overview Card -->
     <div class="content-hero-card">
       <h2>Free Online Text to Speech: Natural Voice Synthesis in Your Browser</h2>
-      <p>Converting written content into clear, natural-sounding speech used to require expensive desktop software or paid cloud subscriptions with strict character limits. Today, modern browser technologies—including the native <strong>Web Speech API</strong> and <strong>WebAssembly neural audio engines</strong>—allow you to run a complete <strong>free text to speech online</strong> studio directly inside Chrome, Edge, Safari, or Firefox with zero sign-up required.</p>
-      <p>Our dual-mode <strong>online TTS tool</strong> is built for creators, students, and professionals who need both speed and output quality. If you want to listen to an essay, proofread an article, or hear text in multiple global languages immediately, the <strong>Instant Reader</strong> responds in milliseconds. When you need a polished voiceover file for a video, presentation, or podcast intro, the <strong>AI Voice Generator</strong> synthesizes realistic American and British voices locally on your hardware and exports a ready-to-use <strong>WAV audio file</strong>.</p>
+      <p>Converting written content into clear, natural-sounding speech used to require expensive desktop software or paid cloud subscriptions with strict character limits. Today, modern browser technologies—including <strong>WebAssembly neural audio engines</strong> and the native <strong>Web Speech API</strong>—allow you to run a complete <strong>free text to speech online</strong> studio directly inside Chrome, Edge, Brave, Safari, or Firefox with zero sign-up required.</p>
+      <p>Our dual-mode <strong>online TTS tool</strong> is built for creators, students, and everyday mobile users who need both studio quality and fast sharing. Use the <strong>AI Voice Generator</strong> to synthesize realistic American and British voices locally on your hardware, download a clean <strong>WAV audio file</strong>, or send the voice directly into Telegram, WhatsApp, and Instagram chats. Need immediate multi-language proofreading? Switch to <strong>Instant Reader</strong> for millisecond response times.</p>
     </div>
 
     <!-- Step-by-Step Guide -->
     <div class="steps-container">
-      <h3>Step-by-Step Guide: How to Convert Text to Speech Online</h3>
-      <p style="color: var(--text-muted); font-size: 1.02rem;">Follow these four quick steps to listen to your text or export a clean AI voiceover in seconds:</p>
+      <h3>Step-by-Step Guide: How to Convert, Download & Share Speech Online</h3>
+      <p style="color: var(--text-muted); font-size: 1.02rem;">Follow these four quick steps to turn your script into a downloadable or shareable voice clip:</p>
 
       <div class="step-cards-grid">
         <div class="step-card">
           <span class="step-badge">Step 1</span>
-          <h4>Choose Your Mode</h4>
-          <p>Select <strong>Instant Reader</strong> for immediate multi-language playback, or pick <strong>AI Voice Generator</strong> if you want realistic narration with a downloadable WAV file.</p>
+          <h4>Enter Your Script</h4>
+          <p>Type or paste your text into the editor. Use commas and periods naturally so the voice engine adds realistic breathing pauses between phrases.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 2</span>
-          <h4>Paste Your Script</h4>
-          <p>Type or paste your text into the editor. Use commas and periods naturally so the speech engine adds realistic breathing pauses between phrases.</p>
+          <h4>Choose Voice & Speed</h4>
+          <p>Select your preferred AI narrator (US or UK voices) and adjust playback speed to match your video, podcast, or chat message tone.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 3</span>
-          <h4>Pick Voice & Speed</h4>
-          <p>Select your preferred narrator and adjust reading speed (from 0.7x slow narration up to 1.5x–2.0x brisk pacing) to match your project tone.</p>
+          <h4>Generate Audio Locally</h4>
+          <p>Click <strong>Generate AI Voice</strong>. First-time use caches the compact neural model on your device; future voiceovers process quickly right in your browser.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 4</span>
-          <h4>Listen or Download WAV</h4>
-          <p>Click <strong>Speak Now</strong> for live playback, or click <strong>Generate AI Voice</strong> to preview the synthesized clip in the audio player and download the WAV file.</p>
+          <h4>Download or Share to Chat</h4>
+          <p>Preview the clip in the player, tap <strong>Download WAV</strong> to save it permanently, or tap <strong>Share Voice</strong> to send the audio straight into Telegram, WhatsApp, or Instagram.</p>
         </div>
       </div>
     </div>
@@ -825,8 +957,8 @@
     <!-- Two-Column Specialized Topics -->
     <div class="topics-grid">
       <div class="topic-card">
-        <h3>⚡ Instant Reader vs. AI Voice Generator</h3>
-        <p>Choosing the right mode depends on your goal. <strong>Instant Reader</strong> taps directly into your operating system's speech voices, making it lightweight, instantaneous, and compatible with dozens of languages—ideal for proofreading or accessibility. <strong>AI Voice Generator</strong> runs an on-device neural voice model specifically tuned for natural English intonation, rhythm, and studio clarity, producing raw audio waveforms you can save permanently.</p>
+        <h3>⚡ AI Voice Generator vs. Instant Reader</h3>
+        <p>Choosing the right mode depends on your goal. <strong>AI Voice Generator</strong> runs an on-device neural voice model specifically tuned for natural English intonation, rhythm, and studio clarity, producing raw audio files you can download and share directly to messaging apps. <strong>Instant Reader</strong> taps into your operating system's speech voices for instant, zero-wait reading across dozens of global languages.</p>
       </div>
 
       <div class="topic-card">
@@ -835,8 +967,8 @@
       </div>
 
       <div class="topic-card">
-        <h3>📖 Proofreading & Accessibility Benefits</h3>
-        <p>Listening to your own writing is one of the fastest ways to spot awkward phrasing, repeated words, and missing punctuation that your eyes skip over on screen. Students, writers, and non-native English speakers also use browser-based <strong>text readers</strong> to study long notes hands-free, practice pronunciation, and reduce eye strain during extended reading sessions.</p>
+        <h3>💬 Sending AI Voices in Messaging Apps</h3>
+        <p>Using modern browser Web Share capabilities, smartphones can pass locally generated WAV files directly to your native share sheet. Instead of digging through download folders, simply tap <strong>Share Voice</strong>, pick any contact or group in <strong>Telegram, WhatsApp, Instagram Direct, Signal, or Messenger</strong>, and deliver the voice clip in seconds.</p>
       </div>
 
       <div class="topic-card">
@@ -867,7 +999,17 @@
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>Yes. Both Instant Reader and AI Voice Generator run 100% locally inside your web browser. Your text is never uploaded to external servers, and there are no accounts, watermarks, or paid tiers required.</p>
+            <p>Yes. Both AI Voice Generator and Instant Reader run 100% locally inside your web browser. Your text is never uploaded to external servers, and there are no accounts, watermarks, or paid tiers required.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" onclick="toggleFaq(this)">
+            <span>Can I share generated voice audio directly to Telegram, WhatsApp, or Instagram?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. After generating audio in AI Voice Generator, tap <strong>Share Voice</strong> on your phone to open your device's native share sheet and attach the WAV audio directly into Telegram, WhatsApp, Instagram Direct, or any other installed messenger.</p>
           </div>
         </div>
 
@@ -883,21 +1025,11 @@
 
         <div class="faq-item">
           <button class="faq-question" type="button" onclick="toggleFaq(this)">
-            <span>Why can I download WAV files in AI Voice Generator but not in Instant Reader?</span>
+            <span>Why can I download and share WAV files in AI Voice Generator but not in Instant Reader?</span>
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>Instant Reader relies on the browser's built-in Web Speech API, which streams speech straight to your speakers without allowing web pages to capture the audio stream. AI Voice Generator renders raw PCM audio locally, enabling direct lossless WAV downloads.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question" type="button" onclick="toggleFaq(this)">
-            <span>Can I use the downloaded WAV voiceovers in YouTube videos or podcasts?</span>
-            <span class="faq-icon">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>Yes. The exported 24kHz uncompressed WAV files are clean and compatible with all major video editors (CapCut, Premiere Pro, DaVinci Resolve) and audio workstations without needing conversion.</p>
+            <p>Instant Reader relies on the browser's built-in Web Speech API, which streams speech straight to your speakers without allowing web pages to capture the audio stream. AI Voice Generator renders raw PCM audio locally, enabling direct lossless WAV downloads and sharing.</p>
           </div>
         </div>
 
@@ -975,7 +1107,7 @@
     </div>
   </footer>
 
-  <!-- Client-Side Dual TTS Logic (Instant Web Speech API + Local AI WASM Generator) -->
+  <!-- Client-Side Dual TTS Logic (Local AI WASM + WAV Download/Share + Instant Web Speech API) -->
   <script type="module">
     // Mobile Menu Controls
     const menuBtn = document.getElementById('menuBtn');
@@ -999,7 +1131,7 @@
     const btnClearText = document.getElementById('btnClearText');
 
     const presets = {
-      welcome: "Welcome to MiMusic.net! Type or paste any script here to hear it read aloud instantly, or switch to the AI Voice Generator tab to synthesize natural studio-quality speech and download it as a clean WAV audio file.",
+      welcome: "Welcome to MiMusic.net! Type or paste any script here to generate natural studio-quality speech, download it as a clean WAV file, or share the audio directly to Telegram, WhatsApp, and Instagram.",
       youtube: "Did you know your browser can generate studio-quality voiceovers without uploading a single word to the cloud? Today, we are testing a free client-side audio toolkit that runs right on your device.",
       podcast: "Thanks for listening to today's episode. If you enjoyed this breakdown, make sure to share it with a friend and visit MiMusic dot net for free browser-based sound testing and audio tools."
     };
@@ -1027,26 +1159,274 @@
     });
 
     // Mode Tabs Switching
-    const tabInstant = document.getElementById('tabInstant');
     const tabAi = document.getElementById('tabAi');
-    const panelInstant = document.getElementById('panelInstant');
+    const tabInstant = document.getElementById('tabInstant');
     const panelAi = document.getElementById('panelAi');
+    const panelInstant = document.getElementById('panelInstant');
+    const btnSwitchToAi = document.getElementById('btnSwitchToAi');
 
     function switchMode(mode) {
-      const isInstant = mode === 'instant';
-      tabInstant.classList.toggle('active', isInstant);
-      tabAi.classList.toggle('active', !isInstant);
-      tabInstant.setAttribute('aria-selected', String(isInstant));
-      tabAi.setAttribute('aria-selected', String(!isInstant));
-      panelInstant.classList.toggle('active', isInstant);
-      panelAi.classList.toggle('active', !isInstant);
+      const isAi = mode === 'ai';
+      tabAi.classList.toggle('active', isAi);
+      tabInstant.classList.toggle('active', !isAi);
+      tabAi.setAttribute('aria-selected', String(isAi));
+      tabInstant.setAttribute('aria-selected', String(!isAi));
+      panelAi.classList.toggle('active', isAi);
+      panelInstant.classList.toggle('active', !isAi);
     }
 
-    tabInstant.addEventListener('click', () => switchMode('instant'));
     tabAi.addEventListener('click', () => switchMode('ai'));
+    tabInstant.addEventListener('click', () => switchMode('instant'));
+    btnSwitchToAi.addEventListener('click', () => switchMode('ai'));
 
     // =========================================================
-    // ENGINE 1: INSTANT READER (Web Speech API)
+    // ENGINE 1 (DEFAULT): AI VOICE GENERATOR (WASM + WAV + SHARE)
+    // =========================================================
+    const aiVoiceSelect = document.getElementById('aiVoice');
+    const aiSpeed = document.getElementById('aiSpeed');
+    const aiSpeedVal = document.getElementById('aiSpeedVal');
+    const btnAiGenerate = document.getElementById('btnAiGenerate');
+    const aiProgressWrap = document.getElementById('aiProgressWrap');
+    const aiProgressLabel = document.getElementById('aiProgressLabel');
+    const aiProgressPct = document.getElementById('aiProgressPct');
+    const aiProgressFill = document.getElementById('aiProgressFill');
+    const aiStatus = document.getElementById('aiStatus');
+    const aiResultCard = document.getElementById('aiResultCard');
+    const aiResultMeta = document.getElementById('aiResultMeta');
+    const aiAudioPlayer = document.getElementById('aiAudioPlayer');
+    const aiDownloadBtn = document.getElementById('aiDownloadBtn');
+    const aiShareBtn = document.getElementById('aiShareBtn');
+    const shareFallbackRow = document.getElementById('shareFallbackRow');
+
+    let aiEngine = null;
+    let currentBlobUrl = null;
+    let currentWavBlob = null;
+    let currentFilename = 'mimusic-ai-voice.wav';
+
+    aiSpeed.addEventListener('input', () => {
+      aiSpeedVal.textContent = `${parseFloat(aiSpeed.value).toFixed(2)}x`;
+    });
+
+    function setAiProgress(percent, label) {
+      const clamped = Math.max(0, Math.min(100, Math.round(percent)));
+      aiProgressWrap.classList.add('visible');
+      aiProgressFill.style.width = `${clamped}%`;
+      aiProgressPct.textContent = `${clamped}%`;
+      if (label) aiProgressLabel.textContent = label;
+    }
+
+    function splitTextIntoChunks(text, maxLen = 280) {
+      const sentences = text.match(/[^.!?]+[.!?]*\s*/g) || [text];
+      const chunks = [];
+      let current = '';
+
+      for (const s of sentences) {
+        const clean = s.trim();
+        if (!clean) continue;
+        if ((current + ' ' + clean).trim().length <= maxLen) {
+          current = (current + ' ' + clean).trim();
+        } else {
+          if (current) chunks.push(current);
+          if (clean.length <= maxLen) {
+            current = clean;
+          } else {
+            const words = clean.split(/\s+/);
+            let sub = '';
+            for (const w of words) {
+              if ((sub + ' ' + w).trim().length <= maxLen) {
+                sub = (sub + ' ' + w).trim();
+              } else {
+                if (sub) chunks.push(sub);
+                sub = w;
+              }
+            }
+            current = sub;
+          }
+        }
+      }
+      if (current) chunks.push(current);
+      return chunks;
+    }
+
+    function encodeWAV(samples, sampleRate) {
+      const buffer = new ArrayBuffer(44 + samples.length * 2);
+      const view = new DataView(buffer);
+
+      function writeStr(offset, str) {
+        for (let i = 0; i < str.length; i++) {
+          view.setUint8(offset + i, str.charCodeAt(i));
+        }
+      }
+
+      writeStr(0, 'RIFF');
+      view.setUint32(4, 36 + samples.length * 2, true);
+      writeStr(8, 'WAVE');
+      writeStr(12, 'fmt ');
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true);
+      view.setUint16(22, 1, true);
+      view.setUint32(24, sampleRate, true);
+      view.setUint32(28, sampleRate * 2, true);
+      view.setUint16(32, 2, true);
+      view.setUint16(34, 16, true);
+      writeStr(36, 'data');
+      view.setUint32(40, samples.length * 2, true);
+
+      let offset = 44;
+      for (let i = 0; i < samples.length; i++, offset += 2) {
+        const s = Math.max(-1, Math.min(1, samples[i]));
+        view.setInt16(offset, s < 0 ? s * 0x8000 : s * 0x7FFF, true);
+      }
+      return new Blob([view], { type: 'audio/wav' });
+    }
+
+    function mergeAudioChunks(arrays, sampleRate) {
+      const gapSamples = Math.floor(sampleRate * 0.18);
+      const totalLength = arrays.reduce((sum, arr) => sum + arr.length, 0) + gapSamples * Math.max(0, arrays.length - 1);
+      const merged = new Float32Array(totalLength);
+      let pos = 0;
+      arrays.forEach((arr, idx) => {
+        merged.set(arr, pos);
+        pos += arr.length;
+        if (idx < arrays.length - 1) pos += gapSamples;
+      });
+      return merged;
+    }
+
+    function triggerDownload() {
+      if (!currentBlobUrl) return;
+      const a = document.createElement('a');
+      a.href = currentBlobUrl;
+      a.download = currentFilename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+
+    aiDownloadBtn.addEventListener('click', triggerDownload);
+
+    aiShareBtn.addEventListener('click', async () => {
+      if (!currentWavBlob) return;
+
+      const audioFile = new File([currentWavBlob], currentFilename, { type: 'audio/wav' });
+
+      // Use native Web Share API Level 2 to attach the actual audio file into Telegram, WhatsApp, Instagram, etc.
+      if (navigator.share && navigator.canShare && navigator.canShare({ files: [audioFile] })) {
+        try {
+          await navigator.share({
+            files: [audioFile],
+            title: 'AI Voice Audio — MiMusic.net',
+            text: 'Voice audio generated with MiMusic.net'
+          });
+          aiStatus.textContent = 'Voice file shared successfully!';
+          aiStatus.className = 'status-pill active';
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') {
+            aiStatus.textContent = 'Share cancelled. You can tap Share Voice or Download WAV anytime.';
+            aiStatus.className = 'status-pill';
+            return;
+          }
+          console.warn('Direct file share fallback:', err);
+        }
+      }
+
+      // Fallback for desktop browsers or restricted contexts: download WAV + open quick messenger shortcuts
+      triggerDownload();
+      shareFallbackRow.classList.add('visible');
+      aiStatus.textContent = 'WAV file saved to your device! Open Telegram, WhatsApp, or Instagram below to attach and send it.';
+      aiStatus.className = 'status-pill active';
+    });
+
+    btnAiGenerate.addEventListener('click', async () => {
+      const text = ttsText.value.trim();
+      if (!text) {
+        aiStatus.textContent = 'Please enter some English text before generating.';
+        aiStatus.className = 'status-pill error';
+        return;
+      }
+
+      btnAiGenerate.disabled = true;
+      aiDownloadBtn.disabled = true;
+      aiShareBtn.disabled = true;
+      shareFallbackRow.classList.remove('visible');
+      aiResultCard.classList.remove('ready');
+      aiResultMeta.textContent = 'Synthesizing voice audio locally...';
+      aiStatus.className = 'status-pill active';
+
+      try {
+        if (!aiEngine) {
+          aiStatus.textContent = 'First-time setup: downloading and caching local AI voice model...';
+          setAiProgress(5, 'Loading AI voice runtime...');
+
+          const { KokoroTTS } = await import('https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/+esm');
+
+          aiEngine = await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', {
+            dtype: 'q8',
+            device: 'wasm',
+            progress_callback: (info) => {
+              if (info && typeof info.progress === 'number') {
+                setAiProgress(info.progress, `Caching AI voice model locally (${Math.round(info.progress)}%)...`);
+              } else if (info && info.status === 'ready') {
+                setAiProgress(100, 'AI voice model cached and ready!');
+              }
+            }
+          });
+        }
+
+        const voice = aiVoiceSelect.value;
+        const speed = parseFloat(aiSpeed.value);
+        const chunks = splitTextIntoChunks(text, 280);
+        const audioParts = [];
+        let sampleRate = 24000;
+
+        for (let i = 0; i < chunks.length; i++) {
+          const pct = Math.round((i / chunks.length) * 100);
+          setAiProgress(Math.max(10, pct), `Synthesizing audio segment ${i + 1} of ${chunks.length}...`);
+          aiStatus.textContent = `Synthesizing voice locally (${i + 1}/${chunks.length})...`;
+
+          const result = await aiEngine.generate(chunks[i], { voice, speed });
+          if (result && result.audio) {
+            audioParts.push(result.audio);
+            if (result.sampling_rate) sampleRate = result.sampling_rate;
+          }
+        }
+
+        setAiProgress(100, 'Encoding lossless WAV file...');
+        const mergedSamples = mergeAudioChunks(audioParts, sampleRate);
+        currentWavBlob = encodeWAV(mergedSamples, sampleRate);
+        currentFilename = `mimusic-${voice}-voice.wav`;
+
+        if (currentBlobUrl) URL.revokeObjectURL(currentBlobUrl);
+        currentBlobUrl = URL.createObjectURL(currentWavBlob);
+
+        const durationSec = (mergedSamples.length / sampleRate).toFixed(1);
+        const sizeKb = Math.round(currentWavBlob.size / 1024);
+        const sizeLabel = sizeKb > 1024 ? `${(sizeKb / 1024).toFixed(2)} MB` : `${sizeKb} KB`;
+
+        aiAudioPlayer.src = currentBlobUrl;
+        aiResultMeta.textContent = `Ready • ${durationSec}s duration • ${sizeLabel} (24kHz WAV)`;
+        aiResultCard.classList.add('ready');
+        aiDownloadBtn.disabled = false;
+        aiShareBtn.disabled = false;
+
+        aiProgressWrap.classList.remove('visible');
+        aiStatus.textContent = 'Voice ready! Preview, Download WAV, or Share directly to any chat app.';
+        aiStatus.className = 'status-pill active';
+
+      } catch (err) {
+        console.error('AI TTS Error:', err);
+        aiProgressWrap.classList.remove('visible');
+        aiResultMeta.textContent = 'Generate your voice above to enable Download WAV & Direct Share';
+        aiStatus.textContent = 'Could not load the local AI model on this connection/device. Try Instant Reader for immediate playback, or refresh and retry.';
+        aiStatus.className = 'status-pill error';
+      } finally {
+        btnAiGenerate.disabled = false;
+      }
+    });
+
+    // =========================================================
+    // ENGINE 2: INSTANT READER (Web Speech API)
     // =========================================================
     const instantVoiceSelect = document.getElementById('instantVoice');
     const instantRate = document.getElementById('instantRate');
@@ -1186,197 +1566,6 @@
         window.speechSynthesis.cancel();
       }
       resetInstantUI('Playback stopped.');
-    });
-
-    // =========================================================
-    // ENGINE 2: AI VOICE GENERATOR (Client-Side Neural WASM + WAV)
-    // =========================================================
-    const aiVoiceSelect = document.getElementById('aiVoice');
-    const aiSpeed = document.getElementById('aiSpeed');
-    const aiSpeedVal = document.getElementById('aiSpeedVal');
-    const btnAiGenerate = document.getElementById('btnAiGenerate');
-    const aiProgressWrap = document.getElementById('aiProgressWrap');
-    const aiProgressLabel = document.getElementById('aiProgressLabel');
-    const aiProgressPct = document.getElementById('aiProgressPct');
-    const aiProgressFill = document.getElementById('aiProgressFill');
-    const aiStatus = document.getElementById('aiStatus');
-    const aiResultCard = document.getElementById('aiResultCard');
-    const aiResultMeta = document.getElementById('aiResultMeta');
-    const aiAudioPlayer = document.getElementById('aiAudioPlayer');
-    const aiDownloadBtn = document.getElementById('aiDownloadBtn');
-
-    let aiEngine = null;
-    let currentBlobUrl = null;
-
-    aiSpeed.addEventListener('input', () => {
-      aiSpeedVal.textContent = `${parseFloat(aiSpeed.value).toFixed(2)}x`;
-    });
-
-    function setAiProgress(percent, label) {
-      const clamped = Math.max(0, Math.min(100, Math.round(percent)));
-      aiProgressWrap.classList.add('visible');
-      aiProgressFill.style.width = `${clamped}%`;
-      aiProgressPct.textContent = `${clamped}%`;
-      if (label) aiProgressLabel.textContent = label;
-    }
-
-    function splitTextIntoChunks(text, maxLen = 280) {
-      const sentences = text.match(/[^.!?]+[.!?]*\s*/g) || [text];
-      const chunks = [];
-      let current = '';
-
-      for (const s of sentences) {
-        const clean = s.trim();
-        if (!clean) continue;
-        if ((current + ' ' + clean).trim().length <= maxLen) {
-          current = (current + ' ' + clean).trim();
-        } else {
-          if (current) chunks.push(current);
-          if (clean.length <= maxLen) {
-            current = clean;
-          } else {
-            const words = clean.split(/\s+/);
-            let sub = '';
-            for (const w of words) {
-              if ((sub + ' ' + w).trim().length <= maxLen) {
-                sub = (sub + ' ' + w).trim();
-              } else {
-                if (sub) chunks.push(sub);
-                sub = w;
-              }
-            }
-            current = sub;
-          }
-        }
-      }
-      if (current) chunks.push(current);
-      return chunks;
-    }
-
-    function encodeWAV(samples, sampleRate) {
-      const buffer = new ArrayBuffer(44 + samples.length * 2);
-      const view = new DataView(buffer);
-
-      function writeStr(offset, str) {
-        for (let i = 0; i < str.length; i++) {
-          view.setUint8(offset + i, str.charCodeAt(i));
-        }
-      }
-
-      writeStr(0, 'RIFF');
-      view.setUint32(4, 36 + samples.length * 2, true);
-      writeStr(8, 'WAVE');
-      writeStr(12, 'fmt ');
-      view.setUint32(16, 16, true);
-      view.setUint16(20, 1, true);
-      view.setUint16(22, 1, true);
-      view.setUint32(24, sampleRate, true);
-      view.setUint32(28, sampleRate * 2, true);
-      view.setUint16(32, 2, true);
-      view.setUint16(34, 16, true);
-      writeStr(36, 'data');
-      view.setUint32(40, samples.length * 2, true);
-
-      let offset = 44;
-      for (let i = 0; i < samples.length; i++, offset += 2) {
-        const s = Math.max(-1, Math.min(1, samples[i]));
-        view.setInt16(offset, s < 0 ? s * 0x8000 : s * 0x7FFF, true);
-      }
-      return new Blob([view], { type: 'audio/wav' });
-    }
-
-    function mergeAudioChunks(arrays, sampleRate) {
-      const gapSamples = Math.floor(sampleRate * 0.18);
-      const totalLength = arrays.reduce((sum, arr) => sum + arr.length, 0) + gapSamples * Math.max(0, arrays.length - 1);
-      const merged = new Float32Array(totalLength);
-      let pos = 0;
-      arrays.forEach((arr, idx) => {
-        merged.set(arr, pos);
-        pos += arr.length;
-        if (idx < arrays.length - 1) pos += gapSamples;
-      });
-      return merged;
-    }
-
-    btnAiGenerate.addEventListener('click', async () => {
-      const text = ttsText.value.trim();
-      if (!text) {
-        aiStatus.textContent = 'Please enter some English text before generating.';
-        aiStatus.className = 'status-pill error';
-        return;
-      }
-
-      btnAiGenerate.disabled = true;
-      aiResultCard.classList.remove('visible');
-      aiStatus.className = 'status-pill active';
-
-      try {
-        if (!aiEngine) {
-          aiStatus.textContent = 'First-time setup: downloading and caching local AI voice model...';
-          setAiProgress(5, 'Loading AI voice runtime...');
-
-          const { KokoroTTS } = await import('https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/+esm');
-
-          aiEngine = await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', {
-            dtype: 'q8',
-            device: 'wasm',
-            progress_callback: (info) => {
-              if (info && typeof info.progress === 'number') {
-                setAiProgress(info.progress, `Caching AI voice model locally (${Math.round(info.progress)}%)...`);
-              } else if (info && info.status === 'ready') {
-                setAiProgress(100, 'AI voice model cached and ready!');
-              }
-            }
-          });
-        }
-
-        const voice = aiVoiceSelect.value;
-        const speed = parseFloat(aiSpeed.value);
-        const chunks = splitTextIntoChunks(text, 280);
-        const audioParts = [];
-        let sampleRate = 24000;
-
-        for (let i = 0; i < chunks.length; i++) {
-          const pct = Math.round((i / chunks.length) * 100);
-          setAiProgress(Math.max(10, pct), `Synthesizing audio segment ${i + 1} of ${chunks.length}...`);
-          aiStatus.textContent = `Synthesizing voice locally (${i + 1}/${chunks.length})...`;
-
-          const result = await aiEngine.generate(chunks[i], { voice, speed });
-          if (result && result.audio) {
-            audioParts.push(result.audio);
-            if (result.sampling_rate) sampleRate = result.sampling_rate;
-          }
-        }
-
-        setAiProgress(100, 'Encoding lossless WAV file...');
-        const mergedSamples = mergeAudioChunks(audioParts, sampleRate);
-        const wavBlob = encodeWAV(mergedSamples, sampleRate);
-
-        if (currentBlobUrl) URL.revokeObjectURL(currentBlobUrl);
-        currentBlobUrl = URL.createObjectURL(wavBlob);
-
-        const durationSec = (mergedSamples.length / sampleRate).toFixed(1);
-        const sizeKb = Math.round(wavBlob.size / 1024);
-        const sizeLabel = sizeKb > 1024 ? `${(sizeKb / 1024).toFixed(2)} MB` : `${sizeKb} KB`;
-
-        aiAudioPlayer.src = currentBlobUrl;
-        aiDownloadBtn.href = currentBlobUrl;
-        aiDownloadBtn.download = `mimusic-${voice}-voice.wav`;
-        aiResultMeta.textContent = `Ready • ${durationSec}s duration • ${sizeLabel} (24kHz WAV)`;
-
-        aiResultCard.classList.add('visible');
-        aiProgressWrap.classList.remove('visible');
-        aiStatus.textContent = 'Voice synthesis complete! Preview or download below.';
-        aiStatus.className = 'status-pill active';
-
-      } catch (err) {
-        console.error('AI TTS Error:', err);
-        aiProgressWrap.classList.remove('visible');
-        aiStatus.textContent = 'Could not load the local AI model on this connection/device. Try Instant Reader for immediate playback, or refresh and retry.';
-        aiStatus.className = 'status-pill error';
-      } finally {
-        btnAiGenerate.disabled = false;
-      }
     });
   </script>
 </body>
