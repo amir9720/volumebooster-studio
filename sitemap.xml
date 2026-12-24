@@ -60,8 +60,20 @@
   <!-- Blog & Articles -->
   <url>
     <loc>https://mimusic.net/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mimusic.net/blog/decibel-meter-iphone-android-calibration-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mimusic.net/blog/best-audio-equalizer-settings-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
