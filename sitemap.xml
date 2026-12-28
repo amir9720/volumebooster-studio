@@ -4,13 +4,13 @@
   <!-- Main Pages -->
   <url>
     <loc>https://mimusic.net/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://mimusic.net/tools</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -223,6 +223,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://mimusic.net/background-noise-remover/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://mimusic.net/binaural-waves/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -237,6 +243,12 @@
   <url>
     <loc>https://mimusic.net/decibel-meter/</loc>
     <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mimusic.net/dj-mixer/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
