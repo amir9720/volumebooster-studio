@@ -1,24 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PTZ0GYNKVJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-PTZ0GYNKVJ');
+  </script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="canonical" href="https://mimusic.net/stereo-test/" /> 
-  <!-- تایتل، کیووردز جامع و دسکریپشن غنی‌شده مخصوص ابزار تست استریو -->
-  <title>Stereo Test: Left and Right Audio Checker Online | MiMusic.net</title>
-  <meta name="keywords" content="stereo test, left right audio test online, check headphones, audio balance check, test stereo speakers, left earphone not working, headphone test, l r audio test, speaker balance test, client-side stereo pan, online earbud tester, fix mono audio">
-  <meta name="description" content="Use our free stereo test to check your headphones online. Perform a left right audio test, check audio balance, and test stereo speakers easily in your browser.">
-  
-  <link rel="icon" type="image/png" href="https://via.placeholder.com/32x32/4f46e5/ffffff?text=M">
+  <link rel="canonical" href="https://mimusic.net/stereo-test/" />
+
+  <!-- SEO Title, Keywords & Description -->
+  <title>Free Left Right Sound Test &amp; Stereo Headphone / Speaker Tester | MiMusic.net</title>
+  <meta name="keywords" content="left right sound test, left to right sound test, left and right sound test, stereo test, test stereo sound, stereo test left right, left right center sound test, headphone test, headphone test left and right, headphone test online, headphone quality test, headphone balance test, headphone jack test, headphone bass test, headphone direction test, speaker test, speaker test left right, speaker test left and right, speaker polarity test, speaker test online, speaker test pc, speaker test laptop, speaker test tone generator, speaker test iphone, speaker test android, how to test iphone speakers, how to test a car stereo, left right sound test wav download, fix mono audio">
+  <meta name="description" content="Free online left right sound test for headphones, AirPods, PC, iPhone, Android, and car stereos. Check L/R channel isolation, audio balance, speaker polarity (in-phase vs. out-of-phase), pink noise, bass, and download an offline stereo test WAV file.">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mimusic.net/stereo-test/">
+  <meta property="og:title" content="Free Left Right Sound Test & Stereo Headphone / Speaker Tester | MiMusic.net">
+  <meta property="og:description" content="Instantly test Left, Right, Center, Auto-Pan sweep, L/R balance, and Speaker Polarity (In-Phase vs Out-of-Phase) right in your browser with zero compression or downloads.">
+  <meta property="og:image" content="https://mimusic.net/stereo-test/stereo-tester.jpg">
+
+  <link rel="icon" type="image/jpeg" href="/logo.jpg">
+
+  <!-- Structured Data: SoftwareApplication + HowTo + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "MiMusic Free Left Right Sound Test & Stereo Polarity Checker",
+        "url": "https://mimusic.net/stereo-test/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web Browser (iPhone iOS, Android, Windows 11, macOS, Chromebook, Linux)",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "100% mathematically isolated Left, Right, and Center stereo channel testing via ChannelMergerNode",
+          "5 uncompressed Web Audio test sounds: Warm Chime, Musical Chord, Pink Noise, 100 Hz Bass, and 440 Hz Pure Sine",
+          "True 180-degree Speaker Polarity & Phase Test (In-Phase vs. Out-of-Phase) to detect swapped speaker wires",
+          "Continuous Left-to-Right Auto-Pan Sweep with live visual pan position meter",
+          "Manual L/R Balance slider (-100% Left to +100% Right) and safe click-free output volume control",
+          "One-click offline 12-second Stereo Test WAV file generator for car stereos and Bluetooth speakers"
+        ],
+        "description": "Free browser-based left and right stereo sound test for headphones, earbuds, PC speakers, iPhone, Android, and car audio systems with built-in polarity testing and WAV export."
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Run a Left and Right Stereo Sound Test",
+        "description": "Verify left/right channel separation, audio balance, and speaker wiring polarity on headphones, AirPods, phones, or desktop speakers.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Check L and R Orientation & Safe Volume",
+            "text": "Confirm the Left and Right markings on your headphones or speakers match the correct side, and set a comfortable volume level."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Test Left Only, Then Right Only",
+            "text": "Click Play Left and confirm audio comes strictly from the left side with complete silence on the right. Then click Play Right to confirm the opposite."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Check Balance & Speaker Polarity",
+            "text": "Switch the sound source to Pink Noise and compare Center (In-Phase) against Out-of-Phase (180°) to confirm tight center focus and balanced volume."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Run Auto-Pan Sweep or Download Offline WAV",
+            "text": "Click Auto-Pan Sweep to track smooth left-to-right movement, or download the 12-second Stereo Test WAV file to test a car stereo or Bluetooth speaker offline."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I test if my left and right speakers or headphones are swapped?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Click Play Left above while facing your speakers or wearing your headphones. If the sound comes out of the right side instead, your headphones are on backward or your left and right speaker cables are swapped at the amplifier or PC jack."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a speaker polarity test (In-Phase vs. Out-of-Phase), and how do I use it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A speaker polarity test checks whether both speaker cones push forward at the same instant. Select Pink Noise or Musical Chord above and switch between Center (In-Phase) and Out-of-Phase (180°). In-Phase should sound tight, full, and centered right between the speakers; Out-of-Phase should sound hollow, wide, and thin on bass. If those two sound reversed to you, one speaker's positive (+) and negative (-) wires are connected backward."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do both earbuds play when I click Left Only?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If clicking Play Left produces sound in both ears at the same time, Mono Audio is turned on in your device settings. On iPhone or Mac, go to Settings > Accessibility > Audio & Visual and toggle Mono Audio OFF. On Windows 10/11, go to Settings > System > Sound and switch Mono audio OFF."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I test my iPhone or Android phone speakers properly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hold your phone horizontally (landscape) so the top earpiece speaker is on one side and the bottom speaker grille is on the other, then tap Play Left and Play Right using Musical Chord or Pink Noise. If one grille sounds noticeably muffled or quiet, try clearing dust or trapped moisture with our Speaker Cleaner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I test my car stereo left, right, and balance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Connect your phone to your car stereo via Bluetooth, CarPlay, Android Auto, or AUX cable and tap Play Left, Play Right, and Center (In-Phase) above—or click Download Stereo Test (.WAV) to save a 12-second left/right/center test track onto a USB stick or phone for offline car audio diagnostics."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does one side of my AirPods or wired earbuds sound quieter than the other?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The most common cause is earwax or pocket lint blocking the tiny mesh grille on the quieter earbud. Gently brush the mesh dry, check your phone's Accessibility L/R Balance slider to make sure it sits dead center, and for AirPods or Bluetooth buds try unpairing and reconnecting to clear sync bugs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is my left headphone completely dead or cutting out?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On wired headphones, a dead left or right channel usually means an internal wire broke near the 3.5mm plug or cable strain relief. Play Left Only and gently wiggle the plug—if audio crackles back in momentarily, the cable or jack is damaged. On wireless earbuds, reset the charging case connection and check battery levels on each bud."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can this stereo test check a 5.1 or 7.1 surround sound system?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This tool tests 2-channel stereo audio (Front Left, Front Right, Center phantom image, and Polarity). While it cleanly verifies your main front left and right speakers and wiring polarity, web browsers generally restrict discrete rear surround channels unless configured with multi-channel pass-through."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I manually fix slight left/right audio balance on iPhone, Android, or Windows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On iPhone, open Settings > Accessibility > Audio & Visual and slide the Balance control toward the quieter side. On Android, look under Settings > Accessibility > Hearing enhancements > Left/right sound balance. On Windows 11, go to Settings > System > Sound > choose your output device and adjust the Left and Right channel sliders."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
-    /* متغیرهای رنگ و سایه تم سایت */
+    /* Bright Frosted Crystal Glassmorphism Theme */
     :root {
       --bg-gradient: radial-gradient(circle at 15% 15%, #e0e7ff 0%, #f8fafc 45%, #dbeafe 85%, #eff6ff 100%);
-      --surface-glass: rgba(255, 255, 255, 0.72);
-      --surface-glass-hover: rgba(255, 255, 255, 0.92);
-      --glass-border: rgba(255, 255, 255, 0.85);
+      --surface-glass: rgba(255, 255, 255, 0.78);
+      --surface-glass-hover: rgba(255, 255, 255, 0.94);
+      --glass-border: rgba(255, 255, 255, 0.9);
       --accent: #4f46e5;
       --accent-gradient: linear-gradient(135deg, #4f46e5 0%, #6366f1 50%, #3b82f6 100%);
+      --accent-hover: #4338ca;
       --text-dark: #0f172a;
       --text-main: #334155;
       --text-muted: #64748b;
@@ -30,22 +184,28 @@
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.8; min-height: 100vh; overflow-x: hidden; }
 
-    /* هدر ناوبری */
-    .header-nav { width: 100%; background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom: 1px solid var(--glass-border); position: sticky; top: 0; z-index: 1000; }
-    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
-    
-    /* استایل لوگو تایپ مدرن همراه با موج صوتی متحرک CSS */
+    /* Glass Header */
+    .header-nav {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--glass-border);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+
+    /* Brand Logotype */
     .brand-logotype {
       display: inline-flex;
       align-items: center;
       text-decoration: none;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
       padding: 6px 0;
     }
-    .brand-logotype:hover {
-      transform: translateY(-2px);
-    }
+    .brand-logotype:hover { transform: translateY(-2px); }
     .logo-wave {
       display: inline-flex;
       align-items: flex-end;
@@ -64,7 +224,6 @@
     .logo-wave span:nth-child(1) { height: 12px; }
     .logo-wave span:nth-child(2) { height: 24px; }
     .logo-wave span:nth-child(3) { height: 16px; }
-    
     .brand-logotype:hover .logo-wave span:nth-child(1) { height: 22px; }
     .brand-logotype:hover .logo-wave span:nth-child(2) { height: 14px; }
     .brand-logotype:hover .logo-wave span:nth-child(3) { height: 24px; }
@@ -77,12 +236,11 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       letter-spacing: -1px;
-      filter: drop-shadow(0 2px 4px rgba(79, 70, 229, 0.15));
     }
     .brand-logotype .text-music {
       font-size: 28px;
       font-weight: 800;
-      color: #0f172a; 
+      color: #0f172a;
       letter-spacing: -0.5px;
       margin-left: 2px;
     }
@@ -94,132 +252,592 @@
       -webkit-text-fill-color: transparent;
       margin-left: 3px;
     }
-    
-    .nav-links { display: flex; gap: 28px; align-items: center; }
+
+    .nav-links { display: flex; gap: 26px; align-items: center; }
     .nav-link { color: var(--text-main); text-decoration: none; font-size: 0.95rem; font-weight: 600; transition: 0.2s; }
     .nav-link:hover { color: var(--accent); }
 
     .hamburger { display: none; background: none; border: none; font-size: 1.8rem; color: var(--text-dark); cursor: pointer; z-index: 1001; }
-    .mobile-menu { position: fixed; top: 0; right: -100%; width: 290px; height: 100vh; background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(25px); box-shadow: -15px 0 35px rgba(0, 0, 0, 0.1); transition: right 0.3s; padding: 80px 24px 24px; display: flex; flex-direction: column; gap: 20px; z-index: 999; }
+    .mobile-menu {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 290px;
+      height: 100vh;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(25px);
+      box-shadow: -15px 0 35px rgba(0, 0, 0, 0.1);
+      transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      padding: 80px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      z-index: 999;
+    }
     .mobile-menu.open { right: 0; }
     .mobile-menu .nav-link { font-size: 1.1rem; border-bottom: 1px solid rgba(0,0,0,0.06); padding-bottom: 12px; }
     .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.35); opacity: 0; visibility: hidden; transition: 0.3s; z-index: 998; }
     .overlay.active { opacity: 1; visibility: visible; }
 
-    /* فضای تعاملی ابزار */
-    .workspace { padding: 60px 24px 35px; text-align: center; }
-    .tool-container { max-width: 720px; margin: 0 auto; background: var(--surface-glass); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-radius: 30px; padding: 45px 35px; box-shadow: var(--glass-shadow); border: 1px solid var(--glass-border); position: relative; }
-    .tool-title { font-size: 2.3rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.03em; }
-    .tool-desc { font-size: 1.05rem; color: var(--text-muted); margin-bottom: 40px; line-height: 1.7; max-width: 580px; margin-left: auto; margin-right: auto; }
-    
-    .stereo-controls { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 20px; }
-    
-    .channel-box { 
-      background: rgba(255, 255, 255, 0.6); 
-      border: 2px solid var(--glass-border); 
-      border-radius: 24px; 
-      padding: 30px 20px; 
-      width: 200px; 
-      display: flex; 
-      flex-direction: column; 
-      align-items: center; 
-      gap: 15px;
-      transition: all 0.3s ease;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    /* Interactive Stereo Test Workspace */
+    .workspace { padding: 38px 16px 30px; text-align: center; }
+    .tool-container {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--surface-glass);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border-radius: 30px;
+      padding: 34px 26px;
+      box-shadow: var(--glass-shadow);
+      border: 1.5px solid var(--glass-border);
+      text-align: left;
     }
-    .channel-box.active-left { border-color: #3b82f6; background: rgba(59, 130, 246, 0.05); box-shadow: 0 0 20px rgba(59, 130, 246, 0.2); transform: scale(1.02); }
-    .channel-box.active-right { border-color: #ec4899; background: rgba(236, 72, 153, 0.05); box-shadow: 0 0 20px rgba(236, 72, 153, 0.2); transform: scale(1.02); }
-    .channel-box.active-both { border-color: #8b5cf6; background: rgba(139, 92, 246, 0.05); box-shadow: 0 0 20px rgba(139, 92, 246, 0.2); transform: scale(1.02); }
+    .tool-top { text-align: center; margin-bottom: 20px; }
+    .tool-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(79, 70, 229, 0.1);
+      border: 1px solid rgba(79, 70, 229, 0.22);
+      color: var(--accent);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .tool-title { font-size: 2.2rem; font-weight: 900; color: var(--text-dark); margin-bottom: 10px; letter-spacing: -0.03em; line-height: 1.25; }
+    .tool-desc { font-size: 1.02rem; color: var(--text-muted); max-width: 670px; margin: 0 auto; line-height: 1.65; }
 
-    .channel-icon { font-size: 3rem; margin-bottom: 5px; opacity: 0.8; transition: 0.3s; }
-    .channel-label { font-size: 1.2rem; font-weight: 800; color: var(--text-dark); }
-    
-    .btn-channel { 
-      background: #ffffff; 
-      color: var(--text-main); 
-      border: 1px solid var(--glass-border); 
-      padding: 12px 24px; 
-      border-radius: 50px; 
-      font-size: 1rem; 
-      font-weight: 700; 
-      cursor: pointer; 
-      transition: all 0.2s ease; 
-      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    /* Sound Source & Safe Volume Strip */
+    .source-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.93);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      border-radius: 18px;
+      padding: 12px 16px;
+      margin-bottom: 16px;
+    }
+    .seg-group { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+    .seg-btn {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: var(--text-main);
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 0.79rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .seg-btn:hover { border-color: var(--accent); color: var(--accent); background: #ffffff; }
+    .seg-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+
+    .vol-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 195px;
+    }
+    .vol-wrap label { font-size: 0.8rem; font-weight: 800; color: var(--text-dark); white-space: nowrap; }
+    .vol-wrap input[type="range"] { width: 100px; accent-color: var(--accent); cursor: pointer; }
+    .val-pill {
+      background: #eef2ff;
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      font-weight: 900;
+      padding: 3px 9px;
+      border-radius: 8px;
+      min-width: 44px;
+      text-align: center;
+    }
+
+    /* Main Left / Center / Right Stage */
+    .channel-stage {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr 1fr;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .channel-box {
+      background: rgba(255, 255, 255, 0.94);
+      border: 2px solid rgba(148, 163, 184, 0.25);
+      border-radius: 22px;
+      padding: 22px 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: center;
+      transition: all 0.22s ease;
+      box-shadow: 0 6px 18px rgba(148, 163, 184, 0.1);
+    }
+    .channel-box.active-left {
+      border-color: #2563eb;
+      background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.14);
+      transform: translateY(-2px);
+    }
+    .channel-box.active-right {
+      border-color: #db2777;
+      background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 100%);
+      box-shadow: 0 0 0 4px rgba(219, 39, 119, 0.14);
+      transform: translateY(-2px);
+    }
+    .channel-box.active-center {
+      border-color: #4f46e5;
+      background: linear-gradient(180deg, #eef2ff 0%, #ffffff 100%);
+      box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.14);
+    }
+    .channel-box.active-phase {
+      border-color: #d97706;
+      background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);
+      box-shadow: 0 0 0 4px rgba(217, 119, 6, 0.16);
+    }
+
+    .ear-letter {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.55rem;
+      font-weight: 900;
+      background: #f1f5f9;
+      color: var(--text-dark);
+      transition: all 0.2s ease;
+    }
+    .active-left .ear-letter { background: #2563eb; color: #ffffff; box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35); }
+    .active-right .ear-letter { background: #db2777; color: #ffffff; box-shadow: 0 6px 16px rgba(219, 39, 119, 0.35); }
+    .active-center .ear-letter { background: #4f46e5; color: #ffffff; }
+    .active-phase .ear-letter { background: #d97706; color: #ffffff; }
+
+    .channel-label { font-size: 1.08rem; font-weight: 900; color: var(--text-dark); }
+    .channel-sub { font-size: 0.78rem; color: var(--text-muted); line-height: 1.45; }
+
+    .btn-ch {
       width: 100%;
+      border: 1.5px solid #cbd5e1;
+      background: #ffffff;
+      color: var(--text-dark);
+      padding: 11px 14px;
+      border-radius: 14px;
+      font-size: 0.92rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
     }
-    .btn-channel:hover { background: #f8fafc; border-color: #cbd5e1; transform: translateY(-2px); }
-    
-    .btn-play-left { color: #2563eb; }
-    .btn-play-left:hover { border-color: #3b82f6; background: #eff6ff; }
-    .active-left .btn-play-left { background: #3b82f6; color: white; border-color: #3b82f6; }
-    
-    .btn-play-right { color: #db2777; }
-    .btn-play-right:hover { border-color: #ec4899; background: #fdf2f8; }
-    .active-right .btn-play-right { background: #ec4899; color: white; border-color: #ec4899; }
+    .btn-ch.left-btn { color: #1d4ed8; border-color: rgba(37, 99, 235, 0.35); }
+    .btn-ch.left-btn:hover, .active-left .btn-ch.left-btn { background: #2563eb; color: #ffffff; border-color: #2563eb; }
 
-    .btn-main { background: var(--accent-gradient); color: #fff; border: none; padding: 18px 44px; border-radius: 50px; font-size: 1.15rem; font-weight: 800; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 10px 25px -4px rgba(79, 70, 229, 0.4); margin-top: 20px; }
-    .btn-main:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 16px 32px -4px rgba(79, 70, 229, 0.55); }
-    .btn-main.active { background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%); }
+    .btn-ch.right-btn { color: #be185d; border-color: rgba(219, 39, 119, 0.35); }
+    .btn-ch.right-btn:hover, .active-right .btn-ch.right-btn { background: #db2777; color: #ffffff; border-color: #db2777; }
 
-    /* باکس‌های ویژگی کلیدی */
-    .features-row { max-width: 1000px; margin: 10px auto 50px; padding: 0 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
-    .feature-box { background: var(--surface-glass); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--glass-border); border-radius: 20px; padding: 22px 18px; box-shadow: var(--glass-shadow); transition: all 0.3s ease; display: flex; gap: 14px; align-items: flex-start; }
+    .center-btn-stack { width: 100%; display: flex; flex-direction: column; gap: 7px; }
+    .btn-ch.center-btn { color: #4338ca; border-color: rgba(79, 70, 229, 0.35); }
+    .btn-ch.center-btn:hover, .btn-ch.center-btn.lit { background: #4f46e5; color: #ffffff; border-color: #4f46e5; }
+    .btn-ch.phase-btn { color: #b45309; border-color: rgba(217, 119, 6, 0.38); font-size: 0.84rem; }
+    .btn-ch.phase-btn:hover, .btn-ch.phase-btn.lit { background: #d97706; color: #ffffff; border-color: #d97706; }
+
+    /* Live Stereo Pan Visualizer + Balance Slider Card */
+    .pan-card {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 20px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 18px rgba(148, 163, 184, 0.1);
+    }
+    .pan-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .pan-title { font-size: 0.9rem; font-weight: 800; color: var(--text-dark); }
+    .pan-track-visual {
+      position: relative;
+      height: 16px;
+      background: linear-gradient(90deg, rgba(37, 99, 235, 0.16) 0%, rgba(148, 163, 184, 0.14) 50%, rgba(219, 39, 119, 0.16) 100%);
+      border: 1px solid #e2e8f0;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .pan-center-tick {
+      position: absolute;
+      left: 50%;
+      top: -2px;
+      bottom: -2px;
+      width: 2px;
+      background: #94a3b8;
+      transform: translateX(-50%);
+    }
+    .pan-dot {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--accent-gradient);
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 3px 10px rgba(79, 70, 229, 0.45);
+      transform: translate(-50%, -50%);
+      transition: left 0.05s linear;
+    }
+
+    .balance-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .balance-row span { font-size: 0.78rem; font-weight: 800; color: var(--text-muted); }
+    .balance-row input[type="range"] { flex: 1; min-width: 150px; accent-color: var(--accent); cursor: pointer; }
+    .tiny-btn {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: var(--text-dark);
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .tiny-btn:hover { border-color: var(--accent); color: var(--accent); background: #ffffff; }
+
+    /* Action Row: Auto-Pan, Stop & Offline WAV Download */
+    .action-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .btn-main {
+      background: var(--accent-gradient);
+      color: #ffffff;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 10px 22px -4px rgba(79, 70, 229, 0.4);
+      min-width: 205px;
+    }
+    .btn-main:hover { transform: translateY(-2px); box-shadow: 0 14px 28px -4px rgba(79, 70, 229, 0.52); }
+    .btn-main.active { background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%); }
+    .btn-stop {
+      background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+      color: #ffffff;
+      border: none;
+      padding: 14px 22px;
+      border-radius: 50px;
+      font-size: 0.92rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 8px 18px rgba(239, 68, 68, 0.3);
+    }
+    .btn-stop:disabled { background: #cbd5e1; color: #94a3b8; box-shadow: none; cursor: not-allowed; }
+    .btn-wav {
+      background: #ecfdf5;
+      border: 1.5px solid #10b981;
+      color: #065f46;
+      padding: 13px 20px;
+      border-radius: 50px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .btn-wav:hover { background: #10b981; color: #ffffff; }
+
+    .status-banner {
+      padding: 11px 16px;
+      border-radius: 14px;
+      background: #eef2ff;
+      border: 1px solid rgba(79, 70, 229, 0.24);
+      color: #3730a3;
+      font-size: 0.87rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .mono-tip {
+      padding: 11px 16px;
+      border-radius: 14px;
+      background: rgba(254, 243, 199, 0.8);
+      border: 1px solid rgba(245, 158, 11, 0.42);
+      color: #92400e;
+      font-size: 0.85rem;
+      line-height: 1.55;
+    }
+
+    /* Feature Row */
+    .features-row {
+      max-width: 1000px;
+      margin: 12px auto 48px;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .feature-box {
+      background: var(--surface-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 22px 18px;
+      box-shadow: var(--glass-shadow);
+      transition: all 0.3s ease;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
     .feature-box:hover { transform: translateY(-4px); background: var(--surface-glass-hover); box-shadow: var(--glass-shadow-hover); }
-    .feature-box .f-icon { font-size: 1.8rem; line-height: 1; background: #ffffff; border: 1px solid var(--glass-border); padding: 10px; border-radius: 14px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03); }
-    .feature-box h4 { font-size: 1.05rem; font-weight: 800; color: var(--text-dark); margin-bottom: 4px; }
+    .feature-box .f-icon {
+      font-size: 1.8rem;
+      line-height: 1;
+      background: #ffffff;
+      border: 1px solid var(--glass-border);
+      padding: 10px;
+      border-radius: 14px;
+    }
+    .feature-box h4 { font-size: 1.04rem; font-weight: 800; color: var(--text-dark); margin-bottom: 4px; }
     .feature-box p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.55; }
 
-    /* تصویر بنر مقاله */
-    .feature-wrapper { max-width: 880px; margin: 10px auto 50px; padding: 0 24px; text-align: center; }
-    .feature-image { width: 100%; border-radius: 28px; box-shadow: 0 22px 45px -10px rgba(79, 70, 229, 0.18), 0 0 0 1.5px var(--glass-border); display: block; }
+    /* Feature Banner Image */
+    .feature-wrapper { max-width: 880px; margin: 10px auto 46px; padding: 0 24px; text-align: center; }
+    .feature-image {
+      width: 100%;
+      border-radius: 28px;
+      box-shadow: 0 22px 45px -10px rgba(79, 70, 229, 0.18), 0 0 0 1.5px var(--glass-border);
+      display: block;
+    }
 
-    /* محتوای مقاله */
+    /* Editorial SEO Content */
     .content-container { max-width: 1000px; margin: 0 auto 70px; padding: 0 24px; }
-    .content-hero-card { background: var(--surface-glass); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border: 1px solid var(--glass-border); border-radius: 26px; padding: 38px; box-shadow: var(--glass-shadow); margin-bottom: 26px; }
-    .content-hero-card h2 { font-size: 2rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.02em; }
-    .content-hero-card p { font-size: 1.05rem; color: var(--text-main); line-height: 1.9; margin-bottom: 12px; }
 
-    /* کارت‌های مراحل */
-    .steps-container { background: var(--surface-glass); border: 1px solid var(--glass-border); border-radius: 26px; padding: 38px; margin-bottom: 26px; box-shadow: var(--glass-shadow); }
-    .steps-container h3 { font-size: 1.5rem; font-weight: 800; color: var(--text-dark); margin-bottom: 20px; }
-    .step-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 24px; }
-    .step-card { background: rgba(255, 255, 255, 0.85); border: 1px solid var(--glass-border); border-radius: 18px; padding: 22px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02); transition: 0.3s; }
+    .quick-answer-box {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(238, 242, 255, 0.92) 100%);
+      border: 1.5px solid rgba(79, 70, 229, 0.38);
+      border-left: 6px solid var(--accent);
+      border-radius: 24px;
+      padding: 32px 34px;
+      margin-bottom: 26px;
+      box-shadow: var(--glass-shadow);
+    }
+    .qa-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: rgba(79, 70, 229, 0.11);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .quick-answer-box h2 { font-size: 1.65rem; font-weight: 900; color: var(--text-dark); margin-bottom: 12px; line-height: 1.35; }
+    .quick-answer-box p { font-size: 1.03rem; color: var(--text-main); line-height: 1.85; margin-bottom: 14px; }
+    .qa-points {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      list-style: none;
+    }
+    .qa-points li {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 14px;
+      padding: 10px 14px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    .content-hero-card {
+      background: var(--surface-glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      padding: 38px;
+      box-shadow: var(--glass-shadow);
+      margin-bottom: 26px;
+    }
+    .content-hero-card h2 { font-size: 1.95rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.02em; }
+    .content-hero-card p { font-size: 1.04rem; color: var(--text-main); line-height: 1.9; margin-bottom: 12px; }
+    .content-hero-card a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .content-hero-card a:hover { text-decoration: underline; }
+
+    .steps-container {
+      background: var(--surface-glass);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      padding: 38px;
+      margin-bottom: 26px;
+      box-shadow: var(--glass-shadow);
+    }
+    .steps-container h3 { font-size: 1.5rem; font-weight: 800; color: var(--text-dark); margin-bottom: 16px; }
+    .step-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-top: 24px; }
+    .step-card {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid var(--glass-border);
+      border-radius: 18px;
+      padding: 20px;
+      transition: 0.3s;
+    }
     .step-card:hover { transform: translateY(-3px); background: #ffffff; }
-    .step-badge { display: inline-block; background: var(--accent); color: #ffffff; padding: 4px 10px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; margin-bottom: 10px; }
-    .step-card h4 { font-size: 1.1rem; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
-    .step-card p { font-size: 0.95rem; color: var(--text-main); line-height: 1.65; }
+    .step-badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.84rem;
+      margin-bottom: 10px;
+    }
+    .step-card h4 { font-size: 1.06rem; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
+    .step-card p { font-size: 0.94rem; color: var(--text-main); line-height: 1.65; }
 
-    .tutorial-image { width: 100%; max-width: 620px; height: auto; border-radius: 20px; border: 1px solid var(--glass-border); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06); margin: 15px auto; display: block; }
-    .image-caption { text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 25px; font-style: italic; }
+    .tutorial-image {
+      width: 100%;
+      max-width: 620px;
+      height: auto;
+      border-radius: 20px;
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+      margin: 15px auto;
+      display: block;
+    }
+    .image-caption { text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 24px; font-style: italic; }
 
-    /* گرید دو ستونه مباحث تخصصی */
-    .topics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 22px; margin-bottom: 26px; }
-    .topic-card { background: rgba(255, 255, 255, 0.82); border: 1px solid var(--glass-border); border-radius: 22px; padding: 30px; box-shadow: var(--glass-shadow); transition: 0.3s; }
+    /* Diagnostic Chart Table */
+    .guide-table-card {
+      background: var(--surface-glass);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      padding: 34px;
+      margin-bottom: 26px;
+      box-shadow: var(--glass-shadow);
+      overflow-x: auto;
+    }
+    .guide-table-card h3 { font-size: 1.45rem; font-weight: 900; color: var(--text-dark); margin-bottom: 8px; }
+    .guide-table-card p.sub { font-size: 0.96rem; color: var(--text-muted); margin-bottom: 18px; }
+    .guide-table { width: 100%; border-collapse: collapse; font-size: 0.94rem; min-width: 560px; }
+    .guide-table th, .guide-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid rgba(148, 163, 184, 0.22); }
+    .guide-table th { background: rgba(238, 242, 255, 0.78); color: var(--text-dark); font-weight: 800; }
+    .guide-table td a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .guide-table td a:hover { text-decoration: underline; }
+
+    .topics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 22px; margin-bottom: 26px; }
+    .topic-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--glass-border);
+      border-radius: 22px;
+      padding: 30px;
+      box-shadow: var(--glass-shadow);
+      transition: 0.3s;
+    }
     .topic-card:hover { transform: translateY(-3px); background: #ffffff; }
-    .topic-card h3 { font-size: 1.3rem; font-weight: 800; color: var(--text-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    .topic-card h3 { font-size: 1.28rem; font-weight: 800; color: var(--text-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .topic-card p { font-size: 0.98rem; color: var(--text-main); line-height: 1.85; }
+    .topic-card a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .topic-card a:hover { text-decoration: underline; }
 
-    /* باکس نکات حرفه ای */
-    .callout-box { background: linear-gradient(135deg, rgba(238, 242, 255, 0.9) 0%, rgba(255, 255, 255, 0.9) 100%); border: 1.5px solid rgba(99, 102, 241, 0.3); border-radius: 22px; padding: 30px; margin-bottom: 26px; box-shadow: var(--glass-shadow); }
+    .callout-box {
+      background: linear-gradient(135deg, rgba(238, 242, 255, 0.92) 0%, rgba(255, 255, 255, 0.95) 100%);
+      border: 1.5px solid rgba(99, 102, 241, 0.35);
+      border-radius: 24px;
+      padding: 32px;
+      margin-bottom: 26px;
+      box-shadow: var(--glass-shadow);
+    }
     .callout-box h3 { font-size: 1.35rem; font-weight: 900; color: var(--text-dark); margin-bottom: 12px; }
     .callout-box p { font-size: 1rem; color: var(--text-main); line-height: 1.85; margin-bottom: 14px; }
-    .callout-box ul { padding-left: 20px; }
-    .callout-box li { font-size: 0.96rem; color: var(--text-main); margin-bottom: 6px; }
+    .callout-box ul { padding-left: 22px; }
+    .callout-box li { font-size: 0.96rem; color: var(--text-main); margin-bottom: 8px; }
+    .callout-box a { color: var(--accent); font-weight: 800; text-decoration: none; }
+    .callout-box a:hover { text-decoration: underline; }
 
-    /* آکاردئون سوالات متداول */
-    .faq-wrapper-card { background: var(--surface-glass); border: 1px solid var(--glass-border); border-radius: 26px; padding: 38px; box-shadow: var(--glass-shadow); }
+    /* FAQ Accordion */
+    .faq-wrapper-card {
+      background: var(--surface-glass);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      padding: 38px;
+      box-shadow: var(--glass-shadow);
+    }
     .faq-container { margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
-    .faq-item { background: rgba(255, 255, 255, 0.85); border: 1px solid var(--glass-border); border-radius: 16px; overflow: hidden; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02); transition: all 0.2s ease; }
+    .faq-item {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: all 0.2s ease;
+    }
     .faq-item:hover { border-color: rgba(99, 102, 241, 0.4); }
-    .faq-question { width: 100%; background: none; border: none; padding: 20px 24px; text-align: left; font-size: 1.05rem; font-weight: 800; color: var(--text-dark); display: flex; justify-content: space-between; align-items: center; cursor: pointer; transition: 0.2s; }
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      text-align: left;
+      font-size: 1.03rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+    }
     .faq-question:hover { color: var(--accent); }
-    .faq-icon { font-size: 0.85rem; transition: transform 0.3s ease; color: var(--accent); }
-    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease, padding 0.35s ease; padding: 0 24px; color: var(--text-main); font-size: 0.98rem; line-height: 1.8; }
-    .faq-item.active .faq-answer { max-height: 250px; padding: 0 24px 22px 24px; }
+    .faq-icon { font-size: 0.85rem; transition: transform 0.3s ease; color: var(--accent); flex-shrink: 0; }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+      padding: 0 24px;
+      color: var(--text-main);
+      font-size: 0.98rem;
+      line-height: 1.82;
+    }
+    .faq-answer a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .faq-answer a:hover { text-decoration: underline; }
+    .faq-item.active .faq-answer { max-height: 440px; padding: 0 24px 22px 24px; }
     .faq-item.active .faq-icon { transform: rotate(180deg); }
 
-    /* فوتر */
-    footer { border-top: 1px solid var(--glass-border); background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); padding: 65px 24px 45px; color: var(--text-muted); font-size: 0.95rem; margin-top: 80px; }
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      padding: 65px 24px 45px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-top: 70px;
+    }
     .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 40px; margin-bottom: 50px; }
     .footer-col h5 { color: var(--text-dark); font-size: 1.05rem; font-weight: 800; margin-bottom: 20px; text-transform: uppercase; }
     .footer-col ul { list-style: none; padding: 0; }
@@ -231,20 +849,22 @@
     @media (max-width: 900px) {
       .nav-links { display: none; }
       .hamburger { display: block; }
+      .channel-stage { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr 1fr; }
       .topics-grid { grid-template-columns: 1fr; }
-      .content-hero-card, .steps-container, .callout-box, .faq-wrapper-card { padding: 24px; }
-      .tool-container { padding: 35px 20px; }
+      .content-hero-card, .steps-container, .callout-box, .faq-wrapper-card, .quick-answer-box, .guide-table-card { padding: 24px 20px; }
+      .tool-container { padding: 24px 16px; }
+      .tool-title { font-size: 1.75rem; }
     }
     @media (max-width: 600px) {
-      .footer-grid { grid-template-columns: 1fr; }
-      .features-row { grid-template-columns: 1fr; }
+      .footer-grid, .features-row { grid-template-columns: 1fr; }
+      .btn-main, .btn-stop, .btn-wav { width: 100%; }
     }
   </style>
 </head>
 <body>
 
-  <!-- هدر ناوبری با لوگوتایپ متحرک -->
+  <!-- Glass Header -->
   <header class="header-nav">
     <div class="nav-inner">
       <a href="/" class="brand-logotype">
@@ -254,16 +874,17 @@
         <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
       </a>
       <nav class="nav-links">
-        <a href="/about.html" class="nav-link">About App</a>
-        <a href="/install.html" class="nav-link">Installation</a>
-        <a href="/troubleshooting.html" class="nav-link">Troubleshooting</a>
+        <a href="/blog/" class="nav-link">Blog</a>
+        <a href="/about" class="nav-link">About App</a>
+        <a href="/install" class="nav-link">Installation</a>
+        <a href="/troubleshooting" class="nav-link">Troubleshooting</a>
         <a href="/#tools" class="nav-link" style="color: var(--accent); font-weight: 800;">Free Audio Tools</a>
       </nav>
-      <button class="hamburger" id="menuBtn">☰</button>
+      <button class="hamburger" id="menuBtn" aria-label="Open menu">☰</button>
     </div>
   </header>
 
-  <!-- منوی موبایل با لوگوتایپ متحرک -->
+  <!-- Mobile Menu -->
   <div class="overlay" id="overlay"></div>
   <nav class="mobile-menu" id="mobileMenu">
     <a href="/" class="brand-logotype" style="margin-bottom: 20px;">
@@ -272,185 +893,389 @@
       </div>
       <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
     </a>
-    <a href="/about.html" class="nav-link">About App</a>
-    <a href="/install.html" class="nav-link">Installation</a>
-    <a href="/troubleshooting.html" class="nav-link">Troubleshooting</a>
+    <a href="/blog/" class="nav-link">Blog</a>
+    <a href="/about" class="nav-link">About App</a>
+    <a href="/install" class="nav-link">Installation</a>
+    <a href="/troubleshooting" class="nav-link">Troubleshooting</a>
     <a href="/#tools" class="nav-link" style="color: var(--accent); font-weight: 800;">Free Audio Tools</a>
   </nav>
 
-  <!-- فضای تعاملی ابزار -->
+  <!-- Interactive Left/Right Sound Test & Polarity Checker Workspace -->
   <main class="workspace">
     <div class="tool-container">
-      <h1 class="tool-title">Stereo Test Checker</h1>
-      <p class="tool-desc">Ensure your audio channels are perfectly balanced. Test your left and right speakers or headphones independently with zero software installation.</p>
-      
-      <div class="stereo-controls">
-        <!-- کانال چپ -->
-        <div class="channel-box" id="boxLeft">
-          <span class="channel-icon">🎧</span>
-          <span class="channel-label">Left Channel</span>
-          <button class="btn-channel btn-play-left" onclick="playChannel('left')">Play Left</button>
+      <div class="tool-top">
+        <div class="tool-badge">🎧 TRUE L/R ISOLATION • SPEAKER POLARITY (180°) • PINK NOISE • OFFLINE WAV</div>
+        <h1 class="tool-title">Left &amp; Right Stereo Sound Test</h1>
+        <p class="tool-desc">Test your headphones, AirPods, PC speakers, phone grilles, or car stereo in seconds. Check L/R separation, audio balance, and speaker wiring polarity with uncompressed Web Audio.</p>
+      </div>
+
+      <!-- Sound Source Selector + Safe Volume Bar -->
+      <div class="source-bar">
+        <div class="seg-group">
+          <button class="seg-btn active" id="src-chime" onclick="setSoundSource('chime')">🔔 Warm Chime</button>
+          <button class="seg-btn" id="src-chord" onclick="setSoundSource('chord')">🎵 Musical Chord</button>
+          <button class="seg-btn" id="src-pink" onclick="setSoundSource('pink')">🌫️ Pink Noise</button>
+          <button class="seg-btn" id="src-bass" onclick="setSoundSource('bass')">🔊 Bass 100 Hz</button>
+          <button class="seg-btn" id="src-sine" onclick="setSoundSource('sine')">〰️ 440 Hz Sine</button>
         </div>
-        
-        <!-- کانال راست -->
-        <div class="channel-box" id="boxRight">
-          <span class="channel-icon">🎧</span>
-          <span class="channel-label">Right Channel</span>
-          <button class="btn-channel btn-play-right" onclick="playChannel('right')">Play Right</button>
+
+        <div class="vol-wrap">
+          <label for="volSlider">🔊 Vol:</label>
+          <input type="range" id="volSlider" min="5" max="100" step="5" value="45" oninput="updateVolume(this.value)">
+          <span class="val-pill" id="volBadge">45%</span>
         </div>
       </div>
-      
-      <button class="btn-main" id="btnBoth" onclick="playChannel('both')">Test Both (Stereo Pan)</button>
+
+      <!-- 3-Column Interactive Channel Stage -->
+      <div class="channel-stage">
+        <!-- Left Channel -->
+        <div class="channel-box" id="boxLeft">
+          <div class="ear-letter">L</div>
+          <div>
+            <div class="channel-label">Left Channel</div>
+            <div class="channel-sub">100% Left ear / speaker only (Right silent)</div>
+          </div>
+          <button class="btn-ch left-btn" id="btnLeft" onclick="toggleMode('left')">▶ Play Left</button>
+        </div>
+
+        <!-- Center & Speaker Polarity Test -->
+        <div class="channel-box" id="boxCenter">
+          <div class="ear-letter" id="centerIcon">L+R</div>
+          <div>
+            <div class="channel-label">Center &amp; Polarity</div>
+            <div class="channel-sub">Compare tight In-Phase center vs. hollow 180° Out-of-Phase</div>
+          </div>
+          <div class="center-btn-stack">
+            <button class="btn-ch center-btn" id="btnCenter" onclick="toggleMode('center')">▶ Center (In-Phase)</button>
+            <button class="btn-ch phase-btn" id="btnOutPhase" onclick="toggleMode('outphase')">⚡ Out-of-Phase (180° Polarity)</button>
+          </div>
+        </div>
+
+        <!-- Right Channel -->
+        <div class="channel-box" id="boxRight">
+          <div class="ear-letter">R</div>
+          <div>
+            <div class="channel-label">Right Channel</div>
+            <div class="channel-sub">100% Right ear / speaker only (Left silent)</div>
+          </div>
+          <button class="btn-ch right-btn" id="btnRight" onclick="toggleMode('right')">▶ Play Right</button>
+        </div>
+      </div>
+
+      <!-- Live Stereo Pan Position & Manual L/R Balance Slider -->
+      <div class="pan-card">
+        <div class="pan-header">
+          <span class="pan-title">⚖️ Live Pan Position &amp; Manual L/R Balance</span>
+          <span class="val-pill" id="panStatusPill" style="min-width:118px;">Center (0%)</span>
+        </div>
+
+        <div class="pan-track-visual">
+          <div class="pan-center-tick"></div>
+          <div class="pan-dot" id="panDot"></div>
+        </div>
+
+        <div class="balance-row">
+          <span>100% L</span>
+          <input type="range" id="balanceSlider" min="-100" max="100" step="2" value="0" oninput="onBalanceSlide(this.value)">
+          <span>100% R</span>
+          <button class="tiny-btn" onclick="resetBalanceCenter()">↺ Center</button>
+        </div>
+      </div>
+
+      <!-- Action Row: Auto-Pan Sweep, Stop & Download Offline WAV -->
+      <div class="action-row">
+        <button class="btn-main" id="btnSweep" onclick="toggleMode('sweep')">↔️ Auto-Pan Sweep (L ↔ R)</button>
+        <button class="btn-stop" id="btnStop" onclick="stopAllSound()" disabled>⏹ Stop Sound</button>
+        <button class="btn-wav" onclick="downloadStereoTestWav()">⬇️ Download 12s Test (.WAV)</button>
+      </div>
+
+      <div class="status-banner" id="statusBanner">Pick a test sound above and tap Play Left, Play Right, or Center (In-Phase) to check your audio gear.</div>
+
+      <div class="mono-tip">
+        <strong>Hearing sound in BOTH ears when you click "Play Left"?</strong> Your phone or PC has <em>Mono Audio</em> turned on. Switch it OFF in iPhone/Mac <em>Accessibility &rarr; Audio &amp; Visual</em> or Windows <em>Settings &rarr; System &rarr; Sound</em>.
+      </div>
     </div>
   </main>
 
-  <!-- ویژگی‌های کلیدی -->
+  <!-- Key Feature Cards -->
   <section class="features-row">
     <div class="feature-box">
       <span class="f-icon">⚖️</span>
       <div>
-        <h4>Channel Isolation</h4>
-        <p>Play audio exclusively in one ear to detect dead speakers or broken headphone wiring.</p>
+        <h4>True L/R Isolation</h4>
+        <p>Routes audio through independent stereo channels so zero signal leaks to the opposite side.</p>
       </div>
     </div>
+
     <div class="feature-box">
-      <span class="f-icon">🎛️</span>
+      <span class="f-icon">⚡</span>
       <div>
-        <h4>Perfect Balance</h4>
-        <p>Verify that both sides of your headset are producing the exact same volume output.</p>
+        <h4>Polarity &amp; Phase Check</h4>
+        <p>Flip 180° out-of-phase instantly to catch swapped speaker wires or artificial surround filters.</p>
       </div>
     </div>
+
     <div class="feature-box">
-      <span class="f-icon">🚀</span>
+      <span class="f-icon">🌫️</span>
       <div>
-        <h4>Instant Web Audio</h4>
-        <p>Powered by HTML5 Web Audio API. No bulky audio files to download or buffer.</p>
+        <h4>5 Clean Sound Modes</h4>
+        <p>Switch between Warm Chime, Musical Chord, Pink Noise (best for balance), Bass, and Sine.</p>
+      </div>
+    </div>
+
+    <div class="feature-box">
+      <span class="f-icon">🚗</span>
+      <div>
+        <h4>Offline Car Stereo WAV</h4>
+        <p>Download a 12-second Left/Right/Center/Sweep WAV file to test car stereos or USB decks offline.</p>
       </div>
     </div>
   </section>
 
-  <!-- بنر مقاله -->
+  <!-- Main Feature Image (Original filename preserved) -->
   <div class="feature-wrapper">
-    <img src="stereo-tester.jpg" alt="Left and right earbud stereo audio test visualizer" class="feature-image">
+    <img src="stereo-tester.jpg" alt="Left and right headphone and speaker stereo sound test visualizer" class="feature-image">
   </div>
 
-  <!-- محتوای سئو شده (مقاله بالای 800 کلمه) -->
+  <!-- Natural, Human-Written SEO Content -->
   <section class="content-container">
 
-    <!-- کارت معرفی تحلیلی -->
-    <div class="content-hero-card">
-      <h2>The Importance of a Reliable Left/Right Audio Test</h2>
-      <p>Have you ever put on your favorite pair of headphones, hit play, and felt an unsettling sensation that the sound was slightly lopsided or leaning entirely to one side? A very common issue with modern audio hardware—ranging from wireless Bluetooth earbuds to heavy-duty studio monitors—is channel imbalance or complete speaker failure on one side. Performing a quick <strong>stereo test</strong> is the most definitive way to diagnose whether the problem lies within your hardware wiring, or if it's merely a symptom of a poorly mixed or highly compressed digital audio file.</p>
-      <p>Our free <strong>left right audio test online</strong> empowers you to isolate audio channels instantaneously, ensuring your equipment is functioning at peak performance. By independently triggering a pure sine wave in the <strong>left earbud</strong> and subsequently the <strong>right earbud</strong>, you can rapidly identify physical defects such as blown speaker cones, frayed internal headphone wires, or even incorrect mono/stereo accessibility settings hidden deep within your operating system. This diagnostic <strong>check headphones</strong> tool leverages the native HTML5 Web Audio API to generate synthetic acoustic tones directly within your browser cache, guaranteeing a lossless, uncompressed testing environment without requiring any software downloads.</p>
+    <!-- Quick Answer Box -->
+    <div class="quick-answer-box">
+      <div class="qa-badge">⚡ Quick Answer</div>
+      <h2>How to Check Left and Right Audio on Headphones, Phones &amp; Speakers</h2>
+      <p>Put on your headphones or sit directly centered between your speakers, then tap <strong>Play Left</strong> above—you should hear audio strictly on the left with complete silence on the right. Tap <strong>Play Right</strong> to verify the right channel, then switch the sound to <strong>Pink Noise</strong> and click <strong>Center (In-Phase)</strong> to confirm both sides play at equal volume right in the middle of your head. If sound plays on both sides during a Left-only test, turn off <strong>Mono Audio</strong> in your device settings.</p>
+      <ul class="qa-points">
+        <li>✅ <strong>Headphones &amp; AirPods:</strong> Catch swapped sides, clogged grilles, or frayed 3.5mm plugs</li>
+        <li>✅ <strong>Speaker Polarity Test:</strong> Spot reversed (+/-) speaker wires with one-click 180° phase flip</li>
+        <li>✅ <strong>iPhone &amp; Android Ready:</strong> Rotate your phone sideways to check both stereo speaker grilles</li>
+        <li>✅ <strong>Offline Car Stereo WAV:</strong> Save a 12s L/R/Center test file directly to your phone or USB drive</li>
+      </ul>
     </div>
 
-    <!-- راهنمای مراحل -->
-    <div class="steps-container">
-      <h3>Step-by-Step Guide: How to Check Your Stereo Balance</h3>
-      <p style="color: var(--text-muted); font-size: 1.02rem;">Follow this precise diagnostic process to discover if your headphones, external speakers, or in-ear monitors are suffering from physical damage:</p>
+    <!-- Main Practical Explanation -->
+    <div class="content-hero-card">
+      <h2>Why a Browser Stereo Test Beats Random YouTube Test Videos</h2>
+      <p>Have you ever put on a pair of earbuds, pressed play on a favorite song, and noticed the vocals leaning slightly to one ear? Before blaming the recording—or assuming your headphones are broken—running a clean <strong>left right sound test</strong> tells you in ten seconds whether you're dealing with a clogged earbud mesh, swapped speaker cables, a bad headphone jack, or a hidden OS accessibility toggle.</p>
+      <p>Plenty of people search YouTube for a quick <strong>headphone test</strong>, but streaming video compression and browser surround extensions can blur stereo separation and introduce subtle phase shifts. Our tester builds every tone mathematically inside your browser using the Web Audio API's dual-channel merger—giving you exact 100% left or right isolation, studio-grade <strong>Pink Noise</strong> for volume balance checks, and a true <strong>180° polarity test</strong> with zero compression.</p>
+    </div>
 
-      <img src="stereo-guide.jpg" alt="How to troubleshoot unbalanced stereo audio and left right channels" class="tutorial-image">
-      <p class="image-caption">Ensure your headphones are worn correctly, meticulously matching the printed 'L' and 'R' indicators before testing.</p>
+    <!-- Step-by-Step Guide (Original image preserved) -->
+    <div class="steps-container">
+      <h3>4 Quick Steps to Test Any Headphones or Stereo Speakers</h3>
+      <p style="color: var(--text-muted); font-size: 1.01rem;">Works on AirPods, wired gaming headsets, MacBooks, Windows PCs, smartphones, and home theater setups:</p>
+
+      <img src="stereo-guide.jpg" alt="Step-by-step guide to checking left and right stereo speakers and headphone balance" class="tutorial-image">
+      <p class="image-caption">Check L/R markings first, isolate each channel, compare In-Phase vs. Out-of-Phase, and test smooth left-to-right panning.</p>
 
       <div class="step-cards-grid">
         <div class="step-card">
           <span class="step-badge">Step 1</span>
-          <h4>Verify Orientation</h4>
-          <p>Before beginning the diagnostic, physically inspect your headphones or earbuds. Ensure the speaker marked with "L" is securely placed in your left ear, and "R" is in your right ear.</p>
+          <h4>Confirm L &amp; R Sides</h4>
+          <p>Make sure the "L" earbud or speaker is on your left and "R" is on your right, and set the Safe Vol slider around 40–50%.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 2</span>
-          <h4>Test the Left Channel</h4>
-          <p>Click the "Play Left" button on our interface. You should hear a clear, continuous 440Hz tone <em>exclusively</em> in your left ear. The right ear must remain completely silent.</p>
+          <h4>Isolate Left &amp; Right</h4>
+          <p>Tap <strong>Play Left</strong>, then <strong>Play Right</strong>. Each side should play cleanly with zero bleed into the silent channel.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 3</span>
-          <h4>Test the Right Channel</h4>
-          <p>Click "Play Right". The acoustic tone should immediately switch to the opposite side. If you hear the sound bleeding into both ears simultaneously, your system audio is currently set to "Mono".</p>
+          <h4>Check Balance &amp; Polarity</h4>
+          <p>Select <strong>Pink Noise</strong> and toggle between <strong>Center (In-Phase)</strong> and <strong>Out-of-Phase (180°)</strong> to verify equal loudness and wiring polarity.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 4</span>
-          <h4>Check the Center Image</h4>
-          <p>Click "Test Both (Stereo Pan)". The generated sound will actively pan from left to right. When the audio is perfectly centered, it should feel as if the sound is originating directly from the middle of your skull.</p>
+          <h4>Sweep or Save WAV</h4>
+          <p>Run <strong>Auto-Pan Sweep</strong> to verify smooth left-to-right tracking, or download the 12s WAV file for car audio testing.</p>
         </div>
       </div>
     </div>
 
-    <!-- گرید تخصصی -->
+    <!-- Quick Diagnostic Chart Table -->
+    <div class="guide-table-card">
+      <h3>🛠️ Quick Headphone &amp; Speaker Diagnostic Chart</h3>
+      <p class="sub">Match what you noticed in the stereo tester above with the most likely cause and fastest fix:</p>
+      <table class="guide-table">
+        <thead>
+          <tr>
+            <th>What Happened During the Test</th>
+            <th>Likely Cause</th>
+            <th>Fastest Fix</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Play Left Plays in BOTH Ears</strong></td>
+            <td>System <strong>Mono Audio</strong> is enabled (common on iPhone &amp; Windows)</td>
+            <td>Turn Mono Audio OFF in iOS/Mac <em>Accessibility &gt; Audio &amp; Visual</em> or Windows <em>Sound Settings</em></td>
+          </tr>
+          <tr>
+            <td><strong>Left &amp; Right Are Backwards</strong></td>
+            <td>Headset worn reversed, or red/white speaker wires swapped</td>
+            <td>Check L/R markings on cups, or swap left and right cables at your amp / PC audio jack</td>
+          </tr>
+          <tr>
+            <td><strong>One Earbud Is Noticeably Quieter</strong></td>
+            <td>Earwax/lint clogging the mesh, off-center balance slider, or hearing difference</td>
+            <td>Clean mesh gently, check OS balance slider, or verify both ears evenly in our <a href="/hearing-test/">Hearing Test</a></td>
+          </tr>
+          <tr>
+            <td><strong>Phone Speaker Sounds Muffled</strong></td>
+            <td>Dust or water trapped inside iPhone/Android top or bottom grille</td>
+            <td>Hold phone sideways to isolate grilles, then run our <a href="/speaker-cleaner/">Speaker Cleaner</a></td>
+          </tr>
+          <tr>
+            <td><strong>Out-of-Phase Sounds Fuller Than In-Phase</strong></td>
+            <td>Positive (+) and negative (-) speaker wires are reversed on one speaker</td>
+            <td>Flip the red and black wire leads on <strong>one</strong> speaker only, then re-run the Polarity check</td>
+          </tr>
+          <tr>
+            <td><strong>Bass Rattles or Buzzes on 100 Hz Mode</strong></td>
+            <td>Loose speaker grille, blown driver cone, or blown car door speaker</td>
+            <td>Sweep deeper low frequencies from 20–120 Hz in our <a href="/subwoofer-test/">Subwoofer Bass Test</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Four Practical Topic Cards -->
     <div class="topics-grid">
       <div class="topic-card">
-        <h3>🎧 Fixing Earbud Volume Imbalance</h3>
-        <p>If one earbud sounds noticeably quieter or muffled compared to the other during the <strong>audio balance check</strong>, the culprit is almost always physical obstruction. Earwax, lint, or debris frequently blocks the microscopic speaker mesh. Clean the mesh very gently with a dry, soft-bristled toothbrush. If the issue persists exclusively on wireless buds (such as AirPods or Galaxy Buds), attempt unpairing and factory resetting the Bluetooth connection, as software syncing bugs can routinely cause severe volume disparity.</p>
+        <h3>⚡ Speaker Polarity Test (In-Phase vs. Out-of-Phase)</h3>
+        <p>When wiring bookshelf speakers, studio monitors, or car door speakers, accidentally swapping the positive (+) and negative (-) leads on just one speaker causes the two cones to push in opposite directions—canceling out bass and making vocals feel ghostly. Pick <strong>Pink Noise</strong> or <strong>Musical Chord</strong> above and alternate between <strong>Center (In-Phase)</strong> and <strong>Out-of-Phase (180°)</strong>. In-Phase should snap tightly to the middle; Out-of-Phase should feel hollow and scattered. If yours feels opposite, reverse the wires on one speaker.</p>
       </div>
 
       <div class="topic-card">
-        <h3>💻 How to Disable OS Mono Audio Settings</h3>
-        <p>If you click "Play Left" but distinctly hear the sound in both ears, your device is actively forcing <strong>Mono Audio</strong>. This is a common accessibility feature designed to combine stereo channels for individuals with unilateral hearing loss. To fix this on Windows 10/11, navigate to Settings > System > Sound and disable the "Mono audio" switch. On iOS or macOS, check Accessibility > Audio/Visual and ensure the Mono toggle is turned strictly off.</p>
+        <h3>📱 How to Test iPhone &amp; Android Phone Speakers</h3>
+        <p>Most modern iPhones and Android flagships use stereo speakers: the earpiece at the top acts as one channel and the bottom grille acts as the other. Rotate your phone sideways (landscape), switch to <strong>Musical Chord</strong> or <strong>Pink Noise</strong>, and tap <strong>Play Left</strong> and <strong>Play Right</strong>. It's normal for the smaller earpiece speaker to have slightly less bass than the bottom speaker, but both sides should sound crisp and distortion-free.</p>
       </div>
 
       <div class="topic-card">
-        <h3>🔌 Diagnosing Frayed Headphone Wires</h3>
-        <p>If you are utilizing a wired headset and one channel is completely dead, perform the "twist test." While playing audio through the dead channel, gently twist and wiggle the headphone plug where it connects to the audio jack. If the <strong>left earphone is not working</strong> but the sound momentarily crackles or cuts back in during the twisting motion, the internal copper wire is frayed and the headset requires hardware repair.</p>
+        <h3>🚗 Testing a Car Stereo &amp; Door Speakers</h3>
+        <p>Checking a car audio setup after installing new door speakers or troubleshooting a dead tweeter takes less than a minute. Connect your phone over Bluetooth, CarPlay, Android Auto, or AUX, sit in the center front seat, and check <strong>Left</strong>, <strong>Right</strong>, and <strong>Bass 100 Hz</strong>. Prefer testing from a USB flash drive with zero Bluetooth compression? Click <strong>Download 12s Test (.WAV)</strong> above to generate a ready-to-play stereo test file.</p>
       </div>
 
       <div class="topic-card">
-        <h3>📻 Why Avoid YouTube Stereo Tests?</h3>
-        <p>Countless users rely on YouTube videos to <strong>test stereo speakers</strong>, but this method often yields false diagnoses. YouTube aggressively compresses audio streams, introducing digital artifacts and phase anomalies that can ruin true stereo separation. Furthermore, certain browser extensions force YouTube videos into simulated surround sound. Our Web Audio API tool bypasses media compression entirely, delivering a mathematically perfect 100% left or right signal pan.</p>
+        <h3>🎮 Gaming Headsets: Check Mic &amp; Wireless Delay Too</h3>
+        <p>In competitive shooters (like CS2, Valorant, or PUBG), knowing footsteps are coming from your exact left or right ear is critical—run <strong>Auto-Pan Sweep</strong> above to confirm your headset imaging tracks smoothly across your head without dead zones. While you have your gaming headset on, you can also verify your headset microphone in our <a href="/mic-tester/">Online Mic Test</a> or measure Bluetooth delay in our <a href="/audio-latency/">Audio Latency Test</a>.</p>
       </div>
     </div>
 
-    <!-- باکس پرو تیپ -->
+    <!-- Pro Tips Callout Box -->
     <div class="callout-box">
-      <h3>⚠️ Advanced Troubleshooting: The "Center Image" Phantom</h3>
-      <p>When you click "Test Both" and close your eyes, the sound should create a "phantom center" image—meaning it feels like a third speaker is hovering right in front of your nose. If the sound feels wider, hollow, or like it is coming from behind your ears, you are experiencing a <strong>Phase Issue</strong>.</p>
+      <h3>💡 Quick Hardware Checks Before Returning Headphones</h3>
       <ul>
-        <li><strong>Hardware Phasing:</strong> This occurs when the positive and negative wires inside one of your speakers are soldered backward.</li>
-        <li><strong>Software Phasing:</strong> If your audio drivers or a "Spatial Sound" software enhancement (like Windows Sonic or Dolby Atmos) is enabled, it will artificially widen the stereo field, destroying the accurate center image. Disable these enhancements for a pure <strong>headphone test</strong>.</li>
+        <li><strong>The 3.5mm "Twist Test":</strong> On wired headphones with a dead side, play that dead channel continuously and gently rotate the plug inside the jack. If sound crackles back in briefly, the internal copper strand near the plug is frayed.</li>
+        <li><strong>Disable Artificial Surround While Testing:</strong> Windows Sonic, Dolby Atmos for Headphones, or gaming "7.1 Virtual Surround" software can artificially smear the center image and make In-Phase sound slightly wider. Turn spatial enhancers off during a pure stereo test.</li>
+        <li><strong>Use Pink Noise for Earbud Volume Matching:</strong> A single 440 Hz beep can bounce weirdly inside ear canals, making one ear seem louder. <strong>Pink Noise</strong> spreads energy evenly across all octaves and is what audio engineers use to verify exact L/R volume balance.</li>
       </ul>
     </div>
 
-    <!-- آکاردئون پرسش‌های متداول -->
+    <!-- FAQ Accordion (9 Natural Questions matching Schema) -->
     <div class="faq-wrapper-card">
       <h2 style="font-size: 1.8rem; font-weight: 900; color: var(--text-dark); margin-bottom: 10px;">Frequently Asked Questions</h2>
       <div class="faq-container">
+
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
-            <span>Why is my left headphone suddenly not working?</span>
+            <span>How do I test if my left and right speakers or headphones are swapped?</span>
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>A completely dead channel is typically caused by physical wire damage near the headphone jack or the earbud stem. If you are using a wired headset, try twisting the plug while it's inserted into the jack; if the sound cuts in and out, the internal wire is frayed. For wireless headsets, it may be a Bluetooth desynchronization issue requiring a factory reset.</p>
+            <p>Click <strong>Play Left</strong> above while facing your speakers or wearing your headphones. If the chime comes out of the right side instead, your headphones are on backward or your left and right speaker cables are reversed at the amp or PC output jack.</p>
           </div>
         </div>
 
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
-            <span>Can this tool accurately test my 5.1 surround sound system?</span>
+            <span>What is a speaker polarity test (In-Phase vs. Out-of-Phase), and how do I use it?</span>
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>This specific utility is designed as a strict 2-channel (Stereo) <strong>L R audio test</strong>. While it will confirm if your front-left and front-right speakers are wired correctly and functioning, it does not output the specific multi-channel metadata required to isolate rear surround channels, center dialogue speakers, or a dedicated LFE subwoofer.</p>
+            <p>A <strong>speaker polarity test</strong> checks whether both speaker cones move forward in sync. Pick <strong>Pink Noise</strong> or <strong>Musical Chord</strong> above and switch between <strong>Center (In-Phase)</strong> and <strong>Out-of-Phase (180°)</strong>. In-Phase should sound focused right in front of you with solid bass; Out-of-Phase should feel hollow, wide, and weak in bass. If yours sounds the opposite way around, swap the positive (+) and negative (-) wires on one speaker only.</p>
           </div>
         </div>
 
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
-            <span>How do I manually fix the audio balance on my smartphone?</span>
+            <span>Why do both earbuds play when I click Left Only?</span>
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>If you noticed an inherent hardware imbalance during the test, you can permanently compensate for it via software. On an iPhone, go to Settings > Accessibility > Audio/Visual and adjust the L/R balance slider toward the quieter ear. On Android devices, go to Settings > Accessibility > Hearing enhancements to find the precise Left/right sound balance controls.</p>
+            <p>When both ears play simultaneously during a Left-only test, <strong>Mono Audio</strong> is switched on in your device settings. On iPhone or Mac, go to <em>Settings &rarr; Accessibility &rarr; Audio &amp; Visual</em> and toggle <strong>Mono Audio OFF</strong>. On Windows 10/11, open <em>Settings &rarr; System &rarr; Sound</em> and turn <strong>Mono audio OFF</strong>.</p>
           </div>
         </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How do I test my iPhone or Android phone speakers properly?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Turn your phone sideways into landscape orientation so the top earpiece and bottom speaker grille sit left and right, then tap <strong>Play Left</strong> and <strong>Play Right</strong> using Musical Chord or Pink Noise. If one speaker sounds faint or raspy, try clearing dust or water with our <a href="/speaker-cleaner/">Speaker Cleaner</a>.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How can I test my car stereo left, right, and balance?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Connect your phone to your car stereo via Bluetooth, CarPlay, Android Auto, or AUX and tap <strong>Play Left</strong>, <strong>Play Right</strong>, and <strong>Center (In-Phase)</strong> above. You can also hit <strong>Download 12s Test (.WAV)</strong> to keep an uncompressed Left/Right/Center/Sweep test track on your phone or USB drive.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Why does one side of my AirPods or wired earbuds sound quieter than the other?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Earwax or lint blocking the tiny speaker mesh on the quieter bud is the #1 culprit. Brush the mesh gently with a dry soft bristle brush, confirm your phone's L/R Balance slider sits at zero, and for Bluetooth buds try unpairing and resetting them in the charging case.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Why is my left headphone completely dead or cutting out?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>On wired headphones, a dead left or right side usually points to an internal wire break near the 3.5mm jack or earbud stem—play that channel and gently twist the plug to see if audio cuts back in. On wireless earbuds, check individual battery levels and perform a quick factory reset.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Can this stereo test check a 5.1 or 7.1 surround sound system?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>This page is built for pure 2-channel stereo testing (Left, Right, Center phantom image, Balance, and Polarity). It accurately verifies your front-left and front-right speakers and wiring phase, though standard web browsers don't address discrete rear surround channels.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How do I manually fix slight left/right audio balance on iPhone, Android, or Windows?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>On iPhone, go to <em>Settings &rarr; Accessibility &rarr; Audio &amp; Visual</em> and nudge the Balance slider toward the quieter side. On Android, open <em>Settings &rarr; Accessibility &rarr; Hearing enhancements &rarr; Left/right sound balance</em>. On Windows 11, open <em>Settings &rarr; System &rarr; Sound</em>, select your output device, and tweak the Left and Right sliders.</p>
+          </div>
+        </div>
+
       </div>
     </div>
 
   </section>
 
-  <!-- فوتر با لوگوتایپ متحرک -->
+  <!-- Global Footer (Email kept as info@mimusic.net, clean URLs without .html) -->
   <footer>
     <div class="footer-grid">
       <div class="footer-col">
@@ -469,25 +1294,28 @@
           <li><a href="/volume-booster/">Volume Booster</a></li>
           <li><a href="/speaker-cleaner/">Speaker Cleaner</a></li>
           <li><a href="/8d-audio/">8D Spatial Audio</a></li>
-          <li><a href="/pitch-shifter/">Pitch & Tempo</a></li>
+          <li><a href="/pitch-shifter/">Pitch &amp; Tempo</a></li>
+          <li><a href="/audio-trimmer/">Audio Trimmer</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h5>Analysis & Fixes</h5>
+        <h5>Analysis &amp; Fixes</h5>
         <ul>
-          <li><a href="/vocal-clarity/">Vocal Clarity</a></li>
-          <li><a href="/video-to-audio/">Video to Audio</a></li>
-          <li><a href="/decibel-meter/">Decibel Meter</a></li>
+          <li><a href="/stereo-test/" style="color: var(--accent); font-weight: 700;">Stereo Test</a></li>
+          <li><a href="/subwoofer-test/">Subwoofer Test</a></li>
+          <li><a href="/mic-tester/">Mic Tester</a></li>
+          <li><a href="/hearing-test/">Hearing Test</a></li>
           <li><a href="/audio-latency/">Latency Test</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h5>Legal & Resources</h5>
+        <h5>Legal &amp; Resources</h5>
         <ul>
-          <li><a href="/privacy.html">Privacy Policy</a></li>
-          <li><a href="/terms.html">Terms of Service</a></li>
-          <li><a href="/contact.html">Contact Us</a></li>
-          <li><a href="/about.html">About Mi Music</a></li>
+          <li><a href="/blog/" style="color: var(--accent); font-weight: 700;">Blog Articles</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms of Service</a></li>
+          <li><a href="/contact">Contact Us</a></li>
+          <li><a href="/about">About Mi Music</a></li>
         </ul>
       </div>
     </div>
@@ -496,115 +1324,483 @@
     </div>
   </footer>
 
-  <!-- اسکریپت Web Audio API برای تست استریو -->
+  <!-- Client-Side Dual-Channel Stereo Isolation, Polarity (180°), Balance & Offline WAV Engine -->
   <script>
-    // کنترل منوی موبایل
+    // Mobile Menu & FAQ
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     const overlay = document.getElementById('overlay');
-    function toggleMenu() { mobileMenu.classList.toggle('open'); overlay.classList.toggle('active'); }
+
+    function toggleMenu() {
+      mobileMenu.classList.toggle('open');
+      overlay.classList.toggle('active');
+    }
     menuBtn.addEventListener('click', toggleMenu);
     overlay.addEventListener('click', toggleMenu);
+    function toggleFaq(button) { button.parentElement.classList.toggle('active'); }
 
-    // کنترل آکاردئون
-    function toggleFaq(button) {
-      const item = button.parentElement;
-      item.classList.toggle('active');
-    }
-
-    // منطق صوتی
+    // Stereo Engine State
     let audioCtx = null;
-    let oscillator = null;
-    let panner = null;
-    let currentChannel = null;
+    let masterGain = null;
+    let gainL = null;
+    let gainR = null;
+    let merger = null;
+    let activeSources = [];
+    let chimeTimer = null;
+    let pinkNoiseBuffer = null;
 
-    const boxLeft = document.getElementById('boxLeft');
-    const boxRight = document.getElementById('boxRight');
-    const btnBoth = document.getElementById('btnBoth');
+    let currentMode = null; // 'left' | 'right' | 'center' | 'outphase' | 'sweep' | 'balance'
+    let soundSourceType = 'chime'; // 'chime' | 'chord' | 'pink' | 'bass' | 'sine'
+    let masterVol = 0.22; // Safe perceptual volume (max 0.45)
+    let sweepAnimId = null;
+    let sweepStartMs = 0;
 
-    function resetUI() {
-      boxLeft.classList.remove('active-left');
-      boxRight.classList.remove('active-right');
-      boxLeft.classList.remove('active-both');
-      boxRight.classList.remove('active-both');
-      btnBoth.classList.remove('active');
-      document.querySelector('.btn-play-left').textContent = "Play Left";
-      document.querySelector('.btn-play-right').textContent = "Play Right";
-      btnBoth.textContent = "Test Both (Stereo Pan)";
-    }
-
-    function stopAudio() {
-      if (oscillator) {
-        oscillator.stop();
-        oscillator.disconnect();
-        oscillator = null;
-      }
-      if (panner) {
-        panner.disconnect();
-        panner = null;
-      }
-    }
-
-    function playChannel(channel) {
-      // توقف صدای در حال پخش با کلیک مجدد
-      if (currentChannel === channel) {
-        stopAudio();
-        currentChannel = null;
-        resetUI();
-        return;
-      }
-
-      stopAudio();
-      resetUI();
-      currentChannel = channel;
-
+    function ensureAudioCtx() {
       if (!audioCtx) {
         audioCtx = new (window.AudioContext || window.webkitAudioContext)();
       }
-      if (audioCtx.state === 'suspended') {
-        audioCtx.resume();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+    }
+
+    function updateVolume(val) {
+      const pct = parseInt(val, 10) || 45;
+      document.getElementById('volBadge').textContent = `${pct}%`;
+      masterVol = Math.max(0.01, (pct / 100) * (pct / 100) * 0.45);
+      if (masterGain && audioCtx) {
+        masterGain.gain.setTargetAtTime(masterVol, audioCtx.currentTime, 0.03);
+      }
+    }
+    updateVolume(45);
+
+    // Paul Kellet's refined Pink Noise buffer (-3 dB/octave, ideal for L/R balance & polarity checks)
+    function getPinkNoiseBuffer() {
+      if (pinkNoiseBuffer && pinkNoiseBuffer.sampleRate === audioCtx.sampleRate) return pinkNoiseBuffer;
+      const sr = audioCtx.sampleRate;
+      const len = sr * 3;
+      const buf = audioCtx.createBuffer(1, len, sr);
+      const out = buf.getChannelData(0);
+      let b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0;
+      for (let i = 0; i < len; i++) {
+        const white = Math.random() * 2 - 1;
+        b0 = 0.99886 * b0 + white * 0.0555179;
+        b1 = 0.99332 * b1 + white * 0.0750759;
+        b2 = 0.96900 * b2 + white * 0.1538520;
+        b3 = 0.86650 * b3 + white * 0.3104856;
+        b4 = 0.55000 * b4 + white * 0.5329522;
+        b5 = -0.7616 * b5 - white * 0.0168980;
+        out[i] = (b0 + b1 + b2 + b3 + b4 + b5 + b6 + white * 0.5362) * 0.11;
+        b6 = white * 0.115926;
+      }
+      pinkNoiseBuffer = buf;
+      return buf;
+    }
+
+    function setSoundSource(type) {
+      soundSourceType = type;
+      ['chime', 'chord', 'pink', 'bass', 'sine'].forEach(t => {
+        const el = document.getElementById('src-' + t);
+        if (el) el.classList.toggle('active', t === type);
+      });
+      if (currentMode) {
+        const resumeMode = currentMode;
+        startMode(resumeMode);
+      }
+    }
+
+    function setPanVisual(panVal, customLabel) {
+      // panVal in [-1, +1]
+      const pct = ((panVal + 1) / 2) * 100;
+      document.getElementById('panDot').style.left = `${Math.max(4, Math.min(96, pct))}%`;
+      const pill = document.getElementById('panStatusPill');
+      if (customLabel) {
+        pill.textContent = customLabel;
+      } else if (Math.abs(panVal) < 0.03) {
+        pill.textContent = 'Center (0%)';
+      } else if (panVal < 0) {
+        pill.textContent = `Left ${Math.round(Math.abs(panVal) * 100)}%`;
+      } else {
+        pill.textContent = `Right ${Math.round(panVal * 100)}%`;
+      }
+    }
+
+    function setChannelGains(l, r) {
+      if (!audioCtx || !gainL || !gainR) return;
+      const now = audioCtx.currentTime;
+      gainL.gain.setTargetAtTime(l, now, 0.025);
+      gainR.gain.setTargetAtTime(r, now, 0.025);
+    }
+
+    function applyEqualPowerPan(panVal) {
+      // panVal in [-1, +1]
+      const theta = ((panVal + 1) * 0.5) * (Math.PI / 2);
+      setChannelGains(Math.cos(theta), Math.sin(theta));
+    }
+
+    function teardownAudioOnly() {
+      if (sweepAnimId) { cancelAnimationFrame(sweepAnimId); sweepAnimId = null; }
+      if (chimeTimer) { clearInterval(chimeTimer); chimeTimer = null; }
+
+      if (masterGain && audioCtx) {
+        const mRef = masterGain;
+        const srcs = activeSources.slice();
+        activeSources = [];
+        masterGain = null;
+        gainL = null;
+        gainR = null;
+        merger = null;
+        try {
+          const now = audioCtx.currentTime;
+          mRef.gain.cancelScheduledValues(now);
+          mRef.gain.setValueAtTime(Math.max(0.0001, mRef.gain.value), now);
+          mRef.gain.linearRampToValueAtTime(0.0001, now + 0.035);
+          setTimeout(() => {
+            srcs.forEach(s => { try { s.stop(); s.disconnect(); } catch (e) {} });
+            try { mRef.disconnect(); } catch (e) {}
+          }, 55);
+        } catch (e) {}
+      }
+    }
+
+    function resetUI() {
+      document.getElementById('boxLeft').className = 'channel-box';
+      document.getElementById('boxCenter').className = 'channel-box';
+      document.getElementById('boxRight').className = 'channel-box';
+      document.getElementById('btnLeft').textContent = '▶ Play Left';
+      document.getElementById('btnRight').textContent = '▶ Play Right';
+      document.getElementById('btnCenter').textContent = '▶ Center (In-Phase)';
+      document.getElementById('btnCenter').classList.remove('lit');
+      document.getElementById('btnOutPhase').textContent = '⚡ Out-of-Phase (180° Polarity)';
+      document.getElementById('btnOutPhase').classList.remove('lit');
+      document.getElementById('btnSweep').textContent = '↔️ Auto-Pan Sweep (L ↔ R)';
+      document.getElementById('btnSweep').classList.remove('active');
+      document.getElementById('btnStop').disabled = true;
+      document.getElementById('centerIcon').textContent = 'L+R';
+    }
+
+    function stopAllSound() {
+      teardownAudioOnly();
+      currentMode = null;
+      resetUI();
+      const bal = parseInt(document.getElementById('balanceSlider').value, 10) / 100;
+      setPanVisual(bal);
+      document.getElementById('statusBanner').textContent = 'Stopped. Pick any channel or sound mode above to test again.';
+    }
+
+    function toggleMode(mode) {
+      if (currentMode === mode) {
+        stopAllSound();
+        return;
+      }
+      startMode(mode);
+    }
+
+    // Build mono source feeding strictly into independent L & R channel gains -> ChannelMergerNode(2)
+    function buildSignalGraph() {
+      ensureAudioCtx();
+      const now = audioCtx.currentTime;
+
+      masterGain = audioCtx.createGain();
+      masterGain.gain.setValueAtTime(0.0001, now);
+      masterGain.gain.linearRampToValueAtTime(masterVol, now + 0.045);
+
+      gainL = audioCtx.createGain();
+      gainR = audioCtx.createGain();
+      merger = audioCtx.createChannelMerger(2);
+
+      masterGain.connect(gainL);
+      masterGain.connect(gainR);
+      gainL.connect(merger, 0, 0); // Strict Left Channel (0)
+      gainR.connect(merger, 0, 1); // Strict Right Channel (1)
+      merger.connect(audioCtx.destination);
+
+      if (soundSourceType === 'pink') {
+        const src = audioCtx.createBufferSource();
+        src.buffer = getPinkNoiseBuffer();
+        src.loop = true;
+        src.connect(masterGain);
+        src.start(now);
+        activeSources.push(src);
+      } else if (soundSourceType === 'sine') {
+        const osc = audioCtx.createOscillator();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(440, now);
+        osc.connect(masterGain);
+        osc.start(now);
+        activeSources.push(osc);
+      } else if (soundSourceType === 'bass') {
+        // Warm 100 Hz bass fundamental + gentle 200 Hz harmonic so even small phone speakers register it clearly
+        const osc1 = audioCtx.createOscillator();
+        const osc2 = audioCtx.createOscillator();
+        const g1 = audioCtx.createGain();
+        const g2 = audioCtx.createGain();
+        osc1.type = 'sine';
+        osc1.frequency.setValueAtTime(100, now);
+        osc2.type = 'sine';
+        osc2.frequency.setValueAtTime(200, now);
+        g1.gain.value = 0.85;
+        g2.gain.value = 0.22;
+        osc1.connect(g1); g1.connect(masterGain);
+        osc2.connect(g2); g2.connect(masterGain);
+        osc1.start(now); osc2.start(now);
+        activeSources.push(osc1, osc2);
+      } else if (soundSourceType === 'chord') {
+        // Rich warm C-major stereo test pad (C4, E4, G4, C5)
+        const freqs = [261.63, 329.63, 392.00, 523.25];
+        const lpf = audioCtx.createBiquadFilter();
+        lpf.type = 'lowpass';
+        lpf.frequency.value = 1800;
+        lpf.connect(masterGain);
+
+        freqs.forEach((f, idx) => {
+          const osc = audioCtx.createOscillator();
+          const g = audioCtx.createGain();
+          osc.type = idx % 2 === 0 ? 'triangle' : 'sine';
+          osc.frequency.setValueAtTime(f, now);
+          g.gain.value = 0.22;
+          osc.connect(g);
+          g.connect(lpf);
+          osc.start(now);
+          activeSources.push(osc);
+        });
+      } else {
+        // Default: Warm rhythmic chime beacon (pleasant melodic pulse every 0.85s)
+        const notes = [523.25, 659.25, 783.99];
+        let stepIdx = 0;
+        const triggerNote = () => {
+          if (!audioCtx || !masterGain) return;
+          const t = audioCtx.currentTime;
+          const freq = notes[stepIdx % notes.length];
+          stepIdx++;
+
+          const osc = audioCtx.createOscillator();
+          const harm = audioCtx.createOscillator();
+          const env = audioCtx.createGain();
+          const hGain = audioCtx.createGain();
+
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, t);
+          harm.type = 'triangle';
+          harm.frequency.setValueAtTime(freq * 2, t);
+          hGain.gain.value = 0.18;
+
+          env.gain.setValueAtTime(0.0001, t);
+          env.gain.linearRampToValueAtTime(0.85, t + 0.02);
+          env.gain.exponentialRampToValueAtTime(0.0008, t + 0.72);
+
+          osc.connect(env);
+          harm.connect(hGain);
+          hGain.connect(env);
+          env.connect(masterGain);
+
+          osc.start(t);
+          harm.start(t);
+          osc.stop(t + 0.75);
+          harm.stop(t + 0.75);
+        };
+        triggerNote();
+        chimeTimer = setInterval(triggerNote, 820);
+      }
+    }
+
+    function startMode(mode) {
+      teardownAudioOnly();
+      resetUI();
+      currentMode = mode;
+      buildSignalGraph();
+      document.getElementById('btnStop').disabled = false;
+
+      if (mode === 'left') {
+        setChannelGains(1.0, 0.0);
+        document.getElementById('balanceSlider').value = -100;
+        setPanVisual(-1, '100% Left Only');
+        document.getElementById('boxLeft').classList.add('active-left');
+        document.getElementById('btnLeft').textContent = '⏹ Playing Left...';
+        document.getElementById('statusBanner').textContent = '🔵 Playing 100% LEFT channel only — your Right ear/speaker should be completely silent.';
+      } else if (mode === 'right') {
+        setChannelGains(0.0, 1.0);
+        document.getElementById('balanceSlider').value = 100;
+        setPanVisual(1, '100% Right Only');
+        document.getElementById('boxRight').classList.add('active-right');
+        document.getElementById('btnRight').textContent = '⏹ Playing Right...';
+        document.getElementById('statusBanner').textContent = '🔴 Playing 100% RIGHT channel only — your Left ear/speaker should be completely silent.';
+      } else if (mode === 'center') {
+        setChannelGains(0.707, 0.707);
+        document.getElementById('balanceSlider').value = 0;
+        setPanVisual(0, 'Center • In-Phase');
+        document.getElementById('boxCenter').classList.add('active-center');
+        document.getElementById('btnCenter').classList.add('lit');
+        document.getElementById('btnCenter').textContent = '⏹ Playing In-Phase...';
+        document.getElementById('centerIcon').textContent = '+ / +';
+        document.getElementById('statusBanner').textContent = '✅ Playing IN-PHASE Center — sound should feel tight, full, and focused right in the middle.';
+      } else if (mode === 'outphase') {
+        // True 180-degree phase inversion on Right channel!
+        setChannelGains(0.707, -0.707);
+        document.getElementById('balanceSlider').value = 0;
+        setPanVisual(0, '180° Out-of-Phase');
+        document.getElementById('boxCenter').classList.add('active-phase');
+        document.getElementById('btnOutPhase').classList.add('lit');
+        document.getElementById('btnOutPhase').textContent = '⏹ Playing 180° Inverted...';
+        document.getElementById('centerIcon').textContent = '+ / −';
+        document.getElementById('statusBanner').textContent = '⚡ Playing 180° OUT-OF-PHASE — sound should feel wide, hollow, and diffuse. (If it sounds tighter than In-Phase, one speaker wire is reversed!)';
+      } else if (mode === 'sweep') {
+        document.getElementById('btnSweep').classList.add('active');
+        document.getElementById('btnSweep').textContent = '⏹ Stop Auto-Pan Sweep';
+        document.getElementById('statusBanner').textContent = '↔️ Sweeping smoothly Left ↔ Right — follow the moving dot to check for dead spots or uneven balance.';
+        sweepStartMs = performance.now();
+
+        function tickSweep() {
+          if (currentMode !== 'sweep') return;
+          const elapsedSec = (performance.now() - sweepStartMs) / 1000;
+          // 4-second smooth sinusoidal pan cycle (-1 -> +1 -> -1)
+          const panVal = -Math.cos((elapsedSec * Math.PI * 2) / 4.0);
+          applyEqualPowerPan(panVal);
+          document.getElementById('balanceSlider').value = Math.round(panVal * 100);
+          setPanVisual(panVal);
+
+          document.getElementById('boxLeft').classList.toggle('active-left', panVal < -0.35);
+          document.getElementById('boxRight').classList.toggle('active-right', panVal > 0.35);
+          document.getElementById('boxCenter').classList.toggle('active-center', Math.abs(panVal) <= 0.35);
+
+          sweepAnimId = requestAnimationFrame(tickSweep);
+        }
+        sweepAnimId = requestAnimationFrame(tickSweep);
+      } else if (mode === 'balance') {
+        const bal = parseInt(document.getElementById('balanceSlider').value, 10) / 100;
+        applyEqualPowerPan(bal);
+        setPanVisual(bal);
+        document.getElementById('boxLeft').classList.toggle('active-left', bal < -0.2);
+        document.getElementById('boxRight').classList.toggle('active-right', bal > 0.2);
+        document.getElementById('boxCenter').classList.toggle('active-center', Math.abs(bal) <= 0.2);
+        document.getElementById('statusBanner').textContent = '⚖️ Manual L/R Balance active — slide left or right to measure speaker or earbud volume balance.';
+      }
+    }
+
+    function onBalanceSlide(val) {
+      const panVal = (parseInt(val, 10) || 0) / 100;
+      if (!currentMode) {
+        startMode('balance');
+        return;
+      }
+      if (currentMode === 'sweep' || currentMode === 'outphase') {
+        startMode('balance');
+        return;
+      }
+      currentMode = 'balance';
+      resetUI();
+      document.getElementById('btnStop').disabled = false;
+      applyEqualPowerPan(panVal);
+      setPanVisual(panVal);
+      document.getElementById('boxLeft').classList.toggle('active-left', panVal < -0.2);
+      document.getElementById('boxRight').classList.toggle('active-right', panVal > 0.2);
+      document.getElementById('boxCenter').classList.toggle('active-center', Math.abs(panVal) <= 0.2);
+      document.getElementById('statusBanner').textContent = '⚖️ Manual L/R Balance active — slide left or right to test exact volume balance.';
+    }
+
+    function resetBalanceCenter() {
+      document.getElementById('balanceSlider').value = 0;
+      if (currentMode) onBalanceSlide(0);
+      else setPanVisual(0);
+    }
+
+    // Generate & Download Offline 12-Second Stereo Test WAV (0-3s Left, 3-6s Right, 6-9s Center, 9-12s L<->R Sweep)
+    function downloadStereoTestWav() {
+      const sr = 44100;
+      const durSec = 12;
+      const totalSamples = sr * durSec;
+      const leftData = new Float32Array(totalSamples);
+      const rightData = new Float32Array(totalSamples);
+
+      for (let i = 0; i < totalSamples; i++) {
+        const t = i / sr;
+        let sig = 0;
+        let gL = 0;
+        let gR = 0;
+
+        if (t < 3.0) {
+          // 0-3s: Left Channel Only (3 warm chime pulses)
+          const lt = t % 1.0;
+          const env = Math.min(1, lt / 0.02) * Math.exp(-lt * 3.8);
+          sig = (Math.sin(2 * Math.PI * 523.25 * t) * 0.65 + Math.sin(2 * Math.PI * 659.25 * t) * 0.25) * env * 0.6;
+          gL = 1.0; gR = 0.0;
+        } else if (t < 6.0) {
+          // 3-6s: Right Channel Only (3 warm chime pulses)
+          const rt = (t - 3.0) % 1.0;
+          const env = Math.min(1, rt / 0.02) * Math.exp(-rt * 3.8);
+          sig = (Math.sin(2 * Math.PI * 587.33 * t) * 0.65 + Math.sin(2 * Math.PI * 783.99 * t) * 0.25) * env * 0.6;
+          gL = 0.0; gR = 1.0;
+        } else if (t < 9.0) {
+          // 6-9s: Center In-Phase Warm Chord
+          const ct = t - 6.0;
+          const env = Math.min(1, ct / 0.08) * Math.min(1, (3.0 - ct) / 0.15);
+          sig = (
+            Math.sin(2 * Math.PI * 261.63 * t) * 0.32 +
+            Math.sin(2 * Math.PI * 329.63 * t) * 0.26 +
+            Math.sin(2 * Math.PI * 392.00 * t) * 0.24
+          ) * env * 0.65;
+          gL = 0.707; gR = 0.707;
+        } else {
+          // 9-12s: Smooth Left -> Right -> Left Stereo Pan Sweep
+          const st = t - 9.0;
+          const env = Math.min(1, st / 0.08) * Math.min(1, (3.0 - st) / 0.15);
+          sig = (
+            Math.sin(2 * Math.PI * 329.63 * t) * 0.42 +
+            Math.sin(2 * Math.PI * 493.88 * t) * 0.30
+          ) * env * 0.65;
+          const pan = -Math.cos((st / 3.0) * Math.PI * 2);
+          const theta = ((pan + 1) * 0.5) * (Math.PI / 2);
+          gL = Math.cos(theta);
+          gR = Math.sin(theta);
+        }
+
+        leftData[i] = sig * gL;
+        rightData[i] = sig * gR;
       }
 
-      oscillator = audioCtx.createOscillator();
-      panner = audioCtx.createStereoPanner();
-      
-      oscillator.type = 'sine';
-      oscillator.frequency.setValueAtTime(440, audioCtx.currentTime); // 440Hz Tone
+      const wavBlob = encodeStereoWav(leftData, rightData, sr);
+      const url = URL.createObjectURL(wavBlob);
+      const a = document.createElement('a');
+      a.style.display = 'none';
+      a.href = url;
+      a.download = 'mimusic-stereo-left-right-test.wav';
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(() => { document.body.removeChild(a); URL.revokeObjectURL(url); }, 1200);
+      document.getElementById('statusBanner').textContent = '✅ Downloaded 12-second Stereo Test WAV (0–3s Left, 3–6s Right, 6–9s Center, 9–12s Sweep)!';
+    }
 
-      if (channel === 'left') {
-        panner.pan.value = -1; // فقط چپ
-        boxLeft.classList.add('active-left');
-        document.querySelector('.btn-play-left').textContent = "Playing...";
-      } else if (channel === 'right') {
-        panner.pan.value = 1; // فقط راست
-        boxRight.classList.add('active-right');
-        document.querySelector('.btn-play-right').textContent = "Playing...";
-      } else if (channel === 'both') {
-        // ایجاد صدای گردان بین دو گوش
-        panner.pan.setValueAtTime(-1, audioCtx.currentTime);
-        panner.pan.linearRampToValueAtTime(1, audioCtx.currentTime + 1.5);
-        panner.pan.linearRampToValueAtTime(-1, audioCtx.currentTime + 3);
-        
-        boxLeft.classList.add('active-both');
-        boxRight.classList.add('active-both');
-        btnBoth.classList.add('active');
-        btnBoth.textContent = "Panning L ↔ R...";
+    function encodeStereoWav(chL, chR, sampleRate) {
+      const len = chL.length;
+      const dataSize = len * 4; // 2 channels * 2 bytes
+      const buffer = new ArrayBuffer(44 + dataSize);
+      const view = new DataView(buffer);
+
+      function writeStr(pos, str) {
+        for (let i = 0; i < str.length; i++) view.setUint8(pos + i, str.charCodeAt(i));
       }
 
-      oscillator.connect(panner);
-      panner.connect(audioCtx.destination);
-      oscillator.start();
+      writeStr(0, 'RIFF');
+      view.setUint32(4, 36 + dataSize, true);
+      writeStr(8, 'WAVE');
+      writeStr(12, 'fmt ');
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true);
+      view.setUint16(22, 2, true);
+      view.setUint32(24, sampleRate, true);
+      view.setUint32(28, sampleRate * 4, true);
+      view.setUint16(32, 4, true);
+      view.setUint16(34, 16, true);
+      writeStr(36, 'data');
+      view.setUint32(40, dataSize, true);
 
-      // توقف خودکار حالت Panning
-      if (channel === 'both') {
-        setTimeout(() => {
-          if (currentChannel === 'both') {
-            stopAudio();
-            currentChannel = null;
-            resetUI();
-          }
-        }, 3500);
+      let pos = 44;
+      for (let i = 0; i < len; i++) {
+        const sL = Math.max(-1, Math.min(1, chL[i]));
+        const sR = Math.max(-1, Math.min(1, chR[i]));
+        view.setInt16(pos, sL < 0 ? sL * 32768 : sL * 32767, true);
+        view.setInt16(pos + 2, sR < 0 ? sR * 32768 : sR * 32767, true);
+        pos += 4;
       }
+      return new Blob([view], { type: 'audio/wav' });
     }
   </script>
 </body>
