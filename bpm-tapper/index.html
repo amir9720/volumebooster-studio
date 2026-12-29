@@ -1,25 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PTZ0GYNKVJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-PTZ0GYNKVJ');
+  </script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <!-- تایتل، کیووردز جامع و دسکریپشن غنی‌شده مخصوص ابزار BPM Tapper -->
-  <link rel="canonical" href="https://mimusic.net/bpm-tapper/" /> 
-  <title>BPM Tapper: Find Song Tempo & Beat Per Minute | MiMusic.net</title>
-  <meta name="keywords" content="bpm tapper, find song tempo, beat per minute calculator, tap tempo online, measure music speed, calculate bpm, dj tempo counter, offline bpm calculator, tap tempo on keyboard, manual metronome, track bpm finder, workout playlist tempo">
-  <meta name="description" content="Use our free BPM tapper to easily find song tempo and calculate exact Beats Per Minute. A simple online beat per minute calculator and tap tempo tool.">
-  
-  <link rel="icon" type="image/png" href="https://via.placeholder.com/32x32/4f46e5/ffffff?text=M">
+  <link rel="canonical" href="https://mimusic.net/bpm-tapper/" />
+
+  <!-- SEO Title, Keywords & Description -->
+  <title>Free BPM Tapper, Song BPM &amp; Key Finder (MP3/WAV) | MiMusic.net</title>
+  <meta name="keywords" content="bpm tapper, tap bpm, tap for bpm, bpm finder, tempo bpm finder, bpm and key finder, key and bpm finder, bpm counter, bpm tapper online, online tap bpm, bpm counter online, tap bpm calculator, song bpm finder, bpm finder mp3, bpm finder wav, bpm finder with decimals, bpm tapper with time signature, tap bpm metronome, bpm counter for songs, bpm finder and changer, logic pro bpm counter, bpm tapper fl studio, bpm counter dj, camelot key finder, delay time calculator bpm">
+  <meta name="description" content="Free online BPM tapper, automatic MP3/WAV song BPM & musical key finder (with Camelot codes), decimal tempo counter, Delay/Reverb ms calculator, and built-in metronome. Runs 100% locally in your browser with zero uploads.">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mimusic.net/bpm-tapper/">
+  <meta property="og:title" content="Free BPM Tapper, Song BPM & Key Finder (MP3/WAV) | MiMusic.net">
+  <meta property="og:description" content="Tap tempo with decimal precision, auto-detect song BPM & musical key (Camelot code) from MP3/WAV files privately in your browser, calculate Delay ms, and play a built-in metronome.">
+  <meta property="og:image" content="https://mimusic.net/bpm-tapper/bpm-tapper.jpg">
+
+  <link rel="icon" type="image/jpeg" href="/logo.jpg">
+
+  <!-- Structured Data: SoftwareApplication + HowTo + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "MiMusic Free BPM Tapper, Song BPM & Key Finder",
+        "url": "https://mimusic.net/bpm-tapper/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web Browser (iPhone iOS, Android, Windows 11, macOS, Chromebook, Linux)",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Precision Tap BPM Counter with both rounded and 2-decimal BPM readings using sub-millisecond timing",
+          "Instant Half-Time (÷2) and Double-Time (×2) tempo toggle plus Spacebar and mobile touch support",
+          "Automatic Client-Side MP3/WAV Song BPM & Musical Key Finder with DJ Camelot Wheel codes (zero server uploads)",
+          "Real-time Producer Delay & Reverb Time Calculator (Quarter, 1/8, 1/16, Dotted, Triplet in ms and LFO Hz)",
+          "Built-in Web Audio Precision Metronome supporting 4/4, 3/4, 2/4, and 6/8 time signatures",
+          "Optional click feedback sound and direct workflow link to Pitch & Tempo Shifter"
+        ],
+        "description": "Free browser-based BPM tapper, automatic song BPM and musical key detector for MP3/WAV files, DAW delay calculator, and precision metronome."
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Find the BPM and Musical Key of Any Song Online",
+        "description": "Measure any track's exact tempo by tapping along with the beat or analyzing an MP3/WAV file privately inside your browser.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Tap Along or Load an Audio File",
+            "text": "Play your song and tap the Tap Pad (or Spacebar) on the main kick/snare pulse in Tab 1, or switch to Tab 2 and drop an MP3 or WAV file for automatic BPM and Key detection."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Check Decimal Precision & Half/Double Time",
+            "text": "Tap steadily for 6 to 10 beats to lock in both the rounded and decimal BPM, and use the ÷2 or ×2 buttons if a hip-hop or drum-and-bass track feels half-time or double-time."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Copy Delay Times or Verify with Metronome",
+            "text": "Read your matching DAW Delay/Reverb millisecond values right below the counter, or click Send to Metronome to hear the exact tempo in 4/4, 3/4, 2/4, or 6/8."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I find both the BPM and musical key of an MP3 or WAV song?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Switch to Tab 2 (Song BPM & Key Finder) above and pick any MP3, WAV, M4A, or OGG file from your phone or computer. Your browser analyzes the rhythm and harmonic pitch classes locally in a few seconds and displays the estimated BPM, Half/Double-Time options, musical key (such as A Minor), and the matching DJ Camelot code (8A) without uploading your file anywhere."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does an automatic BPM finder sometimes show half or double the tempo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because 70 BPM and 140 BPM share the exact same rhythmic grid mathematically. Modern Trap, Dubstep, and Drill tracks are often produced on a 140–150 BPM DAW grid while listeners feel the main snare groove at 70–75 BPM. Use our one-click ÷2 and ×2 buttons to switch between half-time and double-time instantly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get a decimal BPM reading and use time signatures like 3/4 or 6/8?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our Tap BPM counter displays both the rounded whole number and the exact two-decimal BPM (for example, 124.35 BPM) right underneath. You can also select 4/4, 3/4, 2/4, or 6/8 time signatures for visual beat accents and send that tempo straight into the built-in Metronome tab."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I change a song's BPM or musical key after finding it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Once you know your track's current BPM and key here, open our free Pitch & Tempo Shifter (/pitch-shifter/) to speed up or slow down the tempo or transpose the musical key cleanly in your browser and export the modified track."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this compare to the built-in BPM counter in Logic Pro, FL Studio, or Ableton?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DAWs like Logic Pro (Metering > BPM Counter plugin) and FL Studio (Tempo Tapper) require opening a full project session just to check a reference track or vinyl record. Our browser BPM tapper and MP3 key finder launch in one second on any phone or laptop and even give you synced Delay/Reverb millisecond values to paste straight into your DAW."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use a BPM tapper to estimate my pulse or heart rate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, for a quick informal estimate—since heart rate is also measured in Beats Per Minute, tapping along to your wrist or neck pulse for 10 to 15 beats gives a rough reading. Keep in mind this is a music tempo tool, not a medical heart monitor, so always use certified medical equipment or consult a doctor for health checks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does BPM stand for in music production?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BPM stands for Beats Per Minute—the universal measurement of musical speed (tempo). A song at 60 BPM has exactly one beat per second, while 120 BPM has two beats per second."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this Tap Tempo calculator achieve high accuracy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every tap is timestamped using the browser's high-resolution performance.now() clock (sub-millisecond precision) instead of coarse system timers, and averaged across your recent taps while filtering out accidental keyboard key-hold repeats."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the BPM jump around on my first two or three taps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Natural human finger timing fluctuates slightly on the first couple of hits. Keep tapping steadily on the kick or snare drum for 6 to 10 beats—the rolling average smooths out micro-errors and locks tightly onto the true tempo."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
-    /* متغیرهای رنگ و سایه تم سایت */
+    /* Bright Frosted Crystal Glassmorphism Theme */
     :root {
       --bg-gradient: radial-gradient(circle at 15% 15%, #e0e7ff 0%, #f8fafc 45%, #dbeafe 85%, #eff6ff 100%);
-      --surface-glass: rgba(255, 255, 255, 0.72);
-      --surface-glass-hover: rgba(255, 255, 255, 0.92);
-      --glass-border: rgba(255, 255, 255, 0.85);
+      --surface-glass: rgba(255, 255, 255, 0.78);
+      --surface-glass-hover: rgba(255, 255, 255, 0.94);
+      --glass-border: rgba(255, 255, 255, 0.9);
       --accent: #4f46e5;
       --accent-gradient: linear-gradient(135deg, #4f46e5 0%, #6366f1 50%, #3b82f6 100%);
+      --accent-hover: #4338ca;
       --text-dark: #0f172a;
       --text-main: #334155;
       --text-muted: #64748b;
@@ -31,22 +179,28 @@
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.8; min-height: 100vh; overflow-x: hidden; }
 
-    /* هدر ناوبری */
-    .header-nav { width: 100%; background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom: 1px solid var(--glass-border); position: sticky; top: 0; z-index: 1000; }
-    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
-    
-    /* استایل لوگو تایپ مدرن همراه با موج صوتی متحرک CSS */
+    /* Glass Header */
+    .header-nav {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--glass-border);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+
+    /* Brand Logotype */
     .brand-logotype {
       display: inline-flex;
       align-items: center;
       text-decoration: none;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
       padding: 6px 0;
     }
-    .brand-logotype:hover {
-      transform: translateY(-2px);
-    }
+    .brand-logotype:hover { transform: translateY(-2px); }
     .logo-wave {
       display: inline-flex;
       align-items: flex-end;
@@ -65,7 +219,6 @@
     .logo-wave span:nth-child(1) { height: 12px; }
     .logo-wave span:nth-child(2) { height: 24px; }
     .logo-wave span:nth-child(3) { height: 16px; }
-    
     .brand-logotype:hover .logo-wave span:nth-child(1) { height: 22px; }
     .brand-logotype:hover .logo-wave span:nth-child(2) { height: 14px; }
     .brand-logotype:hover .logo-wave span:nth-child(3) { height: 24px; }
@@ -78,12 +231,11 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       letter-spacing: -1px;
-      filter: drop-shadow(0 2px 4px rgba(79, 70, 229, 0.15));
     }
     .brand-logotype .text-music {
       font-size: 28px;
       font-weight: 800;
-      color: #0f172a; 
+      color: #0f172a;
       letter-spacing: -0.5px;
       margin-left: 2px;
     }
@@ -95,112 +247,621 @@
       -webkit-text-fill-color: transparent;
       margin-left: 3px;
     }
-    
-    .nav-links { display: flex; gap: 28px; align-items: center; }
+
+    .nav-links { display: flex; gap: 26px; align-items: center; }
     .nav-link { color: var(--text-main); text-decoration: none; font-size: 0.95rem; font-weight: 600; transition: 0.2s; }
     .nav-link:hover { color: var(--accent); }
 
     .hamburger { display: none; background: none; border: none; font-size: 1.8rem; color: var(--text-dark); cursor: pointer; z-index: 1001; }
-    .mobile-menu { position: fixed; top: 0; right: -100%; width: 290px; height: 100vh; background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(25px); box-shadow: -15px 0 35px rgba(0, 0, 0, 0.1); transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1); padding: 80px 24px 24px; display: flex; flex-direction: column; gap: 20px; z-index: 999; }
+    .mobile-menu {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 290px;
+      height: 100vh;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(25px);
+      box-shadow: -15px 0 35px rgba(0, 0, 0, 0.1);
+      transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      padding: 80px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      z-index: 999;
+    }
     .mobile-menu.open { right: 0; }
     .mobile-menu .nav-link { font-size: 1.1rem; border-bottom: 1px solid rgba(0,0,0,0.06); padding-bottom: 12px; }
     .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.35); opacity: 0; visibility: hidden; transition: 0.3s; z-index: 998; }
     .overlay.active { opacity: 1; visibility: visible; }
 
-    /* فضای تعاملی ابزار */
-    .workspace { padding: 60px 24px 35px; text-align: center; }
-    .tool-container { max-width: 720px; margin: 0 auto; background: var(--surface-glass); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-radius: 30px; padding: 45px 35px; box-shadow: var(--glass-shadow); border: 1px solid var(--glass-border); position: relative; }
-    .tool-title { font-size: 2.3rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.03em; }
-    .tool-desc { font-size: 1.05rem; color: var(--text-muted); margin-bottom: 30px; line-height: 1.7; max-width: 580px; margin-left: auto; margin-right: auto; }
-    
-    .bpm-display { font-size: 5rem; font-weight: 900; color: var(--accent); line-height: 1; margin: 10px 0; font-variant-numeric: tabular-nums; transition: transform 0.1s; }
-    .bpm-display.pulse { transform: scale(1.05); }
-    .bpm-label { font-size: 1.2rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 2px; }
-    
-    .tap-btn { 
-      background: var(--surface-glass-hover); 
-      border: 2px dashed #94a3b8; 
-      width: 100%; 
-      max-width: 400px; 
-      height: 180px; 
-      margin: 30px auto; 
-      border-radius: 24px; 
-      display: flex; 
-      flex-direction: column; 
-      align-items: center; 
-      justify-content: center; 
-      cursor: pointer; 
-      transition: all 0.1s; 
+    /* Interactive BPM Tapper & Key Finder Workspace */
+    .workspace { padding: 38px 16px 30px; text-align: center; }
+    .tool-container {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--surface-glass);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border-radius: 30px;
+      padding: 34px 26px;
+      box-shadow: var(--glass-shadow);
+      border: 1.5px solid var(--glass-border);
+      text-align: left;
+    }
+    .tool-top { text-align: center; margin-bottom: 20px; }
+    .tool-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(79, 70, 229, 0.1);
+      border: 1px solid rgba(79, 70, 229, 0.22);
+      color: var(--accent);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .tool-title { font-size: 2.2rem; font-weight: 900; color: var(--text-dark); margin-bottom: 10px; letter-spacing: -0.03em; line-height: 1.25; }
+    .tool-desc { font-size: 1.02rem; color: var(--text-muted); max-width: 680px; margin: 0 auto; line-height: 1.65; }
+
+    /* 3 Mode Tabs */
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .mode-tab {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid rgba(148, 163, 184, 0.34);
+      border-radius: 16px;
+      padding: 12px 14px;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.2s ease;
+    }
+    .mode-tab:hover { border-color: var(--accent); background: #ffffff; }
+    .mode-tab.active {
+      background: linear-gradient(135deg, rgba(238, 242, 255, 0.98) 0%, rgba(255, 255, 255, 0.98) 100%);
+      border-color: var(--accent);
+      box-shadow: 0 8px 18px rgba(79, 70, 229, 0.16);
+    }
+    .mode-tab strong { display: block; font-size: 0.91rem; font-weight: 900; color: var(--text-dark); }
+    .mode-tab span { display: block; font-size: 0.75rem; color: var(--text-muted); line-height: 1.4; margin-top: 2px; }
+
+    .panel-view { display: none; }
+    .panel-view.active { display: block; }
+
+    .stage-card {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 22px;
+      padding: 22px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 18px rgba(148, 163, 184, 0.12);
+      text-align: center;
+    }
+
+    /* Controls Strip */
+    .controls-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .seg-group { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; justify-content: center; }
+    .seg-btn {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: var(--text-main);
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 0.79rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .seg-btn:hover { border-color: var(--accent); color: var(--accent); background: #ffffff; }
+    .seg-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+
+    /* TAB 1: Tap BPM Display */
+    .bpm-hero-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 4px;
+    }
+    .bpm-big {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 4.5rem;
+      font-weight: 900;
+      color: var(--accent);
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+      transition: transform 0.08s ease;
+    }
+    .bpm-big.pulse { transform: scale(1.06); }
+    .bpm-unit { font-size: 1.25rem; font-weight: 900; color: var(--text-muted); letter-spacing: 0.06em; }
+
+    .bpm-meta-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 8px 0 16px;
+    }
+    .meta-pill {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      color: var(--text-dark);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .meta-pill.accent { background: #eef2ff; border-color: rgba(79, 70, 229, 0.28); color: var(--accent); font-family: inherit; }
+
+    /* Beat Dots Indicator */
+    .beat-dots {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .beat-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #e2e8f0;
+      transition: transform 0.08s ease, background 0.08s ease;
+    }
+    .beat-dot.lit { background: #4f46e5; transform: scale(1.3); box-shadow: 0 0 12px rgba(79, 70, 229, 0.55); }
+    .beat-dot.lit.downbeat { background: #10b981; box-shadow: 0 0 14px rgba(16, 185, 129, 0.65); }
+
+    /* Large Responsive Tap Pad */
+    .tap-pad {
+      width: 100%;
+      max-width: 480px;
+      min-height: 158px;
+      margin: 0 auto 16px;
+      border-radius: 24px;
+      border: 2.5px dashed rgba(79, 70, 229, 0.44);
+      background: linear-gradient(135deg, rgba(238, 242, 255, 0.82) 0%, rgba(255, 255, 255, 0.96) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
       user-select: none;
+      -webkit-user-select: none;
+      touch-action: manipulation;
+      transition: transform 0.07s ease, border-color 0.12s ease, background 0.12s ease;
     }
-    .tap-btn:active, .tap-btn.active-key { 
-      transform: scale(0.96); 
-      background: rgba(99, 102, 241, 0.1); 
-      border-color: var(--accent); 
+    .tap-pad:active, .tap-pad.active-hit {
+      transform: scale(0.97);
+      border-color: var(--accent);
+      background: rgba(79, 70, 229, 0.14);
     }
-    .tap-icon { font-size: 3rem; margin-bottom: 10px; pointer-events: none; }
-    .tap-text { font-size: 1.4rem; font-weight: 800; color: var(--text-dark); pointer-events: none; }
-    .tap-hint { font-size: 0.95rem; color: var(--text-muted); margin-top: 5px; pointer-events: none; }
+    .tap-pad .t-icon { font-size: 2.4rem; pointer-events: none; line-height: 1; }
+    .tap-pad .t-main { font-size: 1.32rem; font-weight: 900; color: var(--text-dark); pointer-events: none; }
+    .tap-pad .t-sub { font-size: 0.84rem; font-weight: 700; color: var(--text-muted); pointer-events: none; }
 
-    .controls-row { display: flex; justify-content: center; gap: 15px; margin-top: 10px; }
-    .btn-reset { background: #f1f5f9; color: var(--text-main); border: 1px solid var(--glass-border); padding: 12px 30px; border-radius: 50px; font-weight: 700; cursor: pointer; transition: 0.2s; box-shadow: 0 4px 10px rgba(0,0,0,0.03); }
-    .btn-reset:hover { background: #e2e8f0; }
+    .action-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .btn-main {
+      background: var(--accent-gradient);
+      color: #ffffff;
+      border: none;
+      padding: 13px 26px;
+      border-radius: 50px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 10px 22px -4px rgba(79, 70, 229, 0.42);
+      min-width: 190px;
+    }
+    .btn-main:hover { transform: translateY(-2px); box-shadow: 0 14px 28px -4px rgba(79, 70, 229, 0.54); }
+    .btn-main.stop { background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); box-shadow: 0 10px 22px -4px rgba(239, 68, 68, 0.42); }
+    .btn-sec {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      color: var(--text-dark);
+      padding: 11px 16px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.2s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-sec:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-sec.green { background: #ecfdf5; border-color: #10b981; color: #065f46; }
+    .btn-sec.green:hover { background: #10b981; color: #ffffff; }
 
-    /* ویژگی‌های کلیدی */
-    .features-row { max-width: 1000px; margin: 10px auto 50px; padding: 0 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
-    .feature-box { background: var(--surface-glass); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--glass-border); border-radius: 20px; padding: 22px 18px; box-shadow: var(--glass-shadow); transition: all 0.3s ease; display: flex; gap: 14px; align-items: flex-start; }
+    /* DAW Delay & Reverb ms Table Card */
+    .delay-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 14px 16px;
+      text-align: left;
+    }
+    .delay-box-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .delay-box-head strong { font-size: 0.86rem; color: var(--text-dark); }
+    .delay-box-head span { font-size: 0.76rem; color: var(--text-muted); font-weight: 700; }
+    .delay-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+    }
+    .delay-cell {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 11px;
+      padding: 8px 6px;
+      text-align: center;
+    }
+    .delay-cell span.n { display: block; font-size: 0.7rem; font-weight: 800; color: var(--text-muted); }
+    .delay-cell strong.ms { display: block; font-size: 0.9rem; font-weight: 900; color: var(--text-dark); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; margin-top: 2px; }
+    .delay-cell span.hz { display: block; font-size: 0.68rem; font-weight: 700; color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+    /* TAB 2: Auto Song BPM & Key Finder Dropzone */
+    .drop-zone {
+      border: 2.5px dashed rgba(79, 70, 229, 0.42);
+      border-radius: 22px;
+      background: linear-gradient(135deg, rgba(238, 242, 255, 0.65) 0%, rgba(255, 255, 255, 0.95) 100%);
+      padding: 34px 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      margin-bottom: 16px;
+    }
+    .drop-zone:hover, .drop-zone.dragover {
+      border-color: var(--accent);
+      background: rgba(238, 242, 255, 0.95);
+      transform: translateY(-1px);
+    }
+    .drop-zone input { display: none; }
+    .drop-zone .dz-icon { font-size: 2.5rem; display: block; margin-bottom: 8px; }
+    .drop-zone strong { display: block; font-size: 1.12rem; font-weight: 900; color: var(--text-dark); margin-bottom: 4px; }
+    .drop-zone span { font-size: 0.86rem; color: var(--text-muted); font-weight: 600; }
+
+    .analysis-results {
+      display: none;
+      text-align: left;
+    }
+    .analysis-results.show { display: block; }
+    .res-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .res-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 12px 10px;
+      text-align: center;
+    }
+    .res-card.highlight { background: linear-gradient(135deg, #eef2ff 0%, #f0fdf4 100%); border-color: rgba(79, 70, 229, 0.35); }
+    .res-card span.k { display: block; font-size: 0.69rem; font-weight: 800; color: var(--text-muted); text-transform: uppercase; }
+    .res-card strong.v { display: block; font-size: 1.25rem; font-weight: 900; color: var(--text-dark); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; margin-top: 3px; }
+    .res-card span.sub { display: block; font-size: 0.72rem; font-weight: 700; color: var(--accent); margin-top: 2px; }
+
+    #songPreviewAudio { width: 100%; height: 42px; margin-bottom: 14px; outline: none; }
+
+    /* TAB 3: Precision Metronome */
+    .metro-slider-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 540px;
+      margin: 10px auto 16px;
+    }
+    .metro-slider-row input[type="range"] { flex: 1; height: 9px; accent-color: var(--accent); cursor: pointer; }
+    .nudge-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .nudge-btn {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: var(--text-dark);
+      padding: 7px 12px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 900;
+      cursor: pointer;
+    }
+    .nudge-btn:hover { border-color: var(--accent); color: var(--accent); background: #ffffff; }
+
+    .status-banner {
+      padding: 11px 16px;
+      border-radius: 14px;
+      background: #eef2ff;
+      border: 1px solid rgba(79, 70, 229, 0.24);
+      color: #3730a3;
+      font-size: 0.87rem;
+      font-weight: 700;
+    }
+    .status-banner.error { background: #fee2e2; border-color: #fca5a5; color: #b91c1c; }
+
+    /* Key Feature Cards */
+    .features-row {
+      max-width: 1000px;
+      margin: 12px auto 48px;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .feature-box {
+      background: var(--surface-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 22px 18px;
+      box-shadow: var(--glass-shadow);
+      transition: all 0.3s ease;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
     .feature-box:hover { transform: translateY(-4px); background: var(--surface-glass-hover); box-shadow: var(--glass-shadow-hover); }
-    .feature-box .f-icon { font-size: 1.8rem; line-height: 1; background: #ffffff; border: 1px solid var(--glass-border); padding: 10px; border-radius: 14px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03); }
-    .feature-box h4 { font-size: 1.05rem; font-weight: 800; color: var(--text-dark); margin-bottom: 4px; }
+    .feature-box .f-icon {
+      font-size: 1.8rem;
+      line-height: 1;
+      background: #ffffff;
+      border: 1px solid var(--glass-border);
+      padding: 10px;
+      border-radius: 14px;
+    }
+    .feature-box h4 { font-size: 1.04rem; font-weight: 800; color: var(--text-dark); margin-bottom: 4px; }
     .feature-box p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.55; }
 
-    /* تصویر بنر مقاله */
-    .feature-wrapper { max-width: 880px; margin: 10px auto 50px; padding: 0 24px; text-align: center; }
-    .feature-image { width: 100%; border-radius: 28px; box-shadow: 0 22px 45px -10px rgba(79, 70, 229, 0.18), 0 0 0 1.5px var(--glass-border); display: block; }
+    /* Feature Banner Image */
+    .feature-wrapper { max-width: 880px; margin: 10px auto 46px; padding: 0 24px; text-align: center; }
+    .feature-image {
+      width: 100%;
+      border-radius: 28px;
+      box-shadow: 0 22px 45px -10px rgba(79, 70, 229, 0.18), 0 0 0 1.5px var(--glass-border);
+      display: block;
+    }
 
-    /* محتوای مقاله */
+    /* Editorial SEO Content */
     .content-container { max-width: 1000px; margin: 0 auto 70px; padding: 0 24px; }
-    .content-hero-card { background: var(--surface-glass); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border: 1px solid var(--glass-border); border-radius: 26px; padding: 38px; box-shadow: var(--glass-shadow); margin-bottom: 26px; }
-    .content-hero-card h2 { font-size: 2rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.02em; }
-    .content-hero-card p { font-size: 1.05rem; color: var(--text-main); line-height: 1.9; margin-bottom: 12px; }
 
-    .steps-container { background: var(--surface-glass); border: 1px solid var(--glass-border); border-radius: 26px; padding: 38px; margin-bottom: 26px; box-shadow: var(--glass-shadow); }
-    .steps-container h3 { font-size: 1.5rem; font-weight: 800; color: var(--text-dark); margin-bottom: 20px; }
-    .step-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 24px; }
-    .step-card { background: rgba(255, 255, 255, 0.85); border: 1px solid var(--glass-border); border-radius: 18px; padding: 22px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02); transition: 0.3s; }
+    .quick-answer-box {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(238, 242, 255, 0.92) 100%);
+      border: 1.5px solid rgba(79, 70, 229, 0.38);
+      border-left: 6px solid var(--accent);
+      border-radius: 24px;
+      padding: 32px 34px;
+      margin-bottom: 26px;
+      box-shadow: var(--glass-shadow);
+    }
+    .qa-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: rgba(79, 70, 229, 0.11);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .quick-answer-box h2 { font-size: 1.65rem; font-weight: 900; color: var(--text-dark); margin-bottom: 12px; line-height: 1.35; }
+    .quick-answer-box p { font-size: 1.03rem; color: var(--text-main); line-height: 1.85; margin-bottom: 14px; }
+    .quick-answer-box a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .quick-answer-box a:hover { text-decoration: underline; }
+    .qa-points {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      list-style: none;
+    }
+    .qa-points li {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 14px;
+      padding: 10px 14px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    .content-hero-card {
+      background: var(--surface-glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      padding: 38px;
+      box-shadow: var(--glass-shadow);
+      margin-bottom: 26px;
+    }
+    .content-hero-card h2 { font-size: 1.95rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.02em; }
+    .content-hero-card p { font-size: 1.04rem; color: var(--text-main); line-height: 1.9; margin-bottom: 12px; }
+    .content-hero-card a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .content-hero-card a:hover { text-decoration: underline; }
+
+    .steps-container {
+      background: var(--surface-glass);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      padding: 38px;
+      margin-bottom: 26px;
+      box-shadow: var(--glass-shadow);
+    }
+    .steps-container h3 { font-size: 1.5rem; font-weight: 800; color: var(--text-dark); margin-bottom: 16px; }
+    .step-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-top: 24px; }
+    .step-card {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid var(--glass-border);
+      border-radius: 18px;
+      padding: 20px;
+      transition: 0.3s;
+    }
     .step-card:hover { transform: translateY(-3px); background: #ffffff; }
-    .step-badge { display: inline-block; background: var(--accent); color: #ffffff; padding: 4px 10px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; margin-bottom: 10px; }
-    .step-card h4 { font-size: 1.1rem; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
-    .step-card p { font-size: 0.95rem; color: var(--text-main); line-height: 1.65; }
+    .step-badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.84rem;
+      margin-bottom: 10px;
+    }
+    .step-card h4 { font-size: 1.06rem; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
+    .step-card p { font-size: 0.94rem; color: var(--text-main); line-height: 1.65; }
 
-    .tutorial-image { width: 100%; max-width: 620px; height: auto; border-radius: 20px; border: 1px solid var(--glass-border); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06); margin: 15px auto; display: block; }
-    .image-caption { text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 25px; font-style: italic; }
+    .tutorial-image {
+      width: 100%;
+      max-width: 620px;
+      height: auto;
+      border-radius: 20px;
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+      margin: 15px auto;
+      display: block;
+    }
+    .image-caption { text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 24px; font-style: italic; }
 
-    .topics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 22px; margin-bottom: 26px; }
-    .topic-card { background: rgba(255, 255, 255, 0.82); border: 1px solid var(--glass-border); border-radius: 22px; padding: 30px; box-shadow: var(--glass-shadow); transition: 0.3s; }
+    /* Genre & Workout BPM Table */
+    .guide-table-card {
+      background: var(--surface-glass);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      padding: 34px;
+      margin-bottom: 26px;
+      box-shadow: var(--glass-shadow);
+      overflow-x: auto;
+    }
+    .guide-table-card h3 { font-size: 1.45rem; font-weight: 900; color: var(--text-dark); margin-bottom: 8px; }
+    .guide-table-card p.sub { font-size: 0.96rem; color: var(--text-muted); margin-bottom: 18px; }
+    .guide-table { width: 100%; border-collapse: collapse; font-size: 0.94rem; min-width: 560px; }
+    .guide-table th, .guide-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid rgba(148, 163, 184, 0.22); }
+    .guide-table th { background: rgba(238, 242, 255, 0.78); color: var(--text-dark); font-weight: 800; }
+    .guide-table td a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .guide-table td a:hover { text-decoration: underline; }
+
+    .topics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 22px; margin-bottom: 26px; }
+    .topic-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--glass-border);
+      border-radius: 22px;
+      padding: 30px;
+      box-shadow: var(--glass-shadow);
+      transition: 0.3s;
+    }
     .topic-card:hover { transform: translateY(-3px); background: #ffffff; }
-    .topic-card h3 { font-size: 1.3rem; font-weight: 800; color: var(--text-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    .topic-card h3 { font-size: 1.28rem; font-weight: 800; color: var(--text-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .topic-card p { font-size: 0.98rem; color: var(--text-main); line-height: 1.85; }
+    .topic-card a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .topic-card a:hover { text-decoration: underline; }
 
-    .callout-box { background: linear-gradient(135deg, rgba(238, 242, 255, 0.9) 0%, rgba(255, 255, 255, 0.9) 100%); border: 1.5px solid rgba(99, 102, 241, 0.3); border-radius: 22px; padding: 30px; margin-bottom: 26px; box-shadow: var(--glass-shadow); }
+    .callout-box {
+      background: linear-gradient(135deg, rgba(238, 242, 255, 0.92) 0%, rgba(255, 255, 255, 0.95) 100%);
+      border: 1.5px solid rgba(99, 102, 241, 0.35);
+      border-radius: 24px;
+      padding: 32px;
+      margin-bottom: 26px;
+      box-shadow: var(--glass-shadow);
+    }
     .callout-box h3 { font-size: 1.35rem; font-weight: 900; color: var(--text-dark); margin-bottom: 12px; }
     .callout-box p { font-size: 1rem; color: var(--text-main); line-height: 1.85; margin-bottom: 14px; }
-    .callout-box ul { padding-left: 20px; }
-    .callout-box li { font-size: 0.96rem; color: var(--text-main); margin-bottom: 6px; }
+    .callout-box ul { padding-left: 22px; }
+    .callout-box li { font-size: 0.96rem; color: var(--text-main); margin-bottom: 8px; }
+    .callout-box a { color: var(--accent); font-weight: 800; text-decoration: none; }
+    .callout-box a:hover { text-decoration: underline; }
 
-    .faq-wrapper-card { background: var(--surface-glass); border: 1px solid var(--glass-border); border-radius: 26px; padding: 38px; box-shadow: var(--glass-shadow); }
+    /* FAQ Accordion */
+    .faq-wrapper-card {
+      background: var(--surface-glass);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      padding: 38px;
+      box-shadow: var(--glass-shadow);
+    }
     .faq-container { margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
-    .faq-item { background: rgba(255, 255, 255, 0.85); border: 1px solid var(--glass-border); border-radius: 16px; overflow: hidden; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02); transition: all 0.2s ease; }
+    .faq-item {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: all 0.2s ease;
+    }
     .faq-item:hover { border-color: rgba(99, 102, 241, 0.4); }
-    .faq-question { width: 100%; background: none; border: none; padding: 20px 24px; text-align: left; font-size: 1.05rem; font-weight: 800; color: var(--text-dark); display: flex; justify-content: space-between; align-items: center; cursor: pointer; transition: 0.2s; }
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      text-align: left;
+      font-size: 1.03rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+    }
     .faq-question:hover { color: var(--accent); }
-    .faq-icon { font-size: 0.85rem; transition: transform 0.3s ease; color: var(--accent); }
-    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease, padding 0.35s ease; padding: 0 24px; color: var(--text-main); font-size: 0.98rem; line-height: 1.8; }
-    .faq-item.active .faq-answer { max-height: 250px; padding: 0 24px 22px 24px; }
+    .faq-icon { font-size: 0.85rem; transition: transform 0.3s ease; color: var(--accent); flex-shrink: 0; }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+      padding: 0 24px;
+      color: var(--text-main);
+      font-size: 0.98rem;
+      line-height: 1.82;
+    }
+    .faq-answer a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .faq-answer a:hover { text-decoration: underline; }
+    .faq-item.active .faq-answer { max-height: 440px; padding: 0 24px 22px 24px; }
     .faq-item.active .faq-icon { transform: rotate(180deg); }
 
-    /* فوتر */
-    footer { border-top: 1px solid var(--glass-border); background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); padding: 65px 24px 45px; color: var(--text-muted); font-size: 0.95rem; margin-top: 80px; }
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      padding: 65px 24px 45px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-top: 70px;
+    }
     .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 40px; margin-bottom: 50px; }
     .footer-col h5 { color: var(--text-dark); font-size: 1.05rem; font-weight: 800; margin-bottom: 20px; text-transform: uppercase; }
     .footer-col ul { list-style: none; padding: 0; }
@@ -212,20 +873,26 @@
     @media (max-width: 900px) {
       .nav-links { display: none; }
       .hamburger { display: block; }
+      .mode-tabs { grid-template-columns: 1fr; }
+      .delay-grid { grid-template-columns: repeat(3, 1fr); }
+      .res-grid { grid-template-columns: repeat(2, 1fr); }
       .footer-grid { grid-template-columns: 1fr 1fr; }
       .topics-grid { grid-template-columns: 1fr; }
-      .content-hero-card, .steps-container, .callout-box, .faq-wrapper-card { padding: 24px; }
-      .tool-container { padding: 35px 20px; }
+      .content-hero-card, .steps-container, .callout-box, .faq-wrapper-card, .quick-answer-box, .guide-table-card { padding: 24px 20px; }
+      .tool-container { padding: 24px 16px; }
+      .tool-title { font-size: 1.75rem; }
+      .bpm-big { font-size: 3.4rem; }
     }
     @media (max-width: 600px) {
-      .footer-grid { grid-template-columns: 1fr; }
-      .features-row { grid-template-columns: 1fr; }
+      .footer-grid, .features-row { grid-template-columns: 1fr; }
+      .delay-grid { grid-template-columns: repeat(2, 1fr); }
+      .btn-main { width: 100%; }
     }
   </style>
 </head>
 <body>
 
-  <!-- هدر ناوبری با لوگوتایپ متحرک -->
+  <!-- Glass Header -->
   <header class="header-nav">
     <div class="nav-inner">
       <a href="/" class="brand-logotype">
@@ -235,16 +902,17 @@
         <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
       </a>
       <nav class="nav-links">
-        <a href="/about.html" class="nav-link">About App</a>
-        <a href="/install.html" class="nav-link">Installation</a>
-        <a href="/troubleshooting.html" class="nav-link">Troubleshooting</a>
+        <a href="/blog/" class="nav-link">Blog</a>
+        <a href="/about" class="nav-link">About App</a>
+        <a href="/install" class="nav-link">Installation</a>
+        <a href="/troubleshooting" class="nav-link">Troubleshooting</a>
         <a href="/#tools" class="nav-link" style="color: var(--accent); font-weight: 800;">Free Audio Tools</a>
       </nav>
-      <button class="hamburger" id="menuBtn">☰</button>
+      <button class="hamburger" id="menuBtn" aria-label="Open menu">☰</button>
     </div>
   </header>
 
-  <!-- منوی موبایل با لوگوتایپ متحرک -->
+  <!-- Mobile Menu -->
   <div class="overlay" id="overlay"></div>
   <nav class="mobile-menu" id="mobileMenu">
     <a href="/" class="brand-logotype" style="margin-bottom: 20px;">
@@ -253,181 +921,476 @@
       </div>
       <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
     </a>
-    <a href="/about.html" class="nav-link">About App</a>
-    <a href="/install.html" class="nav-link">Installation</a>
-    <a href="/troubleshooting.html" class="nav-link">Troubleshooting</a>
+    <a href="/blog/" class="nav-link">Blog</a>
+    <a href="/about" class="nav-link">About App</a>
+    <a href="/install" class="nav-link">Installation</a>
+    <a href="/troubleshooting" class="nav-link">Troubleshooting</a>
     <a href="/#tools" class="nav-link" style="color: var(--accent); font-weight: 800;">Free Audio Tools</a>
   </nav>
 
-  <!-- فضای تعاملی ابزار -->
+  <!-- Interactive BPM Tapper, Song BPM & Key Finder + Metronome Workspace -->
   <main class="workspace">
     <div class="tool-container">
-      <h1 class="tool-title">BPM Tapper</h1>
-      <p class="tool-desc">Find the exact tempo of any song in seconds. Tap the button or hit your spacebar to the beat of the music to calculate the Beats Per Minute.</p>
-      
-      <div class="bpm-display" id="bpmValue">000</div>
-      <div class="bpm-label">BPM (Beats Per Minute)</div>
-      
-      <div class="tap-btn" id="tapPad">
-        <div class="tap-icon">👆</div>
-        <div class="tap-text">Tap Here</div>
-        <div class="tap-hint">(or press Spacebar)</div>
+      <div class="tool-top">
+        <div class="tool-badge">🥁 DECIMAL TAP BPM • AUTO MP3/WAV BPM &amp; KEY FINDER • CAMELOT • METRONOME</div>
+        <h1 class="tool-title">BPM Tapper &amp; Song BPM / Key Finder</h1>
+        <p class="tool-desc">Tap along to any track with decimal precision, auto-detect BPM &amp; musical key (with DJ Camelot codes) from MP3/WAV files privately in your browser, or run our built-in metronome.</p>
       </div>
-      
-      <div class="controls-row">
-        <button class="btn-reset" id="resetBtn">Reset Counter</button>
+
+      <!-- 3 Mode Tabs -->
+      <div class="mode-tabs">
+        <button class="mode-tab active" id="tab-tap" onclick="switchMode('tap')">
+          <strong>👆 1. Tap BPM Counter</strong>
+          <span>Spacebar / touch tapper, decimals, ÷2 / ×2 &amp; DAW Delay ms</span>
+        </button>
+        <button class="mode-tab" id="tab-file" onclick="switchMode('file')">
+          <strong>🎵 2. Song BPM &amp; Key Finder</strong>
+          <span>Auto-detect BPM, Key &amp; Camelot code from MP3/WAV locally</span>
+        </button>
+        <button class="mode-tab" id="tab-metro" onclick="switchMode('metro')">
+          <strong>⏱️ 3. Precision Metronome</strong>
+          <span>Play any BPM cleanly in 4/4, 3/4, 2/4, or 6/8 time</span>
+        </button>
       </div>
+
+      <!-- TAB 1: Smart Tap BPM + DAW Delay Calculator -->
+      <div class="panel-view active" id="panel-tap">
+        <div class="stage-card">
+          <div class="controls-strip">
+            <div class="seg-group">
+              <span style="font-size:0.78rem; font-weight:800; color:var(--text-muted);">Time Sig:</span>
+              <button class="seg-btn active" id="ts-4" onclick="setTimeSig(4)">4/4</button>
+              <button class="seg-btn" id="ts-3" onclick="setTimeSig(3)">3/4</button>
+              <button class="seg-btn" id="ts-2" onclick="setTimeSig(2)">2/4</button>
+              <button class="seg-btn" id="ts-6" onclick="setTimeSig(6)">6/8</button>
+            </div>
+            <div class="seg-group">
+              <button class="seg-btn" id="tapSoundBtn" onclick="toggleTapSound()">🔇 Tap Click: OFF</button>
+            </div>
+          </div>
+
+          <div class="bpm-hero-row">
+            <div class="bpm-big" id="bpmWhole">000</div>
+            <div class="bpm-unit">BPM</div>
+          </div>
+
+          <div class="bpm-meta-row">
+            <span class="meta-pill" id="bpmExact">Exact: --.-- BPM</span>
+            <span class="meta-pill" id="tapCountPill">Taps: 0</span>
+            <span class="meta-pill accent" id="tempoMoodPill">Ready to Tap</span>
+          </div>
+
+          <div class="beat-dots" id="tapBeatDots"></div>
+
+          <div class="tap-pad" id="tapPad" onpointerdown="handleTapPointer(event)">
+            <span class="t-icon">👆</span>
+            <span class="t-main">Tap Here to the Beat</span>
+            <span class="t-sub">Touch screen, click, or tap Spacebar (auto-resets after 3s pause)</span>
+          </div>
+
+          <div class="action-row">
+            <button class="btn-sec" onclick="scaleTappedBpm(0.5)">÷2 Half-Time</button>
+            <button class="btn-sec" onclick="scaleTappedBpm(2)">×2 Double-Time</button>
+            <button class="btn-sec green" onclick="sendToMetronome(currentTapBpm)">⏱️ Send to Metronome</button>
+            <button class="btn-sec" onclick="resetTapCounter()">↺ Reset</button>
+          </div>
+
+          <!-- Real-Time DAW Delay & Reverb ms Table -->
+          <div class="delay-box">
+            <div class="delay-box-head">
+              <strong>🎛️ Synced DAW Delay &amp; Reverb Times (FL Studio / Logic / Ableton)</strong>
+              <span id="delayRefLabel">Based on 120.0 BPM</span>
+            </div>
+            <div class="delay-grid">
+              <div class="delay-cell"><span class="n">1/4 Note</span><strong class="ms" id="d-q">500 ms</strong><span class="hz" id="h-q">2.00 Hz</span></div>
+              <div class="delay-cell"><span class="n">1/8 Note</span><strong class="ms" id="d-8">250 ms</strong><span class="hz" id="h-8">4.00 Hz</span></div>
+              <div class="delay-cell"><span class="n">1/8 Dotted</span><strong class="ms" id="d-8d">375 ms</strong><span class="hz" id="h-8d">2.67 Hz</span></div>
+              <div class="delay-cell"><span class="n">1/8 Triplet</span><strong class="ms" id="d-8t">167 ms</strong><span class="hz" id="h-8t">6.00 Hz</span></div>
+              <div class="delay-cell"><span class="n">1/16 Note</span><strong class="ms" id="d-16">125 ms</strong><span class="hz" id="h-16">8.00 Hz</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: Auto Song BPM & Musical Key Finder (MP3/WAV/M4A) -->
+      <div class="panel-view" id="panel-file">
+        <div class="stage-card">
+          <label class="drop-zone" id="songDropZone" for="songFileInput">
+            <input type="file" id="songFileInput" accept="audio/*,.mp3,.wav,.m4a,.ogg,.flac">
+            <span class="dz-icon">🎵</span>
+            <strong id="dzTitle">Select or Drop an Audio File (MP3, WAV, M4A, OGG)</strong>
+            <span id="dzSub">100% private in-browser analysis — detects Tempo (BPM), Musical Key &amp; DJ Camelot Code</span>
+          </label>
+
+          <div class="analysis-results" id="analysisResults">
+            <div class="res-grid">
+              <div class="res-card highlight">
+                <span class="k">Detected Tempo</span>
+                <strong class="v" id="resBpm">-- BPM</strong>
+                <span class="sub" id="resBpmAlt">Half / Double: --</span>
+              </div>
+              <div class="res-card highlight">
+                <span class="k">Musical Key</span>
+                <strong class="v" id="resKey">--</strong>
+                <span class="sub" id="resKeyRel">Relative: --</span>
+              </div>
+              <div class="res-card">
+                <span class="k">Camelot DJ Code</span>
+                <strong class="v" id="resCamelot">--</strong>
+                <span class="sub">Harmonic Mixing</span>
+              </div>
+              <div class="res-card">
+                <span class="k">Track Length</span>
+                <strong class="v" id="resDuration">--:--</strong>
+                <span class="sub" id="resSr">-- kHz</span>
+              </div>
+            </div>
+
+            <audio id="songPreviewAudio" controls playsinline></audio>
+
+            <div class="action-row" style="margin-bottom:0;">
+              <button class="btn-sec" onclick="flipDetectedBpm(0.5)">÷2 Half-Time</button>
+              <button class="btn-sec" onclick="flipDetectedBpm(2)">×2 Double-Time</button>
+              <button class="btn-sec green" onclick="sendToMetronome(detectedBpm)">⏱️ Verify in Metronome</button>
+              <a href="/pitch-shifter/" class="btn-sec" style="border-color:var(--accent); color:var(--accent);">🎚️ Change BPM / Key &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: Precision Web Audio Metronome -->
+      <div class="panel-view" id="panel-metro">
+        <div class="stage-card">
+          <div class="controls-strip">
+            <div class="seg-group">
+              <span style="font-size:0.78rem; font-weight:800; color:var(--text-muted);">Meter:</span>
+              <button class="seg-btn active" id="mts-4" onclick="setMetroSig(4)">4/4</button>
+              <button class="seg-btn" id="mts-3" onclick="setMetroSig(3)">3/4</button>
+              <button class="seg-btn" id="mts-2" onclick="setMetroSig(2)">2/4</button>
+              <button class="seg-btn" id="mts-6" onclick="setMetroSig(6)">6/8</button>
+            </div>
+            <div class="seg-group">
+              <span style="font-size:0.78rem; font-weight:800; color:var(--text-muted);">🔊 Vol:</span>
+              <input type="range" id="metroVolSlider" min="10" max="100" step="5" value="65" style="width:95px; accent-color:var(--accent);" oninput="updateMetroVol(this.value)">
+            </div>
+          </div>
+
+          <div class="bpm-hero-row">
+            <div class="bpm-big" id="metroBpmDisplay">120</div>
+            <div class="bpm-unit">BPM</div>
+          </div>
+          <div class="bpm-meta-row">
+            <span class="meta-pill accent" id="metroMoodPill">Allegro • House / Pop Groove</span>
+          </div>
+
+          <div class="beat-dots" id="metroBeatDots"></div>
+
+          <div class="metro-slider-row">
+            <span style="font-size:0.76rem; font-weight:800; color:var(--text-muted);">30</span>
+            <input type="range" id="metroSlider" min="30" max="260" step="1" value="120" oninput="setMetroBpm(this.value)">
+            <span style="font-size:0.76rem; font-weight:800; color:var(--text-muted);">260</span>
+          </div>
+
+          <div class="nudge-row">
+            <button class="nudge-btn" onclick="nudgeMetro(-10)">−10</button>
+            <button class="nudge-btn" onclick="nudgeMetro(-5)">−5</button>
+            <button class="nudge-btn" onclick="nudgeMetro(-1)">−1</button>
+            <button class="nudge-btn" onclick="setMetroBpm(Math.round(metroBpm / 2))">÷2</button>
+            <button class="nudge-btn" onclick="setMetroBpm(Math.round(metroBpm * 2))">×2</button>
+            <button class="nudge-btn" onclick="nudgeMetro(1)">+1</button>
+            <button class="nudge-btn" onclick="nudgeMetro(5)">+5</button>
+            <button class="nudge-btn" onclick="nudgeMetro(10)">+10</button>
+          </div>
+
+          <div class="action-row" style="margin-bottom:0;">
+            <button class="btn-main" id="metroPlayBtn" onclick="toggleMetronome()">▶ Start Metronome</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="status-banner" id="statusBanner">Tap along to your song using the pad or Spacebar, or switch to Tab 2 to auto-detect BPM &amp; Key from any MP3/WAV file.</div>
     </div>
   </main>
 
-  <!-- ویژگی‌های کلیدی -->
+  <!-- Key Feature Cards -->
   <section class="features-row">
     <div class="feature-box">
-      <span class="f-icon">⌨️</span>
+      <span class="f-icon">🎯</span>
       <div>
-        <h4>Keyboard Support</h4>
-        <p>Use your mouse on mobile or just tap the Spacebar on your desktop for highly accurate tempo tracking.</p>
+        <h4>Decimal Tap Accuracy</h4>
+        <p>Sub-millisecond timing shows exact decimal BPM plus one-click Half-Time &amp; Double-Time conversion.</p>
       </div>
     </div>
+
+    <div class="feature-box">
+      <span class="f-icon">🎹</span>
+      <div>
+        <h4>MP3 BPM &amp; Key Finder</h4>
+        <p>Drop any MP3 or WAV locally to detect tempo, musical key, and DJ Camelot wheel code—zero uploads.</p>
+      </div>
+    </div>
+
+    <div class="feature-box">
+      <span class="f-icon">🎛️</span>
+      <div>
+        <h4>DAW Delay ms Table</h4>
+        <p>Automatically calculates 1/4, 1/8, Dotted, Triplet, and 1/16 delay times for FL Studio, Logic &amp; Ableton.</p>
+      </div>
+    </div>
+
     <div class="feature-box">
       <span class="f-icon">⏱️</span>
       <div>
-        <h4>Instant Calculation</h4>
-        <p>Averaged algorithm calculates the BPM instantly after just three consecutive taps on the beat.</p>
-      </div>
-    </div>
-    <div class="feature-box">
-      <span class="f-icon">🔌</span>
-      <div>
-        <h4>Works Offline</h4>
-        <p>Like a real metronome, our BPM counter works entirely in your browser without requiring an internet connection.</p>
+        <h4>Built-in Metronome</h4>
+        <p>Verify any tapped or detected tempo immediately with a rock-solid 4/4, 3/4, 2/4, or 6/8 click track.</p>
       </div>
     </div>
   </section>
 
-  <!-- تصویر بنر مقاله -->
+  <!-- Main Feature Image (Original filename preserved) -->
   <div class="feature-wrapper">
-    <img src="bpm-tapper.jpg" alt="Digital BPM Tapper and metronome visualizer" class="feature-image">
+    <img src="bpm-tapper.jpg" alt="Digital BPM tapper, song tempo finder, and musical key detector" class="feature-image">
   </div>
 
-  <!-- محتوای مقاله (SEO Optimized) -->
+  <!-- Natural, Human-Written SEO Content -->
   <section class="content-container">
 
-    <!-- کارت معرفی تحلیلی -->
-    <div class="content-hero-card">
-      <h2>How to Find the BPM of Any Song Instantly</h2>
-      <p>Whether you are a DJ meticulously planning a seamless club transition, a music producer trying to match loops inside a DAW, or a fitness enthusiast creating the perfect high-intensity workout playlist, knowing the exact <strong>Beats Per Minute (BPM)</strong> of a specific track is absolutely essential. While many modern software platforms and streaming apps attempt to auto-analyze audio files, they frequently miscalculate complex, syncopated rhythms or require you to illegally upload the file to a remote server. Our free <strong>BPM Tapper</strong> offers a fast, analog-style, privacy-first solution: it makes you the algorithm.</p>
-      <p>By simply listening to the music and physically tapping along to the rhythm using your computer mouse, mobile touchscreen, or the spacebar on your keyboard, this <strong>tap tempo</strong> utility calculates the exact average time between your consecutive strikes. It then translates that timing into an incredibly accurate Beats Per Minute reading in real-time. Because this method relies on human rhythmic perception rather than a rigid machine analysis, it is exceptionally superior at finding the true tempo of live band recordings, acoustic cafe sessions, or complex jazz tracks with shifting time signatures that routinely confuse digital beat analyzers.</p>
+    <!-- Quick Answer Box -->
+    <div class="quick-answer-box">
+      <div class="qa-badge">⚡ Quick Answer</div>
+      <h2>How to Find Any Song's Exact BPM &amp; Musical Key Online</h2>
+      <p>Play your song and tap the <strong>Tap Here</strong> pad (or press <strong>Spacebar</strong>) steadily on the kick or snare drum for 6–10 beats—your rounded and two-decimal BPM appear immediately, along with matching DAW delay times. Have an audio file on your phone or computer? Switch to <strong>Tab 2 (Song BPM &amp; Key Finder)</strong> and drop an MP3 or WAV file to detect its BPM, musical key, and DJ Camelot code locally in seconds—then jump straight to our <a href="/pitch-shifter/">Pitch &amp; Tempo Shifter</a> if you want to speed up, slow down, or transpose the track.</p>
+      <ul class="qa-points">
+        <li>✅ <strong>Tap BPM with Decimals:</strong> Instant whole + 2-decimal readings (e.g., 124.50 BPM)</li>
+        <li>✅ <strong>MP3 &amp; WAV Key Finder:</strong> Auto-detects Key + Camelot code (e.g., A Minor / 8A) privately</li>
+        <li>✅ <strong>Half &amp; Double Time:</strong> Flip 70 &harr; 140 BPM in one tap for Trap, Drill &amp; Drum &amp; Bass</li>
+        <li>✅ <strong>Zero Uploads:</strong> Everything runs locally in your browser—works offline once loaded</li>
+      </ul>
     </div>
 
-    <!-- راهنمای مراحل -->
-    <div class="steps-container">
-      <h3>Step-by-Step Guide: How to Use the Tap Tempo Tool</h3>
-      <p style="color: var(--text-muted); font-size: 1.02rem;">Follow these straightforward instructions to accurately measure and <strong>find song tempo</strong> for any audio track playing around you:</p>
+    <!-- Main Practical Explanation -->
+    <div class="content-hero-card">
+      <h2>Tap Tempo vs. Automatic MP3 BPM &amp; Key Detection</h2>
+      <p>Every DJ, beatmaker, video editor, and runner runs into the same quick question: <em>what is the exact tempo of this track?</em> If the music is playing from vinyl, Spotify, a rehearsal room, or a live band, a fast <strong>tap BPM counter</strong> is unbeatable—your ears immediately lock onto the human groove even when live drummers drift slightly or play swing rhythms that trip up software analyzers.</p>
+      <p>On the other hand, when you have an MP3 or WAV file sitting in your downloads folder and need both the <strong>BPM and musical key</strong> before dropping it into FL Studio, Logic Pro, Ableton, or Rekordbox, Tab 2 handles it automatically. Our client-side Web Audio engine extracts rhythmic beat spacing and 12-tone harmonic pitch weights right inside your browser's memory—giving you instant BPM, musical key, and harmonic <strong>Camelot DJ codes</strong> without waiting in a cloud queue.</p>
+    </div>
 
-      <img src="bpm-guide.jpg" alt="How to tap tempo on keyboard and calculate beats per minute" class="tutorial-image">
-      <p class="image-caption">Focus intently on the bass drum kick or the snare hit to successfully find the core pulse of the song.</p>
+    <!-- Step-by-Step Guide (Original image preserved) -->
+    <div class="steps-container">
+      <h3>How to Measure Song Tempo Accurately in 4 Quick Steps</h3>
+      <p style="color: var(--text-muted); font-size: 1.01rem;">Follow this simple workflow whether you're tapping live music or analyzing an audio file:</p>
+
+      <img src="bpm-guide.jpg" alt="How to tap tempo on keyboard and calculate exact beats per minute" class="tutorial-image">
+      <p class="image-caption">Anchor your taps to the kick or snare drum (not vocals), then double-check your tempo with the built-in metronome.</p>
 
       <div class="step-cards-grid">
         <div class="step-card">
           <span class="step-badge">Step 1</span>
-          <h4>Find the Core Pulse</h4>
-          <p>Play your target song out loud. Nod your head or tap your foot to find the core, underlying rhythm. In modern music, this pulse is usually driven by the kick drum or the heavy bassline.</p>
+          <h4>Lock onto the Drums</h4>
+          <p>Listen for the steady kick drum or snare backbeat—ignore vocals or guitar solos that intentionally drag or rush ahead of the beat.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 2</span>
-          <h4>Initiate Tapping</h4>
-          <p>Click the large "Tap Here" interface box on your screen or press the Spacebar on your physical keyboard consistently in perfect time with the beat you just identified.</p>
+          <h4>Tap 8+ Times (or Drop File)</h4>
+          <p>Tap the pad or Spacebar steadily for at least 8 beats so the rolling average locks tightly—or drop an MP3/WAV into Tab 2.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 3</span>
-          <h4>Maintain a Steady Rhythm</h4>
-          <p>Continue tapping without pausing for at least 5 to 10 seconds. The tool dynamically averages your inputs; the longer you tap, the more accurate the <strong>BPM counter</strong> becomes.</p>
+          <h4>Check ÷2 / ×2 &amp; Meter</h4>
+          <p>Verify whether the track feels half-time or double-time (e.g., 70 vs. 140 BPM) and choose 4/4, 3/4, or 6/8 if testing a waltz or ballad.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 4</span>
-          <h4>Read and Reset</h4>
-          <p>Note the large digital number displayed prominently on the screen. If the song drastically changes tempo or you wish to measure a completely new track, simply click "Reset Counter".</p>
+          <h4>Verify or Change Tempo</h4>
+          <p>Click <strong>Send to Metronome</strong> to confirm your lock, copy the DAW Delay ms values, or edit speed/key in our <a href="/pitch-shifter/" style="color:var(--accent);font-weight:700;text-decoration:none;">Pitch &amp; Tempo Shifter</a>.</p>
         </div>
       </div>
     </div>
 
-    <!-- گرید تخصصی -->
+    <!-- BPM Chart by Genre & Workout Pace -->
+    <div class="guide-table-card">
+      <h3>📊 Standard BPM Chart by Music Genre &amp; Running Pace</h3>
+      <p class="sub">Quick reference ranges for DJs, producers building beat grids, and runners curating cadence playlists:</p>
+      <table class="guide-table">
+        <thead>
+          <tr>
+            <th>BPM Range</th>
+            <th>Music Genres &amp; Classical Marking</th>
+            <th>Workout / Running Cadence</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>60 – 80 BPM</strong></td>
+            <td>R&amp;B Ballads, Lo-Fi Chill, Reggae, Half-Time Trap (<em>Adagio / Andante</em>)</td>
+            <td>Cool-down stretching, yoga &amp; easy recovery walks</td>
+          </tr>
+          <tr>
+            <td><strong>85 – 105 BPM</strong></td>
+            <td>Boom-Bap Hip-Hop, Reggaeton, Afrobeats, Chill Pop (<em>Moderato</em>)</td>
+            <td>Brisk power walking &amp; warm-up pace</td>
+          </tr>
+          <tr>
+            <td><strong>110 – 128 BPM</strong></td>
+            <td>Pop, Funk, Disco, House, Deep House, Tech House (<em>Allegro</em>)</td>
+            <td>Steady cardio, elliptical &amp; upbeat cycling</td>
+          </tr>
+          <tr>
+            <td><strong>130 – 145 BPM</strong></td>
+            <td>Techno, Trance, Dubstep, Trap &amp; Drill (Double-Time Grid)</td>
+            <td>Moderate jogging &amp; HIIT circuit intervals</td>
+          </tr>
+          <tr>
+            <td><strong>150 – 165 BPM</strong></td>
+            <td>Fast Rock, Punk, Hardstyle, Juke &amp; Footwork (<em>Vivace</em>)</td>
+            <td>Tempo runs &amp; high-intensity treadmill sessions</td>
+          </tr>
+          <tr>
+            <td><strong>170 – 185 BPM</strong></td>
+            <td>Drum &amp; Bass, Jungle, Speed Garage (<em>Presto</em>)</td>
+            <td>Target 170–180 SPM cadence for distance runners &amp; sprints</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Four Practical Topic Cards -->
     <div class="topics-grid">
       <div class="topic-card">
-        <h3>🏃 BPM Calculator for Runners & Workouts</h3>
-        <p>Professional fitness instructors and marathon runners heavily rely on a precise <strong>BPM calculator for runners</strong> to manually pace their intense workouts. For instance, a brisk recovery walk pairs perfectly with songs hovering around 100-110 BPM. A steady jog requires a faster tempo of 120-140 BPM, while intense treadmill sprinting or indoor cycling often matches aggressive tracks hitting 150-170 BPM. Curating your gym playlist by exact tempo physically prevents you from unintentionally slowing down or burning out too quickly.</p>
+        <h3>🎧 Harmonic Mixing with Camelot Codes</h3>
+        <p>Matching tempo is only half of a clean DJ transition—if two songs clash harmonically, the mashup still sounds off-key. Tab 2 pairs every detected musical key with its standard <strong>Camelot Wheel code</strong> (for example, <strong>A Minor = 8A</strong>, <strong>C Major = 8B</strong>). For smooth harmonic blends, mix tracks with the same code, one number up or down (7A &harr; 8A &harr; 9A), or switch between A and B on the same number.</p>
       </div>
 
       <div class="topic-card">
-        <h3>🎛️ Understanding Half-Time vs. Double-Time</h3>
-        <p>If you tap along to a modern hip-hop or trap track and the screen displays 70 BPM, but your DJ software insists it's 140 BPM, neither of you is wrong. This phenomenon is known as the difference between half-time and double-time counting. Electronic dance genres like Dubstep, Drill, and Trap are generally produced on a grid at 140-150 BPM, but they are physically felt and danced to at half that exact speed (70-75 BPM).</p>
+        <h3>🎛️ Using Delay &amp; Reverb ms in FL Studio, Logic &amp; Ableton</h3>
+        <p>Not every hardware reverb, vintage delay pedal, or simple plugin has a "Tempo Sync" button. Right under our Tap BPM pad, the synced timing grid automatically converts your BPM using the studio formula <em>60,000 &divide; BPM</em> into exact millisecond values for <strong>1/4, 1/8, Dotted 1/8, Triplet, and 1/16</strong> notes—plus LFO rate in Hertz—so your vocal echoes sit tightly in the pocket.</p>
       </div>
 
       <div class="topic-card">
-        <h3>⌨️ Tap Tempo on Keyboard vs. Touchscreen</h3>
-        <p>While tapping on a smartphone screen is convenient, musicians often prefer to execute a <strong>tap tempo on keyboard</strong>. When you use the Spacebar on a desktop or laptop, the mechanical switch provides tactile, physical feedback. This physical "click" vastly reduces input latency compared to a glass touchscreen, resulting in a significantly more accurate BPM calculation, especially when measuring tracks above 130 BPM.</p>
+        <h3>⚖️ Half-Time vs. Double-Time &amp; 3/4 / 6/8 Songs</h3>
+        <p>If you tap a Trap or Dubstep song and get <strong>72 BPM</strong> while a database lists <strong>144 BPM</strong>, both readings are musically valid—producers often double the DAW grid to program rapid 1/32 hi-hat rolls cleanly. For waltzes (<strong>3/4</strong>) or slow soulful ballads (<strong>6/8</strong>), switch the Time Signature buttons above so the metronome accents Beat 1 cleanly every 3 or 6 pulses.</p>
       </div>
 
       <div class="topic-card">
-        <h3>🎸 Ideal for Live Musicians and Drummers</h3>
-        <p>Unlike studio recordings which are locked to a strict digital grid, live bands naturally speed up and slow down during a performance—a concept known as "tempo drift." Because this tool relies on human input, a drummer can easily tap the spacebar during a rehearsal recording to identify exactly how much the band's tempo fluctuated between the intro and the final chorus.</p>
+        <h3>✂️ Complete Browser Workflow for Remixes &amp; Samples</h3>
+        <p>Prepping a loop or acapella sample right from your browser? Detect its exact BPM and key here first, slice out the cleanest 4-bar loop with our <a href="/audio-trimmer/">Audio Trimmer</a>, match its tempo or key to your project in the <a href="/pitch-shifter/">Pitch &amp; Tempo Shifter</a>, and if you're recording on Bluetooth headphones, check your delay first in our <a href="/audio-latency/">Audio Latency Test</a>.</p>
       </div>
     </div>
 
-    <!-- باکس پرو تیپ -->
+    <!-- Pro Tips Callout Box -->
     <div class="callout-box">
-      <h3>💡 Pro Tip: Avoiding Common Tapping Mistakes</h3>
-      <p>To extract the most mathematically precise reading from our <strong>find song tempo</strong> utility, always keep these fundamental acoustic principles in mind:</p>
+      <h3>💡 Pro Tips for Locking In an Exact Tempo Every Time</h3>
       <ul>
-        <li><strong>Never Tap to the Vocals:</strong> Singers frequently drag behind the beat or rush their words on purpose (a technique called syncopation). Always anchor your tapping to the drums, the snare, or the bass guitar.</li>
-        <li><strong>Beware of the Auto-Reset:</strong> If you stop tapping the button for more than 2.5 seconds, our internal algorithm automatically assumes you are starting to measure a brand new song and will instantly wipe the previous average to prevent data corruption.</li>
-        <li><strong>Don't Overthink the First Tap:</strong> Your very first tap will usually register as "---" or a wild number. Don't stop! Keep tapping; the algorithm needs at least three consecutive strikes to generate a valid average.</li>
+        <li><strong>Use Spacebar on Desktop:</strong> A physical keyboard switch gives cleaner tactile feedback and lower input jitter than tapping a laptop trackpad—and our counter ignores accidental key-hold repeats automatically.</li>
+        <li><strong>Ignore the First 2 Taps:</strong> Your first tap starts the clock and taps 2–3 establish a rough ballpark. Stay relaxed and keep tapping through 8–12 beats to watch the decimal readout settle down.</li>
+        <li><strong>Check Vinyl &amp; Live Bands Across Multiple Sections:</strong> Analog turntables and live drummers drift by 1–3 BPM between verse and chorus—reset and tap both sections to see if the track speeds up on the chorus.</li>
       </ul>
     </div>
 
-    <!-- آکاردئون پرسش‌های متداول -->
+    <!-- FAQ Accordion (9 Natural Questions matching Schema) -->
     <div class="faq-wrapper-card">
       <h2 style="font-size: 1.8rem; font-weight: 900; color: var(--text-dark); margin-bottom: 10px;">Frequently Asked Questions</h2>
       <div class="faq-container">
+
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
-            <span>What exactly does BPM stand for in music production?</span>
+            <span>How do I find both the BPM and musical key of an MP3 or WAV song?</span>
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>BPM stands directly for Beats Per Minute. It is the universal, standardized metric used by musicians, DJs, and audio producers to measure the tempo (or speed) of a piece of music. For context, a song with exactly 60 BPM contains one distinct beat per second, perfectly matching the ticking of a standard clock.</p>
+            <p>Open <strong>Tab 2 (Song BPM &amp; Key Finder)</strong> above and select any MP3, WAV, M4A, or OGG file from your device. Your browser analyzes the rhythm and harmonic chroma locally in seconds, giving you the estimated BPM, Half/Double-Time alternatives, musical key, and matching <strong>Camelot DJ code</strong> with zero file uploads.</p>
           </div>
         </div>
 
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
-            <span>How does this Tap Tempo tool calculate the exact BPM?</span>
+            <span>Why does an automatic BPM finder sometimes show half or double the tempo?</span>
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>Our background script records the precise, millisecond-level timestamp of each physical tap you make. It then actively calculates the time difference between your most recent taps, averages those recorded intervals to eliminate natural human error, and mathematically converts that final average into a standardized Beats Per Minute value.</p>
+            <p>Mathematically, 70 BPM and 140 BPM land on the exact same beat grid. Hip-hop, Trap, Dubstep, and Drum &amp; Bass tracks frequently sit right on that half/double boundary. Simply click our <strong>÷2 Half-Time</strong> or <strong>×2 Double-Time</strong> button to match whichever grid your DAW or DJ deck uses.</p>
           </div>
         </div>
 
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
-            <span>Why does the BPM number jump around wildly while I am tapping?</span>
+            <span>How do I get a decimal BPM reading and use time signatures like 3/4 or 6/8?</span>
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>Humans are inherently not perfect, robotic metronomes. Your first few physical taps might be slightly off-beat or rushed, causing the initial displayed number to wildly fluctuate. As you stubbornly continue tapping (usually stabilizing after 4 or 5 taps), the internal algorithm averages the inputs out, and the large number will quickly lock onto the true tempo.</p>
+            <p>The Tap BPM counter automatically shows both your rounded integer BPM and the exact two-decimal value (e.g., <em>124.35 BPM</em>) right beneath it. Pick <strong>4/4, 3/4, 2/4, or 6/8</strong> at the top of Tab 1 or Tab 3 to accent downbeats in the right meter.</p>
           </div>
         </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How can I change a song's BPM or musical key after finding it?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Once you've found the original tempo and key here, head to our free <a href="/pitch-shifter/">Pitch &amp; Tempo Shifter</a> to speed up, slow down, or transpose your audio file cleanly in your browser and download the result.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How does this compare to the built-in BPM counter in Logic Pro, FL Studio, or Ableton?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Plugins like Logic Pro's BPM Counter or FL Studio's Tempo Tapper require booting up a full DAW session. Our web tool opens instantaneously on any phone or laptop, handles vinyl or streaming tracks via tap tempo, analyzes MP3/WAV files for both BPM and Key, and outputs ready-to-paste Delay/Reverb millisecond times.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Can I use a BPM tapper to estimate my pulse or heart rate?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>You can tap along to your pulse for 10 to 15 beats for a rough informal estimate since pulse is also counted in Beats Per Minute. However, this is a music tempo tool—not a medical device—so always rely on a proper medical monitor or doctor for health readings.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>What does BPM stand for in music production?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>BPM stands for <strong>Beats Per Minute</strong>—the standard metric musicians, DJs, and producers use to describe song speed. At 60 BPM there is one beat every second; at 120 BPM there are two beats every second.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How does this Tap Tempo calculator achieve high accuracy?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Each tap is captured with the browser's high-resolution <em>performance.now()</em> timer (sub-millisecond accuracy), averaged over a rolling window of your latest taps, and protected against accidental keyboard repeat spikes when holding the Spacebar.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Why does the BPM jump around on my first two or three taps?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Small human timing variations on taps 1 and 2 cause the initial estimate to swing slightly. Keep tapping steadily on the kick or snare drum for 6 to 10 beats—the rolling average quickly stabilizes onto the exact song tempo.</p>
+          </div>
+        </div>
+
       </div>
     </div>
 
   </section>
 
-  <!-- فوتر با لوگوتایپ متحرک -->
+  <!-- Global Footer (Email kept as info@mimusic.net, clean URLs without .html) -->
   <footer>
     <div class="footer-grid">
       <div class="footer-col">
@@ -443,28 +1406,31 @@
       <div class="footer-col">
         <h5>Popular Tools</h5>
         <ul>
+          <li><a href="/bpm-tapper/" style="color: var(--accent); font-weight: 700;">BPM &amp; Key Finder</a></li>
+          <li><a href="/pitch-shifter/">Pitch &amp; Tempo</a></li>
+          <li><a href="/audio-trimmer/">Audio Trimmer</a></li>
           <li><a href="/volume-booster/">Volume Booster</a></li>
-          <li><a href="/speaker-cleaner/">Speaker Cleaner</a></li>
           <li><a href="/8d-audio/">8D Spatial Audio</a></li>
-          <li><a href="/pitch-shifter/">Pitch & Tempo</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h5>Analysis & Fixes</h5>
+        <h5>Analysis &amp; Fixes</h5>
         <ul>
-          <li><a href="/vocal-clarity/">Vocal Clarity</a></li>
-          <li><a href="/video-to-audio/">Video to Audio</a></li>
-          <li><a href="/decibel-meter/">Decibel Meter</a></li>
+          <li><a href="/speaker-cleaner/">Speaker Cleaner</a></li>
+          <li><a href="/stereo-test/">Stereo Test</a></li>
+          <li><a href="/subwoofer-test/">Subwoofer Test</a></li>
+          <li><a href="/mic-tester/">Mic Tester</a></li>
           <li><a href="/audio-latency/">Latency Test</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h5>Legal & Resources</h5>
+        <h5>Legal &amp; Resources</h5>
         <ul>
-          <li><a href="/privacy.html">Privacy Policy</a></li>
-          <li><a href="/terms.html">Terms of Service</a></li>
-          <li><a href="/contact.html">Contact Us</a></li>
-          <li><a href="/about.html">About Mi Music</a></li>
+          <li><a href="/blog/" style="color: var(--accent); font-weight: 700;">Blog Articles</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms of Service</a></li>
+          <li><a href="/contact">Contact Us</a></li>
+          <li><a href="/about">About Mi Music</a></li>
         </ul>
       </div>
     </div>
@@ -473,98 +1439,633 @@
     </div>
   </footer>
 
-  <!-- اسکریپت محاسبه BPM -->
+  <!-- Client-Side Tap BPM, Auto MP3/WAV BPM & Musical Key (Camelot) Analyzer & Precision Metronome -->
   <script>
-    // منوی موبایل
+    // Mobile Menu & FAQ
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     const overlay = document.getElementById('overlay');
-    function toggleMenu() { mobileMenu.classList.toggle('open'); overlay.classList.toggle('active'); }
+
+    function toggleMenu() {
+      mobileMenu.classList.toggle('open');
+      overlay.classList.toggle('active');
+    }
     menuBtn.addEventListener('click', toggleMenu);
     overlay.addEventListener('click', toggleMenu);
+    function toggleFaq(button) { button.parentElement.classList.toggle('active'); }
 
-    // آکاردئون
-    function toggleFaq(button) {
-      const item = button.parentElement;
-      item.classList.toggle('active');
+    // Shared Web Audio Context
+    let audioCtx = null;
+    function getAudioCtx() {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
     }
 
-    // منطق ابزار BPM
-    let taps = [];
-    const bpmDisplay = document.getElementById('bpmValue');
-    const tapPad = document.getElementById('tapPad');
-    const resetBtn = document.getElementById('resetBtn');
+    let activeTab = 'tap';
 
-    function calculateBPM() {
-      const currentTime = Date.now();
-      
-      // اگر از آخرین تب بیش از 2.5 ثانیه گذشته باشد، آرایه را ریست کن
-      if (taps.length > 0 && currentTime - taps[taps.length - 1] > 2500) {
-        taps = [];
-      }
+    // Tab 1: Tap BPM State
+    let tapTimestamps = [];
+    let tapTotalCount = 0;
+    let currentTapBpm = 0;
+    let tapTimeSig = 4;
+    let tapClickEnabled = false;
 
-      taps.push(currentTime);
+    // Tab 2: Song File Analyzer State
+    let detectedBpm = 0;
+    let previewUrl = null;
 
-      // انیمیشن پالس برای عدد
-      bpmDisplay.classList.add('pulse');
-      setTimeout(() => bpmDisplay.classList.remove('pulse'), 100);
+    // Tab 3: Precision Metronome State
+    let metroBpm = 120;
+    let metroSig = 4;
+    let metroVol = 0.5;
+    let metroRunning = false;
+    let metroTimerId = null;
+    let metroNextNoteTime = 0;
+    let metroBeatIdx = 0;
 
-      // محاسبه میانگین زمان بین تب ها
-      if (taps.length > 1) {
-        // نگهداری فقط 10 تب آخر برای واکنش‌پذیری بهتر
-        if (taps.length > 10) {
-          taps.shift();
-        }
+    function setBanner(msg, isErr) {
+      const el = document.getElementById('statusBanner');
+      el.textContent = msg;
+      el.classList.toggle('error', !!isErr);
+    }
 
-        let intervals = [];
-        for (let i = 1; i < taps.length; i++) {
-          intervals.push(taps[i] - taps[i - 1]);
-        }
+    function getTempoMood(bpm) {
+      if (!bpm || bpm < 30) return 'Ready to Tap';
+      if (bpm < 70) return 'Largo / Adagio • Slow Ballad';
+      if (bpm < 90) return 'Andante • Lo-Fi / R&B / Half-Time';
+      if (bpm < 110) return 'Moderato • Hip-Hop / Reggaeton';
+      if (bpm < 130) return 'Allegro • Pop / House / Disco';
+      if (bpm < 152) return 'Vivace • Techno / Trap / Dubstep';
+      if (bpm < 170) return 'Fast • Rock / Hardstyle / Tempo Run';
+      return 'Presto • Drum & Bass / Sprint Cadence';
+    }
 
-        const averageInterval = intervals.reduce((a, b) => a + b) / intervals.length;
-        const bpm = Math.round(60000 / averageInterval);
-        
-        bpmDisplay.textContent = bpm;
+    function switchMode(mode) {
+      if (metroRunning && mode !== 'metro') stopMetronome();
+      activeTab = mode;
+
+      document.getElementById('tab-tap').classList.toggle('active', mode === 'tap');
+      document.getElementById('tab-file').classList.toggle('active', mode === 'file');
+      document.getElementById('tab-metro').classList.toggle('active', mode === 'metro');
+
+      document.getElementById('panel-tap').classList.toggle('active', mode === 'tap');
+      document.getElementById('panel-file').classList.toggle('active', mode === 'file');
+      document.getElementById('panel-metro').classList.toggle('active', mode === 'metro');
+
+      if (mode === 'tap') {
+        setBanner('Tap along to your song using the pad or Spacebar, or switch to Tab 2 to auto-detect BPM & Key from any MP3/WAV file.');
+      } else if (mode === 'file') {
+        setBanner('Pick or drop an MP3, WAV, M4A, or OGG track—everything is analyzed 100% locally in your browser with zero uploads.');
       } else {
-        bpmDisplay.textContent = "---";
+        setBanner(`Metronome ready at ${metroBpm} BPM (${metroSig}/${metroSig === 6 ? '8' : '4'}). Press Start Metronome to hear the beat.`);
       }
     }
 
-    function resetBPM() {
-      taps = [];
-      bpmDisplay.textContent = "000";
+    // Crisp Woodblock Metronome / Tap Click Synthesizer
+    function triggerWoodClick(ctx, whenSec, isAccent, gainScale) {
+      const t = Math.max(ctx.currentTime + 0.001, whenSec);
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(isAccent ? 1320 : 880, t);
+      osc.frequency.exponentialRampToValueAtTime(isAccent ? 660 : 440, t + 0.025);
+
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.linearRampToValueAtTime(gainScale * (isAccent ? 0.85 : 0.55), t + 0.002);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.042);
+
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(t);
+      osc.stop(t + 0.046);
     }
 
-    // ایونت کلیک ماوس روی پد
-    tapPad.addEventListener('mousedown', calculateBPM);
-    
-    // ایونت تاچ برای جلوگیری از زوم شدن در موبایل
-    tapPad.addEventListener('touchstart', (e) => {
-      e.preventDefault(); 
-      calculateBPM();
-      tapPad.classList.add('active-key');
-    });
-    tapPad.addEventListener('touchend', () => {
-      tapPad.classList.remove('active-key');
-    });
+    // =====================================
+    // TAB 1: Smart Tap BPM & Delay Table
+    // =====================================
+    function renderBeatDots(containerId, count, activeIndex) {
+      const el = document.getElementById(containerId);
+      if (!el) return;
+      let html = '';
+      for (let i = 0; i < count; i++) {
+        const lit = i === activeIndex ? ' lit' : '';
+        const down = i === 0 ? ' downbeat' : '';
+        html += `<span class="beat-dot${lit}${down}"></span>`;
+      }
+      el.innerHTML = html;
+    }
 
-    // دکمه ریست
-    resetBtn.addEventListener('click', resetBPM);
+    function setTimeSig(sig) {
+      tapTimeSig = sig;
+      [4, 3, 2, 6].forEach(s => {
+        const b = document.getElementById('ts-' + s);
+        if (b) b.classList.toggle('active', s === sig);
+      });
+      renderBeatDots('tapBeatDots', sig, -1);
+    }
+    setTimeSig(4);
 
-    // ایونت کیبورد (دکمه اسپیس)
-    document.addEventListener('keydown', (e) => {
+    function toggleTapSound() {
+      tapClickEnabled = !tapClickEnabled;
+      const btn = document.getElementById('tapSoundBtn');
+      btn.textContent = tapClickEnabled ? '🔊 Tap Click: ON' : '🔇 Tap Click: OFF';
+      btn.classList.toggle('active', tapClickEnabled);
+      if (tapClickEnabled) getAudioCtx();
+    }
+
+    function updateDelayTable(bpm) {
+      const validBpm = bpm >= 20 && bpm <= 350 ? bpm : 120;
+      const qMs = 60000 / validBpm;
+      const items = [
+        ['q', qMs],
+        ['8', qMs / 2],
+        ['8d', qMs * 0.75],
+        ['8t', qMs / 3],
+        ['16', qMs / 4]
+      ];
+      items.forEach(([id, ms]) => {
+        document.getElementById('d-' + id).textContent = `${Math.round(ms)} ms`;
+        document.getElementById('h-' + id).textContent = `${(1000 / ms).toFixed(2)} Hz`;
+      });
+      document.getElementById('delayRefLabel').textContent = `Based on ${validBpm.toFixed(1)} BPM`;
+    }
+    updateDelayTable(120);
+
+    function registerTap() {
+      const now = performance.now();
+
+      // Auto-reset if paused longer than 3 seconds
+      if (tapTimestamps.length > 0 && (now - tapTimestamps[tapTimestamps.length - 1]) > 3000) {
+        tapTimestamps = [];
+        tapTotalCount = 0;
+      }
+
+      // Guard against accidental double-triggers faster than 100ms (600 BPM)
+      if (tapTimestamps.length > 0 && (now - tapTimestamps[tapTimestamps.length - 1]) < 100) {
+        return;
+      }
+
+      tapTimestamps.push(now);
+      tapTotalCount++;
+      if (tapTimestamps.length > 16) tapTimestamps.shift();
+
+      const beatIdx = (tapTotalCount - 1) % tapTimeSig;
+      renderBeatDots('tapBeatDots', tapTimeSig, beatIdx);
+
+      if (tapClickEnabled) {
+        const ctx = getAudioCtx();
+        triggerWoodClick(ctx, ctx.currentTime, beatIdx === 0, 0.45);
+      }
+
+      const wholeEl = document.getElementById('bpmWhole');
+      wholeEl.classList.add('pulse');
+      setTimeout(() => wholeEl.classList.remove('pulse'), 85);
+
+      document.getElementById('tapCountPill').textContent = `Taps: ${tapTotalCount}`;
+
+      if (tapTimestamps.length >= 2) {
+        // Compute clean average interval across rolling window
+        const span = tapTimestamps[tapTimestamps.length - 1] - tapTimestamps[0];
+        const avgInterval = span / (tapTimestamps.length - 1);
+        currentTapBpm = 60000 / avgInterval;
+
+        wholeEl.textContent = Math.round(currentTapBpm);
+        document.getElementById('bpmExact').textContent = `Exact: ${currentTapBpm.toFixed(2)} BPM`;
+        document.getElementById('tempoMoodPill').textContent = getTempoMood(currentTapBpm);
+        updateDelayTable(currentTapBpm);
+      } else {
+        wholeEl.textContent = '---';
+        document.getElementById('bpmExact').textContent = 'Keep tapping...';
+        document.getElementById('tempoMoodPill').textContent = 'Tap 2–8+ beats to lock in';
+      }
+    }
+
+    function handleTapPointer(e) {
+      if (e) e.preventDefault();
+      const pad = document.getElementById('tapPad');
+      pad.classList.add('active-hit');
+      setTimeout(() => pad.classList.remove('active-hit'), 90);
+      registerTap();
+    }
+
+    function scaleTappedBpm(factor) {
+      if (!currentTapBpm || currentTapBpm < 15) return;
+      const next = currentTapBpm * factor;
+      if (next < 20 || next > 360) return;
+      currentTapBpm = next;
+      document.getElementById('bpmWhole').textContent = Math.round(currentTapBpm);
+      document.getElementById('bpmExact').textContent = `Exact: ${currentTapBpm.toFixed(2)} BPM`;
+      document.getElementById('tempoMoodPill').textContent = getTempoMood(currentTapBpm);
+      updateDelayTable(currentTapBpm);
+      setBanner(`Scaled tempo to ${currentTapBpm.toFixed(2)} BPM (${factor === 0.5 ? 'Half-Time' : 'Double-Time'}).`);
+    }
+
+    function resetTapCounter() {
+      tapTimestamps = [];
+      tapTotalCount = 0;
+      currentTapBpm = 0;
+      document.getElementById('bpmWhole').textContent = '000';
+      document.getElementById('bpmExact').textContent = 'Exact: --.-- BPM';
+      document.getElementById('tapCountPill').textContent = 'Taps: 0';
+      document.getElementById('tempoMoodPill').textContent = 'Ready to Tap';
+      renderBeatDots('tapBeatDots', tapTimeSig, -1);
+      updateDelayTable(120);
+      setBanner('Counter reset. Start tapping along to your track whenever ready.');
+    }
+
+    // Spacebar handler (Fixed e.repeat bug!)
+    document.addEventListener('keydown', e => {
+      if (e.code === 'Space' && activeTab === 'tap' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+        e.preventDefault();
+        if (e.repeat) return; // Prevents key-hold from flooding BPM to 1800+
+        const pad = document.getElementById('tapPad');
+        pad.classList.add('active-hit');
+        registerTap();
+      }
+    });
+    document.addEventListener('keyup', e => {
       if (e.code === 'Space') {
-        e.preventDefault(); 
-        calculateBPM();
-        tapPad.classList.add('active-key');
+        const pad = document.getElementById('tapPad');
+        if (pad) pad.classList.remove('active-hit');
       }
     });
 
-    document.addEventListener('keyup', (e) => {
-      if (e.code === 'Space') {
-        tapPad.classList.remove('active-key');
+    // =====================================
+    // TAB 2: Client-Side Song BPM & Key Finder (MP3/WAV)
+    // =====================================
+    const NOTE_NAMES = ['C', 'C#', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B'];
+    const CAMELOT_MAJOR = ['8B', '3B', '10B', '5B', '12B', '7B', '2B', '9B', '4B', '11B', '6B', '1B'];
+    const CAMELOT_MINOR = ['5A', '12A', '7A', '2A', '9A', '4A', '11A', '6A', '1A', '8A', '3A', '10A'];
+
+    // Krumhansl-Schmuckler tonal key profiles
+    const KS_MAJOR = [6.35, 2.23, 3.48, 2.33, 4.38, 4.09, 2.52, 5.19, 2.39, 3.66, 2.29, 2.88];
+    const KS_MINOR = [6.33, 2.68, 3.52, 5.38, 2.60, 3.53, 2.54, 4.75, 3.98, 2.69, 3.34, 3.17];
+
+    const dropZone = document.getElementById('songDropZone');
+    const fileInput = document.getElementById('songFileInput');
+
+    dropZone.addEventListener('dragover', e => { e.preventDefault(); dropZone.classList.add('dragover'); });
+    dropZone.addEventListener('dragleave', () => dropZone.classList.remove('dragover'));
+    dropZone.addEventListener('drop', e => {
+      e.preventDefault();
+      dropZone.classList.remove('dragover');
+      if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+        analyzeAudioFile(e.dataTransfer.files[0]);
       }
     });
+    fileInput.addEventListener('change', e => {
+      if (e.target.files && e.target.files[0]) {
+        analyzeAudioFile(e.target.files[0]);
+      }
+    });
+
+    async function analyzeAudioFile(file) {
+      document.getElementById('dzTitle').textContent = `Analyzing "${file.name}"...`;
+      document.getElementById('dzSub').textContent = 'Decoding locally in browser RAM (zero server upload)...';
+      document.getElementById('analysisResults').classList.remove('show');
+      setBanner(`🎵 Decoding "${file.name}" locally to detect BPM, Musical Key & Camelot code...`);
+
+      try {
+        if (previewUrl) URL.revokeObjectURL(previewUrl);
+        previewUrl = URL.createObjectURL(file);
+        const audioEl = document.getElementById('songPreviewAudio');
+        audioEl.src = previewUrl;
+
+        const arrayBuf = await file.arrayBuffer();
+        const ctx = getAudioCtx();
+        const audioBuf = await ctx.decodeAudioData(arrayBuf.slice(0));
+
+        const sr = audioBuf.sampleRate;
+        const totalDur = audioBuf.duration;
+        const ch0 = audioBuf.getChannelData(0);
+        const ch1 = audioBuf.numberOfChannels > 1 ? audioBuf.getChannelData(1) : null;
+
+        // Extract up to 45 seconds from the core middle section (fast & mobile-safe)
+        const maxAnalyzeSec = 45;
+        const startSec = totalDur > 55 ? Math.min(20, (totalDur - maxAnalyzeSec) / 2) : 0;
+        const startSample = Math.floor(startSec * sr);
+        const analyzeLen = Math.min(audioBuf.length - startSample, Math.floor(maxAnalyzeSec * sr));
+
+        const mono = new Float32Array(analyzeLen);
+        if (ch1) {
+          for (let i = 0; i < analyzeLen; i++) {
+            mono[i] = 0.5 * (ch0[startSample + i] + ch1[startSample + i]);
+          }
+        } else {
+          for (let i = 0; i < analyzeLen; i++) {
+            mono[i] = ch0[startSample + i];
+          }
+        }
+
+        // 1. Estimate BPM via onset-envelope autocorrelation
+        const bpmEstimate = detectBpmFromMono(mono, sr);
+        detectedBpm = bpmEstimate;
+
+        // 2. Estimate Musical Key & Camelot Code via Chromagram + Krumhansl-Schmuckler
+        const keyInfo = detectMusicalKey(mono, sr);
+
+        // Update UI
+        const mins = Math.floor(totalDur / 60);
+        const secs = String(Math.floor(totalDur % 60)).padStart(2, '0');
+
+        updateDetectedBpmDisplay();
+        document.getElementById('resKey').textContent = keyInfo.label;
+        document.getElementById('resKeyRel').textContent = `Relative: ${keyInfo.relative}`;
+        document.getElementById('resCamelot').textContent = keyInfo.camelot;
+        document.getElementById('resDuration').textContent = `${mins}:${secs}`;
+        document.getElementById('resSr').textContent = `${(sr / 1000).toFixed(1)} kHz`;
+
+        document.getElementById('dzTitle').textContent = `✅ Loaded: ${file.name}`;
+        document.getElementById('dzSub').textContent = 'Click or drop another MP3/WAV file anytime to analyze again';
+        document.getElementById('analysisResults').classList.add('show');
+        updateDelayTable(detectedBpm);
+
+        setBanner(`✅ Detected ~${detectedBpm.toFixed(1)} BPM • Key: ${keyInfo.label} (Camelot ${keyInfo.camelot}). Verify with Metronome or change tempo in Pitch & Tempo Shifter.`);
+      } catch (err) {
+        console.error('Audio file analysis error:', err);
+        document.getElementById('dzTitle').textContent = 'Select or Drop an Audio File (MP3, WAV, M4A, OGG)';
+        document.getElementById('dzSub').textContent = 'Could not decode this file — try a standard MP3, WAV, or M4A track';
+        setBanner('❌ Unable to decode that audio file in your browser. Try a standard MP3 or WAV file, or use Tap BPM in Tab 1.', true);
+      }
+    }
+
+    function updateDetectedBpmDisplay() {
+      const half = (detectedBpm / 2).toFixed(1);
+      const dbl = (detectedBpm * 2).toFixed(1);
+      document.getElementById('resBpm').textContent = `${detectedBpm.toFixed(1)} BPM`;
+      document.getElementById('resBpmAlt').textContent = `÷2: ${half} | ×2: ${dbl}`;
+    }
+
+    function flipDetectedBpm(factor) {
+      if (!detectedBpm) return;
+      const next = detectedBpm * factor;
+      if (next < 35 || next > 300) return;
+      detectedBpm = next;
+      updateDetectedBpmDisplay();
+      updateDelayTable(detectedBpm);
+    }
+
+    // Fast onset-envelope autocorrelation BPM estimator (runs smoothly on phones)
+    function detectBpmFromMono(samples, sr) {
+      const hop = Math.max(128, Math.round(sr / 100)); // ~100 Hz envelope rate (10ms per frame)
+      const envRate = sr / hop;
+      const numFrames = Math.floor(samples.length / hop);
+      if (numFrames < 200) return 120;
+
+      // Low-pass filter (~220 Hz) to emphasize kick/bass pulse + full-band energy blend
+      const alpha = (2 * Math.PI * 220) / (sr + 2 * Math.PI * 220);
+      let lp = 0;
+      const energy = new Float32Array(numFrames);
+
+      for (let f = 0; f < numFrames; f++) {
+        let sumLow = 0;
+        let sumAll = 0;
+        const base = f * hop;
+        for (let j = 0; j < hop; j++) {
+          const x = samples[base + j];
+          lp += alpha * (x - lp);
+          sumLow += lp * lp;
+          sumAll += x * x;
+        }
+        energy[f] = Math.sqrt(sumLow / hop) * 0.7 + Math.sqrt(sumAll / hop) * 0.3;
+      }
+
+      // Half-wave rectified onset strength (positive energy rises)
+      const onset = new Float32Array(numFrames);
+      let meanOnset = 0;
+      for (let f = 1; f < numFrames; f++) {
+        const diff = energy[f] - energy[f - 1];
+        onset[f] = diff > 0 ? diff : 0;
+        meanOnset += onset[f];
+      }
+      meanOnset /= numFrames;
+      for (let f = 0; f < numFrames; f++) {
+        onset[f] = Math.max(0, onset[f] - meanOnset * 0.65);
+      }
+
+      // Autocorrelation over BPM range 60..190
+      const minLag = Math.max(10, Math.floor((60 * envRate) / 190));
+      const maxLag = Math.min(Math.floor(numFrames / 2), Math.ceil((60 * envRate) / 60));
+      const scores = new Float32Array(maxLag + 2);
+
+      let bestLag = minLag;
+      let bestScore = -1;
+
+      for (let lag = minLag; lag <= maxLag; lag++) {
+        let corr = 0;
+        const limit = numFrames - lag;
+        for (let i = 0; i < limit; i++) {
+          corr += onset[i] * onset[i + lag];
+        }
+        corr /= limit;
+
+        // Perceptual tempo prior centered gently around 118 BPM (avoids extreme octave traps)
+        const candBpm = (60 * envRate) / lag;
+        const prior = Math.exp(-0.5 * Math.pow(Math.log2(candBpm / 118) / 0.55, 2));
+        const weighted = corr * (0.65 + 0.35 * prior);
+        scores[lag] = weighted;
+
+        if (weighted > bestScore) {
+          bestScore = weighted;
+          bestLag = lag;
+        }
+      }
+
+      // Parabolic interpolation around peak lag for decimal accuracy
+      let refinedLag = bestLag;
+      if (bestLag > minLag && bestLag < maxLag) {
+        const y0 = scores[bestLag - 1];
+        const y1 = scores[bestLag];
+        const y2 = scores[bestLag + 1];
+        const denom = (y0 - 2 * y1 + y2);
+        if (Math.abs(denom) > 1e-12) {
+          const shift = 0.5 * (y0 - y2) / denom;
+          if (Math.abs(shift) < 1) refinedLag = bestLag + shift;
+        }
+      }
+
+      let bpm = (60 * envRate) / refinedLag;
+      while (bpm < 68) bpm *= 2;
+      while (bpm > 185) bpm /= 2;
+      return Math.round(bpm * 10) / 10;
+    }
+
+    // Fast Chromagram + Krumhansl-Schmuckler Musical Key & Camelot Estimator
+    function detectMusicalKey(samples, sr) {
+      const chroma = new Float64Array(12);
+      const winSize = 4096;
+      const numSlices = 18;
+      if (samples.length < winSize) {
+        return { label: 'C Major', camelot: '8B', relative: 'A Minor (8A)' };
+      }
+
+      // Precompute Hann window
+      const hann = new Float32Array(winSize);
+      for (let i = 0; i < winSize; i++) {
+        hann[i] = 0.5 * (1 - Math.cos((2 * Math.PI * i) / (winSize - 1)));
+      }
+
+      // Goertzel energy across 4 musical octaves (C2 = 65.41 Hz up to B5 = 987.77 Hz)
+      const freqs = [];
+      for (let midi = 36; midi <= 83; midi++) {
+        const hz = 440 * Math.pow(2, (midi - 69) / 12);
+        const coeff = 2 * Math.cos((2 * Math.PI * hz) / sr);
+        freqs.push({ pc: midi % 12, coeff });
+      }
+
+      const step = Math.floor((samples.length - winSize) / numSlices);
+      const frame = new Float32Array(winSize);
+
+      for (let s = 0; s < numSlices; s++) {
+        const offset = s * step;
+        for (let i = 0; i < winSize; i++) {
+          frame[i] = samples[offset + i] * hann[i];
+        }
+        for (let k = 0; k < freqs.length; k++) {
+          const { pc, coeff } = freqs[k];
+          let q0 = 0, q1 = 0, q2 = 0;
+          for (let i = 0; i < winSize; i++) {
+            q0 = coeff * q1 - q2 + frame[i];
+            q2 = q1;
+            q1 = q0;
+          }
+          const power = q1 * q1 + q2 * q2 - q1 * q2 * coeff;
+          if (power > 0) chroma[pc] += Math.sqrt(power);
+        }
+      }
+
+      // Pearson correlation against all 12 Major and 12 Minor profiles
+      function pearson(vec, profile, shift) {
+        let mV = 0, mP = 0;
+        for (let i = 0; i < 12; i++) { mV += vec[i]; mP += profile[i]; }
+        mV /= 12; mP /= 12;
+        let num = 0, dV = 0, dP = 0;
+        for (let i = 0; i < 12; i++) {
+          const a = vec[(i + shift) % 12] - mV;
+          const b = profile[i] - mP;
+          num += a * b;
+          dV += a * a;
+          dP += b * b;
+        }
+        return (dV > 0 && dP > 0) ? (num / Math.sqrt(dV * dP)) : -1;
+      }
+
+      let bestScore = -2;
+      let bestPc = 0;
+      let bestMode = 'Major';
+
+      for (let pc = 0; pc < 12; pc++) {
+        const majScore = pearson(chroma, KS_MAJOR, pc);
+        if (majScore > bestScore) { bestScore = majScore; bestPc = pc; bestMode = 'Major'; }
+        const minScore = pearson(chroma, KS_MINOR, pc);
+        if (minScore > bestScore) { bestScore = minScore; bestPc = pc; bestMode = 'Minor'; }
+      }
+
+      const label = `${NOTE_NAMES[bestPc]} ${bestMode}`;
+      const camelot = bestMode === 'Major' ? CAMELOT_MAJOR[bestPc] : CAMELOT_MINOR[bestPc];
+      const relPc = bestMode === 'Major' ? (bestPc + 9) % 12 : (bestPc + 3) % 12;
+      const relMode = bestMode === 'Major' ? 'Minor' : 'Major';
+      const relCam = bestMode === 'Major' ? CAMELOT_MINOR[relPc] : CAMELOT_MAJOR[relPc];
+
+      return {
+        label,
+        camelot,
+        relative: `${NOTE_NAMES[relPc]} ${relMode} (${relCam})`
+      };
+    }
+
+    // =====================================
+    // TAB 3: Precision Web Audio Metronome
+    // =====================================
+    function setMetroSig(sig) {
+      metroSig = sig;
+      [4, 3, 2, 6].forEach(s => {
+        const b = document.getElementById('mts-' + s);
+        if (b) b.classList.toggle('active', s === sig);
+      });
+      renderBeatDots('metroBeatDots', sig, -1);
+    }
+    setMetroSig(4);
+
+    function updateMetroVol(val) {
+      metroVol = Math.max(0.05, (parseInt(val, 10) || 65) / 100);
+    }
+
+    function setMetroBpm(val) {
+      metroBpm = Math.max(30, Math.min(260, Math.round(parseFloat(val) || 120)));
+      document.getElementById('metroBpmDisplay').textContent = metroBpm;
+      document.getElementById('metroSlider').value = metroBpm;
+      document.getElementById('metroMoodPill').textContent = getTempoMood(metroBpm);
+      updateDelayTable(metroBpm);
+    }
+
+    function nudgeMetro(delta) {
+      setMetroBpm(metroBpm + delta);
+    }
+
+    function sendToMetronome(bpmVal) {
+      const target = bpmVal >= 30 && bpmVal <= 260 ? Math.round(bpmVal) : 120;
+      setMetroBpm(target);
+      switchMode('metro');
+      startMetronome();
+    }
+
+    function toggleMetronome() {
+      if (metroRunning) stopMetronome();
+      else startMetronome();
+    }
+
+    function startMetronome() {
+      const ctx = getAudioCtx();
+      stopMetronome();
+      metroRunning = true;
+      metroBeatIdx = 0;
+      metroNextNoteTime = ctx.currentTime + 0.05;
+
+      const btn = document.getElementById('metroPlayBtn');
+      btn.textContent = '⏹ Stop Metronome';
+      btn.classList.add('stop');
+      setBanner(`⏱️ Metronome playing at ${metroBpm} BPM (${metroSig}/${metroSig === 6 ? '8' : '4'}). Adjust BPM live anytime.`);
+
+      const lookahead = () => {
+        if (!metroRunning) return;
+        while (metroNextNoteTime < ctx.currentTime + 0.14) {
+          const beatToPlay = metroBeatIdx % metroSig;
+          const scheduleTime = metroNextNoteTime;
+          triggerWoodClick(ctx, scheduleTime, beatToPlay === 0, metroVol);
+
+          // Schedule visual dot highlight synced to audio time
+          const delayMs = Math.max(0, (scheduleTime - ctx.currentTime) * 1000);
+          setTimeout(() => {
+            if (!metroRunning) return;
+            renderBeatDots('metroBeatDots', metroSig, beatToPlay);
+            const disp = document.getElementById('metroBpmDisplay');
+            disp.classList.add('pulse');
+            setTimeout(() => disp.classList.remove('pulse'), 75);
+          }, delayMs);
+
+          const secPerBeat = 60.0 / metroBpm;
+          metroNextNoteTime += secPerBeat;
+          metroBeatIdx++;
+        }
+      };
+      lookahead();
+      metroTimerId = setInterval(lookahead, 25);
+    }
+
+    function stopMetronome() {
+      metroRunning = false;
+      if (metroTimerId) { clearInterval(metroTimerId); metroTimerId = null; }
+      const btn = document.getElementById('metroPlayBtn');
+      if (btn) {
+        btn.textContent = '▶ Start Metronome';
+        btn.classList.remove('stop');
+      }
+      renderBeatDots('metroBeatDots', metroSig, -1);
+    }
   </script>
 </body>
 </html>
