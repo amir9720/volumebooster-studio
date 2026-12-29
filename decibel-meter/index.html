@@ -1,22 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PTZ0GYNKVJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-PTZ0GYNKVJ');
+  </script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="canonical" href="https://mimusic.net/decibel-meter/" /> 
-  <!-- تایتل، کیووردز جامع و دسکریپشن غنی‌شده مخصوص ابزار دسی‌بل متر -->
-  <title>Online Decibel Meter - Sound Level Sound Pressure Tester | MiMusic.net</title>
-  <meta name="keywords" content="online decibel meter, sound level meter, sound pressure tester, measure ambient noise, db spl meter, room noise tester, real-time decibel reader, web audio decibel meter, microphone noise test, hearing protection, everyday decibel benchmarks, acoustic energy measurement, privacy-first sound meter">
-  <meta name="description" content="Use our free online decibel meter to measure ambient noise and room acoustics. A private, real-time sound level meter and sound pressure tester directly in your browser.">
-  
-  <link rel="icon" type="image/png" href="https://via.placeholder.com/32x32/4f46e5/ffffff?text=M">
+  <link rel="canonical" href="https://mimusic.net/decibel-meter/" />
+
+  <!-- SEO Title, Keywords & Description -->
+  <title>Free Online Decibel Meter &amp; Sound Level Meter (dB) - Classroom &amp; Pro | MiMusic.net</title>
+  <meta name="keywords" content="decibel meter, online decibel meter, decibel meter online, decibel meter online free, sound level meter, sound meter online, noise meter online for classroom, noise meter for classroom, sound meter classroom, noise meter bouncing balls, bubble noise meter, stop light noise meter, decibel meter levels, decibel meter chart, decibel meter calibration, decibel meter data logger, sound meter with data logging, decibel meter with alarm, decibel meter for iphone, sound meter for android, decibel meter for car audio, decibel meter headphones, niosh sound level meter, sound level meter vs noise dosimeter, measure ambient noise online">
+  <meta name="description" content="Free online decibel meter and sound level meter (dBA/dBC) right in your browser. Includes Pro live dB graph, Min/Avg/Max peak tracker, calibration slider, noise alarm, CSV data logger, and Classroom Mode with bouncing balls and stoplight—zero audio recording.">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mimusic.net/decibel-meter/">
+  <meta property="og:title" content="Free Online Decibel Meter & Sound Level Meter (dB) - Classroom & Pro | MiMusic.net">
+  <meta property="og:description" content="Measure ambient noise live on iPhone, Android, Chromebook, or PC. Features dBA/dBC weighting, calibration, noise alarm, CSV logging, and Classroom Mode with bouncing balls & stoplight—100% private.">
+  <meta property="og:image" content="https://mimusic.net/decibel-meter/decibel-meter.jpg">
+
+  <link rel="icon" type="image/jpeg" href="/logo.jpg">
+
+  <!-- Structured Data: SoftwareApplication + HowTo + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "MiMusic Free Online Decibel Meter & Classroom Noise Meter",
+        "url": "https://mimusic.net/decibel-meter/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web Browser (iPhone iOS, Android, Chromebook, Windows, macOS, Linux)",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Real-time logarithmic RMS sound pressure measurement with raw microphone input",
+          "Switchable dBA (human ear weighted) and dBC / Raw (bass-inclusive) modes",
+          "Pro Meter view with live 60-second scrolling graph, Min/Avg/Max Peak stats, and NIOSH safety readout",
+          "Classroom Mode with Bouncing Balls, Floating Bubbles, Stoplight visualizer, and Fullscreen smartboard view",
+          "Adjustable Noise Alarm threshold (50-105 dB) with visual warning and optional gentle chime",
+          "Manual calibration offset (-20 to +20 dB) plus one-click Quiet Room calibration",
+          "Session data logging with instant CSV export and zero audio recording"
+        ],
+        "description": "Free privacy-first online decibel meter and classroom noise meter that measures sound levels locally in your browser with zero recording or uploads."
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Measure Noise Levels with an Online Decibel Meter",
+        "description": "Measure room noise, classroom volume, or ambient sound pressure safely in your web browser on iPhone, Android, Chromebook, or PC.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Start the Sound Meter & Allow Microphone",
+            "text": "Click Start Sound Meter and tap Allow when your browser asks for temporary microphone access. Nothing is recorded or uploaded."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Choose Pro Meter or Classroom Mode",
+            "text": "Stay on Pro Meter for live dB graphs, Min/Avg/Max peaks, and CSV logging, or switch to Classroom Mode for bouncing balls, bubbles, or a fullscreen stoplight display."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Calibrate, Set an Alarm, or Export CSV",
+            "text": "Optionally adjust the Calibration slider to match a reference meter, toggle the Noise Alarm threshold, and download your timestamped readings as a CSV log when finished."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How accurate is an online decibel meter compared to professional hardware?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A browser decibel meter gives a reliable everyday reading between roughly 30 dB and 95 dB, especially once calibrated. Dedicated Class 1 and Class 2 hardware meters use factory-calibrated condenser capsules that handle extreme industrial blasts above 100 dB without clipping, making them mandatory for legal or workplace compliance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I calibrate an online decibel meter on my iPhone, Android, or PC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because every phone and laptop microphone has different sensitivity, sit in a quiet bedroom or office and tap the Quiet Room (30 dB) calibration button—or place your phone next to a calibrated handheld meter and nudge the Calibration Offset slider (-20 to +20 dB) until the numbers match."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can teachers use this as a free classroom noise meter (with bouncing balls and alarm)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Switch to Classroom Mode above, pick Bouncing Balls, Floating Bubbles, or Stoplight, set the Noise Alarm threshold (around 68 to 75 dB works well for group work), and hit Fullscreen to project it onto a smartboard. No accounts, logins, or downloads required."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this tool record my conversations or store audio clips?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never. Audio from your microphone is analyzed strictly in temporary browser memory to compute decibel numbers and immediately discarded. When you click Stop, the microphone stream shuts down right away."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between a sound level meter and a noise dosimeter (and Class 1 vs Class 2)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A sound level meter measures how loud a specific spot is right now (in dB), while a noise dosimeter clips onto a worker's shoulder to track their total noise dose across an entire 8-hour shift. Class 1 meters are lab-grade instruments accurate within roughly ±1 dB; Class 2 meters are general field meters accurate within roughly ±1.5 to 2 dB."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use an online decibel meter to test car audio bass or headphones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes for rough comparisons. For car audio subwoofers, switch the weighting button from dBA to dBC so deep low-frequency bass isn't filtered out—just note that most phone microphones top out around 100 to 105 dB. For headphones, hold one earcup gently near your phone microphone in a quiet room to spot overly loud listening habits."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do dBA and dBC mean, and which setting should I choose?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "dBA filters out very low and very high frequencies to match how human ears actually hear loudness—use dBA for classrooms, offices, neighborhood noise, and NIOSH hearing safety checks. dBC stays much flatter across deep bass, making it better for testing subwoofers, engines, and live concerts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "At what decibel level should I wear earplugs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hearing specialists and NIOSH recommend earplugs or earmuffs whenever sustained noise reaches 85 dBA or higher—such as concerts, power tools, lawn mowers, or loud workshops. Every 3 dB jump above 85 dB cuts safe unprotected exposure time in half."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the decibel reading differ between my phone and computer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every phone and laptop uses a different microphone capsule, preamp gain, and operating-system audio driver. Even two phones sitting side by side can read 4 to 8 dB apart until you adjust the Calibration Offset slider."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
-    /* تم یخی کریستالی و شیشه‌ای منطبق با صفحه اصلی */
+    /* Bright Frosted Crystal Glassmorphism Theme */
     :root {
       --bg-gradient: radial-gradient(circle at 15% 15%, #e0e7ff 0%, #f8fafc 45%, #dbeafe 85%, #eff6ff 100%);
-      --surface-glass: rgba(255, 255, 255, 0.72);
-      --surface-glass-hover: rgba(255, 255, 255, 0.92);
-      --glass-border: rgba(255, 255, 255, 0.85);
+      --surface-glass: rgba(255, 255, 255, 0.78);
+      --surface-glass-hover: rgba(255, 255, 255, 0.94);
+      --glass-border: rgba(255, 255, 255, 0.9);
       --accent: #4f46e5;
       --accent-gradient: linear-gradient(135deg, #4f46e5 0%, #6366f1 50%, #3b82f6 100%);
       --accent-hover: #4338ca;
@@ -31,31 +180,28 @@
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.8; min-height: 100vh; overflow-x: hidden; }
 
-    /* هدر ناوبری شیشه‌ای */
-    .header-nav { 
-      width: 100%; 
-      background: rgba(255, 255, 255, 0.75); 
-      backdrop-filter: blur(18px); 
+    /* Glass Header */
+    .header-nav {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--glass-border); 
-      position: sticky; 
-      top: 0; 
-      z-index: 1000; 
+      border-bottom: 1px solid var(--glass-border);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
     }
-    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
-    
-    /* استایل لوگو تایپ مدرن همراه با موج صوتی متحرک CSS */
+    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+
+    /* Brand Logotype */
     .brand-logotype {
       display: inline-flex;
       align-items: center;
       text-decoration: none;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
       padding: 6px 0;
     }
-    .brand-logotype:hover {
-      transform: translateY(-2px);
-    }
+    .brand-logotype:hover { transform: translateY(-2px); }
     .logo-wave {
       display: inline-flex;
       align-items: flex-end;
@@ -74,7 +220,6 @@
     .logo-wave span:nth-child(1) { height: 12px; }
     .logo-wave span:nth-child(2) { height: 24px; }
     .logo-wave span:nth-child(3) { height: 16px; }
-    
     .brand-logotype:hover .logo-wave span:nth-child(1) { height: 22px; }
     .brand-logotype:hover .logo-wave span:nth-child(2) { height: 14px; }
     .brand-logotype:hover .logo-wave span:nth-child(3) { height: 24px; }
@@ -87,12 +232,11 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       letter-spacing: -1px;
-      filter: drop-shadow(0 2px 4px rgba(79, 70, 229, 0.15));
     }
     .brand-logotype .text-music {
       font-size: 28px;
       font-weight: 800;
-      color: #0f172a; 
+      color: #0f172a;
       letter-spacing: -0.5px;
       margin-left: 2px;
     }
@@ -104,152 +248,523 @@
       -webkit-text-fill-color: transparent;
       margin-left: 3px;
     }
-    
-    .nav-links { display: flex; gap: 28px; align-items: center; }
+
+    .nav-links { display: flex; gap: 26px; align-items: center; }
     .nav-link { color: var(--text-main); text-decoration: none; font-size: 0.95rem; font-weight: 600; transition: 0.2s; }
     .nav-link:hover { color: var(--accent); }
 
     .hamburger { display: none; background: none; border: none; font-size: 1.8rem; color: var(--text-dark); cursor: pointer; z-index: 1001; }
-    .mobile-menu { 
-      position: fixed; 
-      top: 0; 
-      right: -100%; 
-      width: 290px; 
-      height: 100vh; 
-      background: rgba(255, 255, 255, 0.96); 
+    .mobile-menu {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 290px;
+      height: 100vh;
+      background: rgba(255, 255, 255, 0.97);
       backdrop-filter: blur(25px);
-      box-shadow: -15px 0 35px rgba(0, 0, 0, 0.1); 
-      transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
-      padding: 80px 24px 24px; 
-      display: flex; 
-      flex-direction: column; 
-      gap: 20px; 
-      z-index: 999; 
+      box-shadow: -15px 0 35px rgba(0, 0, 0, 0.1);
+      transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      padding: 80px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      z-index: 999;
     }
     .mobile-menu.open { right: 0; }
     .mobile-menu .nav-link { font-size: 1.1rem; border-bottom: 1px solid rgba(0,0,0,0.06); padding-bottom: 12px; }
     .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.35); opacity: 0; visibility: hidden; transition: 0.3s; z-index: 998; }
     .overlay.active { opacity: 1; visibility: visible; }
 
-    /* فضای تعاملی ابزار */
-    .workspace { padding: 60px 24px 35px; text-align: center; }
-    .tool-container { 
-      max-width: 720px; 
-      margin: 0 auto; 
-      background: var(--surface-glass); 
-      backdrop-filter: blur(20px); 
-      -webkit-backdrop-filter: blur(20px);
-      border-radius: 30px; 
-      padding: 45px 35px; 
-      box-shadow: var(--glass-shadow); 
-      border: 1px solid var(--glass-border); 
-      position: relative;
+    /* Interactive Decibel Meter Workspace */
+    .workspace { padding: 38px 16px 30px; text-align: center; }
+    .tool-container {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--surface-glass);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border-radius: 30px;
+      padding: 34px 26px;
+      box-shadow: var(--glass-shadow);
+      border: 1.5px solid var(--glass-border);
+      text-align: left;
+      transition: box-shadow 0.25s ease, border-color 0.25s ease;
     }
-    .tool-title { font-size: 2.3rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.03em; }
-    .tool-desc { font-size: 1.05rem; color: var(--text-muted); margin-bottom: 30px; line-height: 1.7; max-width: 580px; margin-left: auto; margin-right: auto; }
-    
-    .status-ring { 
-      width: 130px; 
-      height: 130px; 
-      border-radius: 50%; 
-      background: rgba(255, 255, 255, 0.9); 
-      margin: 0 auto 30px; 
-      display: flex; 
+    .tool-container.alarm-flash {
+      border-color: #ef4444;
+      box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.22), var(--glass-shadow);
+    }
+    .tool-top { text-align: center; margin-bottom: 20px; }
+    .tool-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(79, 70, 229, 0.1);
+      border: 1px solid rgba(79, 70, 229, 0.22);
+      color: var(--accent);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .tool-title { font-size: 2.2rem; font-weight: 900; color: var(--text-dark); margin-bottom: 10px; letter-spacing: -0.03em; line-height: 1.25; }
+    .tool-desc { font-size: 1.02rem; color: var(--text-muted); max-width: 670px; margin: 0 auto; line-height: 1.65; }
+
+    /* Mode Switch Tabs (Pro Meter vs Classroom Mode) */
+    .view-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .view-tab-btn {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1.5px solid rgba(148, 163, 184, 0.35);
+      color: var(--text-dark);
+      padding: 10px 20px;
+      border-radius: 14px;
+      font-size: 0.9rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .view-tab-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .view-tab-btn.active {
+      background: var(--accent-gradient);
+      color: #ffffff;
+      border-color: transparent;
+      box-shadow: 0 8px 18px rgba(79, 70, 229, 0.3);
+    }
+
+    /* Pro Meter View */
+    .pro-stage {
+      display: grid;
+      grid-template-columns: 245px 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .gauge-card {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 22px;
+      padding: 18px 16px;
+      display: flex;
       flex-direction: column;
-      align-items: center; 
-      justify-content: center; 
-      border: 3px solid var(--glass-border); 
-      box-shadow: 0 8px 24px rgba(249, 115, 22, 0.15);
-      transition: all 0.3s ease; 
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(148, 163, 184, 0.12);
     }
-    .status-ring.active { 
-      border-color: #f97316; 
-      animation: dbPulse 1.2s infinite alternate; 
+    .gauge-wrap {
+      position: relative;
+      width: 182px;
+      height: 148px;
     }
-    @keyframes dbPulse { 
-      0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.35); } 
-      100% { transform: scale(1.05); box-shadow: 0 0 25px rgba(249, 115, 22, 0.5); } 
+    .gauge-wrap canvas { width: 100%; height: 100%; display: block; }
+    .gauge-center-readout {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 12px;
+      text-align: center;
+      pointer-events: none;
     }
-    .db-value { font-size: 2.4rem; font-weight: 900; color: var(--text-dark); line-height: 1.1; }
-    .db-unit { font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; font-weight: 800; letter-spacing: 0.05em; }
+    .db-big {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 2.7rem;
+      font-weight: 900;
+      color: var(--text-dark);
+      line-height: 1;
+    }
+    .db-unit {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+    }
+    .env-badge {
+      margin-top: 8px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: #dcfce7;
+      color: #166534;
+    }
+    .env-badge.mid { background: #fef3c7; color: #92400e; }
+    .env-badge.loud { background: #ffedd5; color: #c2410c; }
+    .env-badge.danger { background: #fee2e2; color: #b91c1c; }
+    .niosh-note {
+      margin-top: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
 
-    .btn-main { 
-      background: var(--accent-gradient); 
-      color: #fff; 
-      border: none; 
-      padding: 18px 44px; 
-      border-radius: 50px; 
-      font-size: 1.15rem; 
-      font-weight: 800; 
-      cursor: pointer; 
-      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
-      box-shadow: 0 10px 25px -4px rgba(79, 70, 229, 0.4); 
-      width: 100%; 
-      max-width: 320px; 
+    /* Right Pro Card: Stats + 60s Live Graph */
+    .graph-card {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 22px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 6px 18px rgba(148, 163, 184, 0.12);
     }
-    .btn-main:hover { 
-      transform: translateY(-3px) scale(1.02); 
-      box-shadow: 0 16px 32px -4px rgba(79, 70, 229, 0.55); 
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
     }
-    .btn-main.stop { 
-      background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); 
-      box-shadow: 0 10px 25px -4px rgba(239, 68, 68, 0.4); 
+    .stat-pill {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 8px 6px;
+      text-align: center;
+    }
+    .stat-pill span.k { display: block; font-size: 0.68rem; font-weight: 800; color: var(--text-muted); text-transform: uppercase; }
+    .stat-pill strong.v { display: block; font-size: 0.96rem; font-weight: 900; color: var(--text-dark); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+    .graph-canvas-wrap {
+      width: 100%;
+      height: 128px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+    .graph-canvas-wrap canvas { width: 100%; height: 100%; display: block; }
+    .graph-legend {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-muted);
     }
 
-    /* باکس‌های ویژگی کلیدی دقیقاً زیر کادر ابزار */
-    .features-row { 
-      max-width: 1000px; 
-      margin: 10px auto 50px; 
-      padding: 0 24px; 
-      display: grid; 
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
-      gap: 18px; 
+    /* Classroom Mode Stage */
+    .classroom-stage {
+      display: none;
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid rgba(148, 163, 184, 0.26);
+      border-radius: 22px;
+      padding: 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 18px rgba(148, 163, 184, 0.12);
     }
-    .feature-box { 
-      background: var(--surface-glass); 
-      backdrop-filter: blur(16px); 
+    .classroom-stage.show { display: block; }
+    .classroom-stage:fullscreen {
+      background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 50%, #dbeafe 100%);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .classroom-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .class-sub-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .seg-btn {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: var(--text-main);
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .seg-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .seg-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+
+    .class-live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 900;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+    }
+
+    .class-visual-area {
+      position: relative;
+      width: 100%;
+      height: 255px;
+      background: linear-gradient(180deg, #f8fafc 0%, #eff6ff 100%);
+      border: 1.5px solid #e2e8f0;
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .classroom-stage:fullscreen .class-visual-area {
+      flex: 1;
+      height: auto;
+      min-height: 60vh;
+    }
+    .class-visual-area canvas { width: 100%; height: 100%; display: block; }
+
+    /* Stoplight Overlay inside Classroom Visual Area */
+    .stoplight-view {
+      display: none;
+      width: 100%;
+      height: 100%;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      padding: 18px;
+      flex-wrap: wrap;
+    }
+    .stoplight-view.show { display: flex; }
+    .traffic-housing {
+      background: #1e293b;
+      border-radius: 26px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.28);
+    }
+    .traffic-lamp {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: #334155;
+      transition: all 0.2s ease;
+    }
+    .traffic-lamp.red.lit { background: #ef4444; box-shadow: 0 0 26px rgba(239, 68, 68, 0.9); }
+    .traffic-lamp.yellow.lit { background: #f59e0b; box-shadow: 0 0 26px rgba(245, 158, 11, 0.9); }
+    .traffic-lamp.green.lit { background: #22c55e; box-shadow: 0 0 26px rgba(34, 197, 94, 0.9); }
+    .stoplight-readout { text-align: left; max-width: 310px; }
+    .stoplight-status { font-size: 1.85rem; font-weight: 900; color: var(--text-dark); line-height: 1.2; margin-bottom: 6px; }
+    .stoplight-sub { font-size: 0.98rem; color: var(--text-muted); font-weight: 600; }
+
+    /* Main Action Buttons Row */
+    .action-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .btn-main {
+      background: var(--accent-gradient);
+      color: #ffffff;
+      border: none;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-size: 1.02rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 10px 22px -4px rgba(79, 70, 229, 0.42);
+      min-width: 205px;
+    }
+    .btn-main:hover { transform: translateY(-2px); box-shadow: 0 14px 28px -4px rgba(79, 70, 229, 0.54); }
+    .btn-main.stop {
+      background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+      box-shadow: 0 10px 22px -4px rgba(239, 68, 68, 0.42);
+    }
+    .btn-sec {
+      background: rgba(255, 255, 255, 0.95);
+      border: 1.5px solid #cbd5e1;
+      color: var(--text-dark);
+      padding: 13px 18px;
+      border-radius: 50px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .btn-sec:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); background: #ffffff; }
+    .btn-sec:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-csv {
+      background: #ecfdf5;
+      border: 1.5px solid #10b981;
+      color: #065f46;
+    }
+    .btn-csv:hover:not(:disabled) { background: #10b981; color: #ffffff; border-color: #10b981; }
+
+    /* Settings Strip (Weighting, Calibration, Alarm) */
+    .settings-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .setting-card {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      border-radius: 18px;
+      padding: 15px 18px;
+    }
+    .setting-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .setting-title { font-size: 0.88rem; font-weight: 800; color: var(--text-dark); }
+    .val-pill {
+      background: #eef2ff;
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+      font-weight: 900;
+      padding: 2px 9px;
+      border-radius: 8px;
+    }
+    input[type="range"] { width: 100%; height: 7px; cursor: pointer; accent-color: var(--accent); }
+    .mini-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 9px;
+    }
+    .tiny-btn {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: var(--text-dark);
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .tiny-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .check-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      cursor: pointer;
+    }
+    .check-inline input { width: 16px; height: 16px; accent-color: var(--accent); cursor: pointer; }
+
+    .status-banner {
+      margin-top: 14px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: #eef2ff;
+      border: 1px solid rgba(79, 70, 229, 0.24);
+      color: #3730a3;
+      font-size: 0.86rem;
+      font-weight: 700;
+      display: none;
+    }
+
+    /* Feature Row */
+    .features-row {
+      max-width: 1000px;
+      margin: 12px auto 48px;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .feature-box {
+      background: var(--surface-glass);
+      backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      border: 1px solid var(--glass-border); 
-      border-radius: 20px; 
-      padding: 22px 18px; 
-      box-shadow: var(--glass-shadow); 
-      transition: all 0.3s ease; 
-      display: flex; 
-      gap: 14px; 
-      align-items: flex-start; 
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 22px 18px;
+      box-shadow: var(--glass-shadow);
+      transition: all 0.3s ease;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
     }
-    .feature-box:hover { 
-      transform: translateY(-4px); 
-      background: var(--surface-glass-hover); 
-      box-shadow: var(--glass-shadow-hover); 
+    .feature-box:hover { transform: translateY(-4px); background: var(--surface-glass-hover); box-shadow: var(--glass-shadow-hover); }
+    .feature-box .f-icon {
+      font-size: 1.8rem;
+      line-height: 1;
+      background: #ffffff;
+      border: 1px solid var(--glass-border);
+      padding: 10px;
+      border-radius: 14px;
     }
-    .feature-box .f-icon { 
-      font-size: 1.8rem; 
-      line-height: 1; 
-      background: #ffffff; 
-      border: 1px solid var(--glass-border); 
-      padding: 10px; 
-      border-radius: 14px; 
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03); 
-    }
-    .feature-box h4 { font-size: 1.05rem; font-weight: 800; color: var(--text-dark); margin-bottom: 4px; }
+    .feature-box h4 { font-size: 1.04rem; font-weight: 800; color: var(--text-dark); margin-bottom: 4px; }
     .feature-box p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.55; }
 
-    /* کادر عکس هوش مصنوعی */
-    .feature-wrapper { max-width: 880px; margin: 10px auto 50px; padding: 0 24px; text-align: center; }
-    .feature-image { 
-      width: 100%; 
-      border-radius: 28px; 
-      box-shadow: 0 22px 45px -10px rgba(79, 70, 229, 0.18), 0 0 0 1.5px var(--glass-border); 
-      display: block; 
+    /* Feature Banner Image */
+    .feature-wrapper { max-width: 880px; margin: 10px auto 46px; padding: 0 24px; text-align: center; }
+    .feature-image {
+      width: 100%;
+      border-radius: 28px;
+      box-shadow: 0 22px 45px -10px rgba(79, 70, 229, 0.18), 0 0 0 1.5px var(--glass-border);
+      display: block;
     }
 
-    /* ساختار بصری، کارت‌محور و خردشده مقاله سئو */
+    /* Editorial SEO Content */
     .content-container { max-width: 1000px; margin: 0 auto 70px; padding: 0 24px; }
-    
+
+    .quick-answer-box {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(238, 242, 255, 0.92) 100%);
+      border: 1.5px solid rgba(79, 70, 229, 0.38);
+      border-left: 6px solid var(--accent);
+      border-radius: 24px;
+      padding: 32px 34px;
+      margin-bottom: 26px;
+      box-shadow: var(--glass-shadow);
+    }
+    .qa-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: rgba(79, 70, 229, 0.11);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .quick-answer-box h2 { font-size: 1.65rem; font-weight: 900; color: var(--text-dark); margin-bottom: 12px; line-height: 1.35; }
+    .quick-answer-box p { font-size: 1.03rem; color: var(--text-main); line-height: 1.85; margin-bottom: 14px; }
+    .qa-points {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      list-style: none;
+    }
+    .qa-points li {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 14px;
+      padding: 10px 14px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
     .content-hero-card {
       background: var(--surface-glass);
-      backdrop-filter: blur(18px); 
+      backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       border: 1px solid var(--glass-border);
       border-radius: 26px;
@@ -257,10 +772,11 @@
       box-shadow: var(--glass-shadow);
       margin-bottom: 26px;
     }
-    .content-hero-card h2 { font-size: 2rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.02em; }
-    .content-hero-card p { font-size: 1.05rem; color: var(--text-main); line-height: 1.9; }
+    .content-hero-card h2 { font-size: 1.95rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.02em; }
+    .content-hero-card p { font-size: 1.04rem; color: var(--text-main); line-height: 1.9; }
+    .content-hero-card a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .content-hero-card a:hover { text-decoration: underline; }
 
-    /* کارت‌های گام‌به‌گام مراحل */
     .steps-container {
       background: var(--surface-glass);
       border: 1px solid var(--glass-border);
@@ -269,14 +785,13 @@
       margin-bottom: 26px;
       box-shadow: var(--glass-shadow);
     }
-    .steps-container h3 { font-size: 1.5rem; font-weight: 800; color: var(--text-dark); margin-bottom: 20px; }
-    .step-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 24px; }
+    .steps-container h3 { font-size: 1.5rem; font-weight: 800; color: var(--text-dark); margin-bottom: 16px; }
+    .step-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 24px; }
     .step-card {
-      background: rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.88);
       border: 1px solid var(--glass-border);
       border-radius: 18px;
       padding: 22px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
       transition: 0.3s;
     }
     .step-card:hover { transform: translateY(-3px); background: #ffffff; }
@@ -287,28 +802,55 @@
       padding: 4px 10px;
       border-radius: 8px;
       font-weight: 800;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       margin-bottom: 10px;
     }
-    .step-card h4 { font-size: 1.1rem; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
-    .step-card p { font-size: 0.95rem; color: var(--text-main); line-height: 1.65; }
+    .step-card h4 { font-size: 1.08rem; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
+    .step-card p { font-size: 0.94rem; color: var(--text-main); line-height: 1.65; }
 
-    .tutorial-image { 
-      width: 100%; 
-      max-width: 620px; 
-      height: auto; 
-      border-radius: 20px; 
-      border: 1px solid var(--glass-border); 
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06); 
-      margin: 15px auto; 
-      display: block; 
+    .tutorial-image {
+      width: 100%;
+      max-width: 620px;
+      height: auto;
+      border-radius: 20px;
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+      margin: 15px auto;
+      display: block;
     }
-    .image-caption { text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 25px; font-style: italic; }
+    .image-caption { text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 24px; font-style: italic; }
 
-    /* گرید دو ستونه مباحث تخصصی */
-    .topics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 22px; margin-bottom: 26px; }
+    /* Decibel Levels Chart Table */
+    .guide-table-card {
+      background: var(--surface-glass);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      padding: 34px;
+      margin-bottom: 26px;
+      box-shadow: var(--glass-shadow);
+      overflow-x: auto;
+    }
+    .guide-table-card h3 { font-size: 1.45rem; font-weight: 900; color: var(--text-dark); margin-bottom: 8px; }
+    .guide-table-card p.sub { font-size: 0.96rem; color: var(--text-muted); margin-bottom: 18px; }
+    .guide-table { width: 100%; border-collapse: collapse; font-size: 0.94rem; min-width: 560px; }
+    .guide-table th, .guide-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid rgba(148, 163, 184, 0.22); }
+    .guide-table th { background: rgba(238, 242, 255, 0.78); color: var(--text-dark); font-weight: 800; }
+    .lvl-tag {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+    .lvl-safe { background: #dcfce7; color: #166534; }
+    .lvl-mod { background: #fef3c7; color: #92400e; }
+    .lvl-high { background: #ffedd5; color: #c2410c; }
+    .lvl-risk { background: #fee2e2; color: #b91c1c; }
+
+    .topics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 22px; margin-bottom: 26px; }
     .topic-card {
-      background: rgba(255, 255, 255, 0.82);
+      background: rgba(255, 255, 255, 0.85);
       border: 1px solid var(--glass-border);
       border-radius: 22px;
       padding: 30px;
@@ -316,24 +858,27 @@
       transition: 0.3s;
     }
     .topic-card:hover { transform: translateY(-3px); background: #ffffff; }
-    .topic-card h3 { font-size: 1.3rem; font-weight: 800; color: var(--text-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    .topic-card h3 { font-size: 1.28rem; font-weight: 800; color: var(--text-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .topic-card p { font-size: 0.98rem; color: var(--text-main); line-height: 1.85; }
+    .topic-card a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .topic-card a:hover { text-decoration: underline; }
 
-    /* باکس هایلایت امنیتی میکروفون */
     .callout-box {
-      background: linear-gradient(135deg, rgba(238, 242, 255, 0.9) 0%, rgba(255, 255, 255, 0.9) 100%);
-      border: 1.5px solid rgba(99, 102, 241, 0.3);
-      border-radius: 22px;
-      padding: 30px;
+      background: linear-gradient(135deg, rgba(238, 242, 255, 0.92) 0%, rgba(255, 255, 255, 0.95) 100%);
+      border: 1.5px solid rgba(99, 102, 241, 0.35);
+      border-radius: 24px;
+      padding: 32px;
       margin-bottom: 26px;
       box-shadow: var(--glass-shadow);
     }
     .callout-box h3 { font-size: 1.35rem; font-weight: 900; color: var(--text-dark); margin-bottom: 12px; }
     .callout-box p { font-size: 1rem; color: var(--text-main); line-height: 1.85; margin-bottom: 14px; }
-    .callout-box ul { padding-left: 20px; }
-    .callout-box li { font-size: 0.96rem; color: var(--text-main); margin-bottom: 6px; }
+    .callout-box ul { padding-left: 22px; }
+    .callout-box li { font-size: 0.96rem; color: var(--text-main); margin-bottom: 8px; }
+    .callout-box a { color: var(--accent); font-weight: 800; text-decoration: none; }
+    .callout-box a:hover { text-decoration: underline; }
 
-    /* آکاردئون سوالات متداول */
+    /* FAQ Accordion */
     .faq-wrapper-card {
       background: var(--surface-glass);
       border: 1px solid var(--glass-border);
@@ -342,54 +887,55 @@
       box-shadow: var(--glass-shadow);
     }
     .faq-container { margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
-    .faq-item { 
-      background: rgba(255, 255, 255, 0.85); 
-      border: 1px solid var(--glass-border); 
-      border-radius: 16px; 
-      overflow: hidden; 
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02); 
-      transition: all 0.2s ease; 
+    .faq-item {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: all 0.2s ease;
     }
     .faq-item:hover { border-color: rgba(99, 102, 241, 0.4); }
-    .faq-question { 
-      width: 100%; 
-      background: none; 
-      border: none; 
-      padding: 20px 24px; 
-      text-align: left; 
-      font-size: 1.05rem; 
-      font-weight: 800; 
-      color: var(--text-dark); 
-      display: flex; 
-      justify-content: space-between; 
-      align-items: center; 
-      cursor: pointer; 
-      transition: 0.2s; 
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      text-align: left;
+      font-size: 1.03rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
     }
     .faq-question:hover { color: var(--accent); }
-    .faq-icon { font-size: 0.85rem; transition: transform 0.3s ease; color: var(--accent); }
-    .faq-answer { 
-      max-height: 0; 
-      overflow: hidden; 
-      transition: max-height 0.35s ease, padding 0.35s ease; 
-      padding: 0 24px; 
-      color: var(--text-main); 
-      font-size: 0.98rem; 
-      line-height: 1.8; 
+    .faq-icon { font-size: 0.85rem; transition: transform 0.3s ease; color: var(--accent); flex-shrink: 0; }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+      padding: 0 24px;
+      color: var(--text-main);
+      font-size: 0.98rem;
+      line-height: 1.82;
     }
-    .faq-item.active .faq-answer { max-height: 250px; padding: 0 24px 22px 24px; }
+    .faq-answer a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .faq-answer a:hover { text-decoration: underline; }
+    .faq-item.active .faq-answer { max-height: 440px; padding: 0 24px 22px 24px; }
     .faq-item.active .faq-icon { transform: rotate(180deg); }
 
-    /* فوتر کریستالی */
-    footer { 
-      border-top: 1px solid var(--glass-border); 
-      background: rgba(255, 255, 255, 0.75); 
-      backdrop-filter: blur(18px); 
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
-      padding: 65px 24px 45px; 
-      color: var(--text-muted); 
-      font-size: 0.95rem; 
-      margin-top: 80px; 
+      padding: 65px 24px 45px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-top: 70px;
     }
     .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 40px; margin-bottom: 50px; }
     .footer-col h5 { color: var(--text-dark); font-size: 1.05rem; font-weight: 800; margin-bottom: 20px; text-transform: uppercase; }
@@ -402,20 +948,25 @@
     @media (max-width: 900px) {
       .nav-links { display: none; }
       .hamburger { display: block; }
+      .pro-stage { grid-template-columns: 1fr; }
+      .settings-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr 1fr; }
       .topics-grid { grid-template-columns: 1fr; }
-      .content-hero-card, .steps-container, .callout-box, .faq-wrapper-card { padding: 24px; }
-      .tool-container { padding: 35px 20px; }
+      .content-hero-card, .steps-container, .callout-box, .faq-wrapper-card, .quick-answer-box, .guide-table-card { padding: 24px 20px; }
+      .tool-container { padding: 24px 16px; }
+      .tool-title { font-size: 1.75rem; }
     }
     @media (max-width: 600px) {
-      .footer-grid { grid-template-columns: 1fr; }
-      .features-row { grid-template-columns: 1fr; }
+      .footer-grid, .features-row { grid-template-columns: 1fr; }
+      .stats-strip { grid-template-columns: repeat(2, 1fr); }
+      .btn-main { width: 100%; }
+      .btn-sec { flex: 1; }
     }
   </style>
 </head>
 <body>
 
-  <!-- ناوبری شیشه‌ای با لوگوتایپ متحرک -->
+  <!-- Glass Header -->
   <header class="header-nav">
     <div class="nav-inner">
       <a href="/" class="brand-logotype">
@@ -425,16 +976,17 @@
         <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
       </a>
       <nav class="nav-links">
+        <a href="/blog/" class="nav-link">Blog</a>
         <a href="/about" class="nav-link">About App</a>
         <a href="/install" class="nav-link">Installation</a>
         <a href="/troubleshooting" class="nav-link">Troubleshooting</a>
         <a href="/#tools" class="nav-link" style="color: var(--accent); font-weight: 800;">Free Audio Tools</a>
       </nav>
-      <button class="hamburger" id="menuBtn">☰</button>
+      <button class="hamburger" id="menuBtn" aria-label="Open menu">☰</button>
     </div>
   </header>
 
-  <!-- منوی موبایل با لوگوتایپ متحرک -->
+  <!-- Mobile Menu -->
   <div class="overlay" id="overlay"></div>
   <nav class="mobile-menu" id="mobileMenu">
     <a href="/" class="brand-logotype" style="margin-bottom: 20px;">
@@ -443,141 +995,349 @@
       </div>
       <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
     </a>
+    <a href="/blog/" class="nav-link">Blog</a>
     <a href="/about" class="nav-link">About App</a>
     <a href="/install" class="nav-link">Installation</a>
     <a href="/troubleshooting" class="nav-link">Troubleshooting</a>
     <a href="/#tools" class="nav-link" style="color: var(--accent); font-weight: 800;">Free Audio Tools</a>
   </nav>
 
-  <!-- فضای تعاملی ابزار -->
+  <!-- Interactive Online Decibel Meter & Classroom Noise Meter Workspace -->
   <main class="workspace">
-    <div class="tool-container">
-      <h1 class="tool-title">Online Decibel Meter</h1>
-      <p class="tool-desc">Measure ambient room acoustics and real-time environmental sound pressure levels directly through your device microphone. 100% private, browser-based DSP analysis.</p>
-      
-      <div class="status-ring" id="statusRing">
-        <span class="db-value" id="dbDisplay">0</span>
-        <span class="db-unit">dB SPL</span>
+    <div class="tool-container" id="toolCard">
+      <div class="tool-top">
+        <div class="tool-badge">📊 LIVE dBA / dBC METER • CLASSROOM BOUNCING BALLS • CSV LOGGER • ZERO RECORDING</div>
+        <h1 class="tool-title">Online Decibel Meter &amp; Sound Level Meter</h1>
+        <p class="tool-desc">Measure real-time ambient noise, calibrate your device mic, log decibel levels to CSV, or switch to Classroom Mode with bouncing balls, bubbles, and a fullscreen stoplight.</p>
       </div>
-      
-      <button class="btn-main" id="toggleBtn" onclick="toggleMeter()">Start Sound Meter</button>
+
+      <!-- Mode Switcher Tabs -->
+      <div class="view-tabs">
+        <button class="view-tab-btn active" id="tab-pro" onclick="switchView('pro')">📊 Pro Meter &amp; Graph</button>
+        <button class="view-tab-btn" id="tab-classroom" onclick="switchView('classroom')">🏫 Classroom Mode (Balls &amp; Stoplight)</button>
+      </div>
+
+      <!-- VIEW 1: Pro Meter & Live 60s Graph -->
+      <div class="pro-stage" id="proStage">
+        <div class="gauge-card">
+          <div class="gauge-wrap">
+            <canvas id="gaugeCanvas"></canvas>
+            <div class="gauge-center-readout">
+              <div class="db-big" id="dbDisplay">--</div>
+              <div class="db-unit" id="dbUnitLabel">dBA SPL</div>
+            </div>
+          </div>
+          <div class="env-badge" id="envLabel">Ready to Measure</div>
+          <div class="niosh-note" id="nioshNote">Safe limit: &lt; 85 dBA (8 hrs)</div>
+        </div>
+
+        <div class="graph-card">
+          <div class="stats-strip">
+            <div class="stat-pill"><span class="k">Min</span><strong class="v" id="statMin">--</strong></div>
+            <div class="stat-pill"><span class="k">Average</span><strong class="v" id="statAvg">--</strong></div>
+            <div class="stat-pill"><span class="k">Max Peak</span><strong class="v" id="statPeak" style="color: #dc2626;">--</strong></div>
+            <div class="stat-pill"><span class="k">Timer</span><strong class="v" id="statTimer">00:00</strong></div>
+          </div>
+
+          <div class="graph-canvas-wrap">
+            <canvas id="graphCanvas"></canvas>
+          </div>
+
+          <div class="graph-legend">
+            <span>Last 60s sound history</span>
+            <span style="color:#ef4444;">--- 85 dB NIOSH threshold</span>
+            <span id="alarmCountTag">Alerts: 0</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIEW 2: Classroom Noise Meter (Bouncing Balls, Bubbles, Stoplight & Fullscreen) -->
+      <div class="classroom-stage" id="classroomStage">
+        <div class="classroom-bar">
+          <div class="class-sub-tabs">
+            <button class="seg-btn active" id="cvis-balls" onclick="setClassVisual('balls')">⚽ Bouncing Balls</button>
+            <button class="seg-btn" id="cvis-bubbles" onclick="setClassVisual('bubbles')">🫧 Bubbles</button>
+            <button class="seg-btn" id="cvis-stoplight" onclick="setClassVisual('stoplight')">🚦 Stoplight</button>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <span class="class-live-pill"><span id="classDbText">-- dBA</span> • <span id="classStateDot">🟢 Quiet</span></span>
+            <button class="seg-btn" onclick="toggleClassroomFullscreen()">⛶ Fullscreen</button>
+          </div>
+        </div>
+
+        <div class="class-visual-area" id="classVisualArea">
+          <canvas id="classCanvas"></canvas>
+          <div class="stoplight-view" id="stoplightView">
+            <div class="traffic-housing">
+              <div class="traffic-lamp red" id="lampRed"></div>
+              <div class="traffic-lamp yellow" id="lampYellow"></div>
+              <div class="traffic-lamp green lit" id="lampGreen"></div>
+            </div>
+            <div class="stoplight-readout">
+              <div class="stoplight-status" id="stoplightHeading">Quiet &amp; Focused</div>
+              <div class="stoplight-sub" id="stoplightSub">Press Start Sound Meter to monitor classroom volume live.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Primary Control Buttons -->
+      <div class="action-row">
+        <button class="btn-main" id="toggleBtn" onclick="toggleMeter()">🎙️ Start Sound Meter</button>
+        <button class="btn-sec" id="pauseBtn" onclick="togglePause()" disabled>⏸ Pause</button>
+        <button class="btn-sec" id="resetBtn" onclick="resetStats()">↺ Reset</button>
+        <button class="btn-sec btn-csv" id="csvBtn" onclick="downloadCsvLog()" disabled>⬇️ Export Log (.CSV)</button>
+      </div>
+
+      <!-- Calibration, Weighting & Alarm Settings -->
+      <div class="settings-grid">
+        <div class="setting-card">
+          <div class="setting-head">
+            <span class="setting-title">🎚️ Calibration &amp; Weighting</span>
+            <span class="val-pill" id="calBadge">0 dB</span>
+          </div>
+          <input type="range" id="calSlider" min="-20" max="20" step="1" value="0" oninput="updateCalOffset(this.value)">
+          <div class="mini-actions">
+            <div style="display:flex; gap:5px;">
+              <button class="seg-btn active" id="wt-dba" onclick="setWeighting('dBA')">dBA (Ear)</button>
+              <button class="seg-btn" id="wt-dbc" onclick="setWeighting('dBC')">dBC (Bass)</button>
+            </div>
+            <button class="tiny-btn" onclick="autoCalibrateQuiet()" title="Aligns current room level to 30 dB">✨ Quiet Room = 30 dB</button>
+          </div>
+        </div>
+
+        <div class="setting-card">
+          <div class="setting-head">
+            <span class="setting-title">🚨 Too-Loud Alarm Threshold</span>
+            <span class="val-pill" id="alarmBadge">85 dB</span>
+          </div>
+          <input type="range" id="alarmSlider" min="50" max="105" step="1" value="85" oninput="updateAlarmLimit(this.value)">
+          <div class="mini-actions">
+            <label class="check-inline"><input type="checkbox" id="alarmEnableCheck" checked><span>Visual Flash Alert</span></label>
+            <label class="check-inline"><input type="checkbox" id="alarmBeepCheck"><span>Gentle Beep Chime</span></label>
+          </div>
+        </div>
+      </div>
+
+      <div class="status-banner" id="statusBanner"></div>
     </div>
   </main>
 
-  <!-- ردیف باکس‌های ویژگی کلیدی ابزار -->
+  <!-- Key Feature Cards -->
   <section class="features-row">
     <div class="feature-box">
       <span class="f-icon">📊</span>
       <div>
-        <h4>Real-Time FFT Sampling</h4>
-        <p>Calculates continuous Fast Fourier Transform frequency averages via Web Audio nodes.</p>
+        <h4>Real RMS &amp; dBA / dBC</h4>
+        <p>Uses true logarithmic math with raw mic capture (AGC off) for realistic room readings.</p>
+      </div>
+    </div>
+
+    <div class="feature-box">
+      <span class="f-icon">🏫</span>
+      <div>
+        <h4>Classroom Visuals</h4>
+        <p>Keep students on track with Bouncing Balls, Bubbles, or a Fullscreen Stoplight display.</p>
+      </div>
+    </div>
+
+    <div class="feature-box">
+      <span class="f-icon">📝</span>
+      <div>
+        <h4>CSV Noise Logger</h4>
+        <p>Track Min, Avg, and Max peaks over time and export a clean spreadsheet log with one click.</p>
       </div>
     </div>
 
     <div class="feature-box">
       <span class="f-icon">🔒</span>
       <div>
-        <h4>100% Zero-Storage Privacy</h4>
-        <p>No audio clips or voice snippets are ever recorded, saved, or uploaded to servers.</p>
-      </div>
-    </div>
-
-    <div class="feature-box">
-      <span class="f-icon">⚡</span>
-      <div>
-        <h4>Instant Hardware Teardown</h4>
-        <p>Immediately kills microphone tracks and frees sensor hardware the instant you click stop.</p>
-      </div>
-    </div>
-
-    <div class="feature-box">
-      <span class="f-icon">📱</span>
-      <div>
-        <h4>Universal Mobile Support</h4>
-        <p>Works smoothly across Android Chrome, iOS Safari, and desktop laptop microphones.</p>
+        <h4>Zero Audio Recording</h4>
+        <p>Nothing is saved or uploaded—stopping the meter shuts off your mic hardware instantly.</p>
       </div>
     </div>
   </section>
 
-  <!-- تصویر هوش مصنوعی با نام decibel-meter.jpg -->
+  <!-- Main Feature Image (Original filename preserved) -->
   <div class="feature-wrapper">
-    <img src="decibel-meter.jpg" alt="A modern digital sound level decibel meter gauge" class="feature-image">
+    <img src="decibel-meter.jpg" alt="Digital online decibel meter and sound pressure gauge" class="feature-image">
   </div>
 
-  <!-- محتوای سئو و آموزشی به صورت بلوک‌ها و کارت‌های تفکیک‌شده بصری -->
+  <!-- Natural, Human-Written SEO Content -->
   <section class="content-container">
 
-    <!-- کارت معرفی تحلیلی -->
-    <div class="content-hero-card">
-      <h2>The Science of Sound Pressure: Understanding the Decibel (dB) Scale</h2>
-      <p>Acoustic energy is fundamentally physical mechanical vibration traveling through air as alternating waves of atmospheric compression and rarefaction. When discussing loudness, the human auditory system does not interpret changes in sound pressure linearly. If a sound wave doubles in physical atmospheric pressure, your brain does not register it as twice as loud; rather, human perception follows a logarithmic progression. To quantify sound in a manner that mirrors biological human hearing, acoustic scientists utilize the <strong>decibel (dB)</strong> scale.</p>
-      <p style="margin-top: 12px;">The standard reference for airborne acoustics is Sound Pressure Level (SPL), expressed mathematically against the quietest sound a healthy human ear can perceive—the threshold of hearing ($20 \text{ micropascals}$ of pressure, defined as $0\text{ dB SPL}$). Because the scale is logarithmic, an increase of $10\text{ dB}$ represents a tenfold increase in physical acoustic intensity and sounds approximately twice as loud to the human brain. The <strong>MiMusic Online Decibel Meter</strong> taps into your device's microphone via the native Web Audio API, calculating continuous frequency amplitude averages to provide an immediate numerical readout of ambient noise.</p>
+    <!-- Quick Answer Box -->
+    <div class="quick-answer-box">
+      <div class="qa-badge">⚡ Quick Answer</div>
+      <h2>How to Check Sound Levels Online on iPhone, Android, Chromebook, or PC</h2>
+      <p>Tap <strong>Start Sound Meter</strong> above and allow microphone access to see your room's live loudness in decibels (dB) with zero app downloads or sign-ups. Use <strong>Pro Meter</strong> to track Min, Average, and Peak dB on a scrolling 60-second graph and export a <strong>CSV log</strong>—or flip to <strong>Classroom Mode</strong> to display responsive bouncing balls, bubbles, or a traffic stoplight fullscreen on your smartboard.</p>
+      <ul class="qa-points">
+        <li>✅ <strong>iPhone &amp; Android Ready:</strong> Runs locally in Safari and Chrome with zero audio recording</li>
+        <li>✅ <strong>Free for Classrooms:</strong> Bouncing Balls, Bubbles, Stoplight &amp; customizable Too-Loud Alarm</li>
+        <li>✅ <strong>dBA &amp; dBC Modes:</strong> Use dBA for everyday hearing checks or dBC for car audio bass tests</li>
+        <li>✅ <strong>Easy Calibration:</strong> Match a quiet room (30 dB) or reference meter with the offset slider</li>
+      </ul>
     </div>
 
-    <!-- کارت راهنمای گام‌به‌گام همراه تصویر -->
-    <div class="steps-container">
-      <h3>Step-by-Step Guide: How to Measure Ambient Noise</h3>
-      <p style="color: var(--text-muted); font-size: 1.02rem;">Follow these straightforward steps to monitor sound pressure levels in seconds:</p>
+    <!-- Main Practical Explanation (Raw LaTeX completely cleaned up) -->
+    <div class="content-hero-card">
+      <h2>Understanding the Decibel (dB) Scale Without the Jargon</h2>
+      <p>Sound is simply tiny waves of air pressure vibrating against your eardrums. The tricky part is that human hearing doesn't scale in a straight line—if you double the physical energy of a sound, it barely sounds a little louder to your ears. Acoustic engineers use the logarithmic <strong>decibel (dB SPL)</strong> scale to match how we actually perceive volume, starting from <strong>0 dB SPL</strong> (the faintest sound a healthy young ear can detect, equal to 20 micropascals of pressure).</p>
+      <p style="margin-top: 12px;">Because the scale is logarithmic, two small rules make reading a <strong>sound level meter</strong> much easier: every <strong>+3 dB</strong> jump doubles the raw sound energy (which cuts safe hearing exposure time in half), and every <strong>+10 dB</strong> jump packs ten times more energy and sounds roughly twice as loud to your brain. Want a deeper look at how browser meters compare to lab hardware? Check out our full guide on <a href="/blog/decibel-meter-online-guide">how accurate an online decibel meter is and what safe dB levels look like</a>.</p>
+    </div>
 
-      <img src="decibel-guide.jpg" alt="Step by step decibel meter guide" class="tutorial-image">
-      <p class="image-caption">Click Start Sound Meter, grant microphone permission, and view live ambient noise readings.</p>
+    <!-- Step-by-Step Guide (Original image preserved) -->
+    <div class="steps-container">
+      <h3>How to Use This Online Sound Meter in 3 Quick Steps</h3>
+      <p style="color: var(--text-muted); font-size: 1.01rem;">Works in seconds on phones, tablets, Chromebooks, and desktop computers:</p>
+
+      <img src="decibel-guide.jpg" alt="Step-by-step guide to measuring room noise with an online decibel meter" class="tutorial-image">
+      <p class="image-caption">Start the meter, pick Pro or Classroom view, calibrate if needed, and export your CSV log anytime.</p>
 
       <div class="step-cards-grid">
         <div class="step-card">
           <span class="step-badge">Step 1</span>
-          <h4>Activate the Sensor</h4>
-          <p>Tap the "Start Sound Meter" button to initialize the browser's audio input pipeline.</p>
+          <h4>Start &amp; Allow Mic</h4>
+          <p>Tap <strong>Start Sound Meter</strong> and allow temporary microphone access. Your voice is never recorded or sent anywhere.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 2</span>
-          <h4>Grant Permission</h4>
-          <p>When prompted by your browser (Chrome, Safari, Firefox), tap "Allow" to grant temporary microphone access.</p>
+          <h4>Pick Mode &amp; Calibrate</h4>
+          <p>Choose <strong>dBA</strong> for general noise (or <strong>dBC</strong> for bass), and tap <strong>Quiet Room = 30 dB</strong> if your mic reads too high or low.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 3</span>
-          <h4>Monitor Acoustics</h4>
-          <p>Observe the digital meter update in real time as environmental noise enters your device microphone capsule.</p>
+          <h4>Monitor, Alert &amp; Export</h4>
+          <p>Watch live peaks, switch on <strong>Classroom Mode</strong> for visual volume control, or click <strong>Export Log (.CSV)</strong> to save your readings.</p>
         </div>
       </div>
     </div>
 
-    <!-- گرید موضوعی تخصصی دو ستونه -->
+    <!-- Decibel Meter Levels Chart (Covers high-volume 'decibel meter levels' & 'decibel meter chart') -->
+    <div class="guide-table-card">
+      <h3>📈 Decibel Meter Levels Chart (0 dB to 140 dB)</h3>
+      <p class="sub">Use this everyday sound level chart to see what your current reading means for comfort and hearing safety (NIOSH guidelines):</p>
+      <table class="guide-table">
+        <thead>
+          <tr>
+            <th>Sound Level</th>
+            <th>Everyday Example</th>
+            <th>Safe Exposure &amp; Impact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>0 – 20 dB</strong></td>
+            <td>Rustling leaves, quiet breathing, recording booth</td>
+            <td><span class="lvl-tag lvl-safe">Whisper Quiet</span> Completely safe</td>
+          </tr>
+          <tr>
+            <td><strong>30 – 40 dB</strong></td>
+            <td>Quiet bedroom at night, library, soft whisper</td>
+            <td><span class="lvl-tag lvl-safe">Ideal Sleep / Study</span> Restful background level</td>
+          </tr>
+          <tr>
+            <td><strong>50 – 60 dB</strong></td>
+            <td>Normal conversation, quiet office, refrigerator hum</td>
+            <td><span class="lvl-tag lvl-safe">Comfortable</span> Safe all day</td>
+          </tr>
+          <tr>
+            <td><strong>65 – 75 dB</strong></td>
+            <td>Lively classroom group work, vacuum cleaner, TV audio</td>
+            <td><span class="lvl-tag lvl-mod">Moderate</span> Good alarm zone for classrooms (70–75 dB)</td>
+          </tr>
+          <tr>
+            <td><strong>80 – 85 dB</strong></td>
+            <td>Heavy city traffic, blender, noisy restaurant</td>
+            <td><span class="lvl-tag lvl-high">Caution (8 hrs @ 85 dBA)</span> Wear ear protection for long shifts</td>
+          </tr>
+          <tr>
+            <td><strong>90 – 100 dB</strong></td>
+            <td>Lawn mower, power drill, motorcycle, subway train</td>
+            <td><span class="lvl-tag lvl-risk">High Risk (15 min – 2 hrs)</span> Earplugs strongly advised</td>
+          </tr>
+          <tr>
+            <td><strong>105 – 120 dB</strong></td>
+            <td>Live rock concert, nightclub, car horn, siren</td>
+            <td><span class="lvl-tag lvl-risk">Danger (&lt; 5 min)</span> Hearing damage begins fast</td>
+          </tr>
+          <tr>
+            <td><strong>130 – 140 dB</strong></td>
+            <td>Jet takeoff nearby, fireworks close up, gunshot</td>
+            <td><span class="lvl-tag lvl-risk">Pain Threshold</span> Immediate risk of ear injury</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Four Practical Topic Cards -->
     <div class="topics-grid">
       <div class="topic-card">
-        <h3>📊 Everyday Decibel Benchmarks</h3>
-        <p>To contextualize your measurements: gentle breathing registers around 10 dB, a tranquil bedroom sits around 30 dB, and normal conversation averages 60 dB. In contrast, heavy city traffic produces 75–85 dB, while sirens and live rock concerts easily exceed 110–120 dB SPL.</p>
+        <h3>🏫 Free Classroom Noise Meter for Teachers</h3>
+        <p>Keeping a lively classroom at a productive volume without constantly raising your voice is tough. Switch to <strong>Classroom Mode</strong> above and project it fullscreen on a whiteboard or Chromebook: students instantly understand <strong>Bouncing Balls</strong>, <strong>Bubbles</strong>, or the <strong>Stoplight</strong> turning yellow and red when chatter crosses your chosen dB line. Set the alarm around 65 dB for quiet reading or 75 dB for group projects.</p>
       </div>
 
       <div class="topic-card">
-        <h3>🛡️ The 85 dB Safety Threshold</h3>
-        <p>Health organizations (WHO and NIOSH) caution that sustained exposure to sound pressure levels exceeding <strong>85 dBA</strong> causes gradual, permanent stereocilia damage. Because sound energy is logarithmic, every 3 dB increase halves the safe unprotected exposure duration.</p>
+        <h3>🎚️ Calibrating Your Phone &amp; Class 1 vs. Class 2 Meters</h3>
+        <p>Every phone and laptop uses a slightly different microphone capsule. For consistent everyday readings, sit in a calm room and tap <strong>Quiet Room = 30 dB</strong>, or compare side-by-side against a handheld gauge using the <strong>Calibration slider</strong>. Keep in mind that lab-grade <strong>Class 1</strong> (±1 dB) and field <strong>Class 2</strong> (±1.5–2 dB) hardware meters—or wearable <strong>noise dosimeters</strong> that measure an 8-hour work shift—are still required for official OSHA or legal noise reports.</p>
+      </div>
+
+      <div class="topic-card">
+        <h3>🚗 Car Audio, Headphones &amp; dBA vs. dBC</h3>
+        <p>By default, this meter uses <strong>dBA weighting</strong>, which mirrors human hearing sensitivity and is the standard for offices, classrooms, and hearing safety. If you're checking deep subwoofer rumble in a <strong>car audio</strong> setup or testing a loud appliance, switch to <strong>dBC</strong> so low bass frequencies stay included. You can also test your subwoofer sweep with our <a href="/subwoofer-test/">Subwoofer Bass Test</a> or verify your mic capsule works cleanly in our <a href="/mic-tester/">Mic Tester</a>.</p>
+      </div>
+
+      <div class="topic-card">
+        <h3>🛡️ Protecting Your Ears Above 85 dBA</h3>
+        <p>According to NIOSH and WHO hearing guidelines, prolonged exposure above <strong>85 dBA</strong> gradually wears down delicate inner-ear hair cells that don't grow back. Because every 3 dB doubles sound energy, 85 dBA is roughly an 8-hour limit, 88 dBA drops to 4 hours, and 100 dBA is only safe for about 15 minutes. Curious how sharp your high-frequency hearing is right now? Try our quick <a href="/hearing-test/">Online Hearing Test</a> afterward.</p>
       </div>
     </div>
 
-    <!-- باکس هایلایت امنیتی و عدم ضبط صدا -->
+    <!-- Privacy & Zero-Recording Callout -->
     <div class="callout-box">
-      <h3>🔒 Absolute Microphone Confidentiality: Zero Audio Recording</h3>
-      <p>Many downloadable app store meters request full phone storage access, run background processes, and upload audio files to external cloud tracking networks. MiMusic.net adheres to strict client-side sandboxing:</p>
+      <h3>🔒 Zero Audio Recording &amp; Instant Microphone Shutoff</h3>
+      <p>Unlike free mobile decibel apps that ask for storage permissions, run background trackers, or push subscription pop-ups, MiMusic.net keeps your microphone strictly inside your browser sandbox:</p>
       <ul>
-        <li><strong>No Audio Recording:</strong> Microphone inputs are mapped purely to an in-memory <code>AnalyserNode</code> for instantaneous mathematical level calculations.</li>
-        <li><strong>Zero Data Transmission:</strong> Not a single audio frame is written to disk, cached, or transmitted over the internet.</li>
-        <li><strong>Instant Hardware Power-Down:</strong> Stopping the meter immediately shuts off device microphone tracks and turns off your phone's privacy dot indicator.</li>
+        <li><strong>Nothing Recorded:</strong> Live sound is converted to numbers in temporary RAM and discarded milliseconds later—no audio clip is ever stored.</li>
+        <li><strong>Zero Uploads:</strong> Not a single byte of microphone audio ever leaves your phone, Chromebook, or PC.</li>
+        <li><strong>Clean Hardware Release:</strong> Hitting Stop immediately terminates the browser mic stream so your phone's green or orange mic indicator turns right off.</li>
       </ul>
     </div>
 
-    <!-- کارت سوالات متداول آکاردئونی -->
+    <!-- FAQ Accordion (9 Natural Questions) -->
     <div class="faq-wrapper-card">
       <h2 style="font-size: 1.8rem; font-weight: 900; color: var(--text-dark); margin-bottom: 10px;">Frequently Asked Questions</h2>
       <div class="faq-container">
+
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
-            <span>How accurate is a browser decibel meter compared to professional hardware?</span>
+            <span>How accurate is an online decibel meter compared to professional hardware?</span>
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>Our tool provides an excellent relative estimate of environmental noise levels. However, dedicated Type 1 and Type 2 sound level meters feature factory-calibrated pre-polarized capsules. Consumer smartphones incorporate automatic gain control (AGC) and noise-suppression chips that can compress extreme peaks above 95 dB.</p>
+            <p>Once calibrated, a browser meter gives a solid everyday estimate between roughly 30 dB and 95 dB—plenty for classrooms, apartments, offices, and personal ear-safety checks. Dedicated Class 1 and Class 2 handheld sound level meters use calibrated condenser microphones that won't clip on extreme 110+ dB industrial noise, so use certified hardware for legal or workplace compliance.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How do I calibrate an online decibel meter on my iPhone, Android, or PC?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Go into a quiet room and tap the <strong>Quiet Room = 30 dB</strong> button while the meter is running, or place your device next to a calibrated handheld decibel meter and slide the <strong>Calibration Offset</strong> (-20 to +20 dB) until both readings line up.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How can teachers use this as a free classroom noise meter (with bouncing balls and alarm)?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Click <strong>Classroom Mode</strong> at the top of the tool, pick <strong>Bouncing Balls</strong>, <strong>Bubbles</strong>, or <strong>Stoplight</strong>, set the alarm threshold (usually 65–75 dB depending on the activity), and click <strong>Fullscreen</strong> to display it on a classroom smartboard. No logins, student data, or installs needed.</p>
           </div>
         </div>
 
@@ -587,7 +1347,37 @@
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>Never. The microphone stream is processed strictly in temporary device RAM to calculate real-time frequency amplitudes. No recordings are saved, cached, or transmitted to any remote servers.</p>
+            <p>Never. Your browser only reads raw signal levels in memory to calculate live dB numbers. No audio is recorded, cached, or uploaded anywhere, and the CSV export only contains numeric timestamps and decibel values.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>What is the difference between a sound level meter and a noise dosimeter (and Class 1 vs Class 2)?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>A <strong>sound level meter</strong> measures how loud a location is right now, whereas a <strong>noise dosimeter</strong> clips near a worker's ear to add up their cumulative noise exposure across an entire 8-hour shift. <strong>Class 1</strong> meters are lab-grade (±1 dB tolerance) while <strong>Class 2</strong> meters are general field meters (±1.5 to 2 dB tolerance).</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Can I use an online decibel meter to test car audio bass or headphones?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes for quick checks. For <strong>car audio</strong> subwoofers, switch weighting to <strong>dBC</strong> so deep bass isn't rolled off—just remember that built-in smartphone mics usually saturate around 100–105 dB. For headphones, holding an earcup near your mic in a quiet room gives a rough sense of whether you're listening dangerously loud.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>What do dBA and dBC mean, and which setting should I choose?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p><strong>dBA</strong> filters out very deep bass to mirror how human ears actually judge loudness—use dBA for classrooms, home noise, offices, and NIOSH ear-safety checks. <strong>dBC</strong> keeps low bass frequencies intact, which is better for engines, subwoofers, and loud concerts.</p>
           </div>
         </div>
 
@@ -597,7 +1387,7 @@
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>Audiologists recommend wearing hearing protection (such as high-fidelity earplugs or industrial earmuffs) in any environment that consistently registers at or above 85 dB SPL, especially during concerts, motorsport events, or when operating power tools.</p>
+            <p>Audiologists and NIOSH recommend ear protection whenever sustained noise hits <strong>85 dBA</strong> or higher—especially at concerts, sports arenas, or while running lawn equipment and power tools.</p>
           </div>
         </div>
 
@@ -607,21 +1397,22 @@
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>Every device utilizes different microphone capsule hardware, analog-to-digital converters (ADCs), and internal preamplifiers. Microphones calibrated for voice calls naturally filter sub-bass rumbles differently than laptop array microphones.</p>
+            <p>Every phone and laptop uses a different microphone capsule, preamp gain, and operating-system audio driver. Even two devices side by side can differ by 4 to 8 dB before calibration. If a phone microphone sounds muffled or clogged with dust, check our <a href="/speaker-cleaner/">Speaker Cleaner</a> and <a href="/mic-tester/">Mic Tester</a>.</p>
           </div>
         </div>
+
       </div>
     </div>
 
-    <!-- Related Blog Guide -->
+    <!-- Related Blog Guide (Original link preserved) -->
     <div class="callout-box" style="margin-top: 26px; margin-bottom: 0;">
       <h3>📚 Related Engineering Guide</h3>
-      <p style="margin-bottom: 0;">Want to understand the logarithmic decibel scale and see how browser sound meters compare to calibrated hardware gauges? Read our full guide: <a href="/blog/decibel-meter-online-guide" style="color: var(--accent); font-weight: 800; text-decoration: underline;">How Accurate Is an Online Decibel Meter? Understanding Safe Sound Levels (dB) &rarr;</a></p>
+      <p style="margin-bottom: 0;">Want to dig deeper into how the decibel scale works and how browser sound meters compare to calibrated hardware gauges? Read our full guide: <a href="/blog/decibel-meter-online-guide" style="text-decoration: underline;">How Accurate Is an Online Decibel Meter? Understanding Safe Sound Levels (dB) &rarr;</a></p>
     </div>
 
   </section>
 
-  <!-- فوتر کریستالی با لوگوتایپ متحرک -->
+  <!-- Global Footer (Email kept as info@mimusic.net, clean URLs without .html) -->
   <footer>
     <div class="footer-grid">
       <div class="footer-col">
@@ -640,21 +1431,24 @@
           <li><a href="/volume-booster/">Volume Booster</a></li>
           <li><a href="/speaker-cleaner/">Speaker Cleaner</a></li>
           <li><a href="/8d-audio/">8D Spatial Audio</a></li>
-          <li><a href="/pitch-shifter/">Pitch & Tempo</a></li>
+          <li><a href="/pitch-shifter/">Pitch &amp; Tempo</a></li>
+          <li><a href="/audio-trimmer/">Audio Trimmer</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h5>Analysis & Fixes</h5>
+        <h5>Analysis &amp; Fixes</h5>
         <ul>
-          <li><a href="/vocal-clarity/">Vocal Clarity</a></li>
-          <li><a href="/video-to-audio/">Video to Audio</a></li>
-          <li><a href="/decibel-meter/" style="color: var(--accent);">Decibel Meter</a></li>
+          <li><a href="/decibel-meter/" style="color: var(--accent); font-weight: 700;">Decibel Meter</a></li>
           <li><a href="/hearing-test/">Hearing Test</a></li>
+          <li><a href="/mic-tester/">Mic Tester</a></li>
+          <li><a href="/subwoofer-test/">Subwoofer Test</a></li>
+          <li><a href="/video-to-audio/">Video to Audio</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h5>Legal & Resources</h5>
+        <h5>Legal &amp; Resources</h5>
         <ul>
+          <li><a href="/blog/" style="color: var(--accent); font-weight: 700;">Blog Articles</a></li>
           <li><a href="/privacy">Privacy Policy</a></li>
           <li><a href="/terms">Terms of Service</a></li>
           <li><a href="/contact">Contact Us</a></li>
@@ -667,8 +1461,9 @@
     </div>
   </footer>
 
-  <!-- اسکریپت‌های منو و دسی‌بل‌متر -->
+  <!-- Client-Side Logarithmic RMS Decibel Meter, Classroom Visuals & CSV Logger Engine -->
   <script>
+    // Mobile Menu & FAQ
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     const overlay = document.getElementById('overlay');
@@ -677,73 +1472,750 @@
       mobileMenu.classList.toggle('open');
       overlay.classList.toggle('active');
     }
-
     menuBtn.addEventListener('click', toggleMenu);
     overlay.addEventListener('click', toggleMenu);
+    function toggleFaq(button) { button.parentElement.classList.toggle('active'); }
 
-    function toggleFaq(button) {
-      const item = button.parentElement;
-      item.classList.toggle('active');
-    }
-
+    // Audio & Meter State
     let audioCtx = null;
     let micStream = null;
+    let micSource = null;
+    let hpFilter = null;
+    let presenceFilter = null;
     let analyser = null;
+    let floatBuf = null;
+    let byteBuf = null;
+
     let isRunning = false;
-    let animationId = null;
+    let isPaused = false;
+    let activeView = 'pro'; // pro | classroom
+    let classVisual = 'balls'; // balls | bubbles | stoplight
+    let weighting = 'dBA'; // dBA | dBC
+    let calOffset = 0;
+    let alarmLimit = 85;
 
-    function toggleMeter() {
-      const btn = document.getElementById('toggleBtn');
-      const ring = document.getElementById('statusRing');
-      const display = document.getElementById('dbDisplay');
+    let smoothedDb = 0;
+    let lastRawUnCalDb = 30;
+    let minDb = Infinity;
+    let peakDb = -Infinity;
+    let sumDb = 0;
+    let sampleCount = 0;
+    let alertCount = 0;
+    let wasOverAlarm = false;
+    let lastBeepTs = 0;
+    let ignoreUntilTs = 0;
 
-      if (!isRunning) {
-        navigator.mediaDevices.getUserMedia({ audio: true, video: false }).then(stream => {
-          micStream = stream;
-          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-          const source = audioCtx.createMediaStreamSource(stream);
-          analyser = audioCtx.createAnalyser();
-          analyser.fftSize = 512;
-          source.connect(analyser);
+    let sessionStartMs = 0;
+    let elapsedBaseSec = 0;
+    let lastLogSec = -1;
+    let historyDb = []; // up to 180 points (~60s at 3 samples/sec)
+    let lastHistTs = 0;
+    let csvRows = [];
+    let animId = null;
 
-          isRunning = true;
-          btn.textContent = "Stop Meter";
-          btn.classList.add('stop');
-          ring.classList.add('active');
+    // Classroom Physics Particles (Balls & Bubbles)
+    const BALL_COLORS = ['#4f46e5', '#3b82f6', '#10b981', '#f59e0b', '#ec4899', '#8b5cf6', '#06b6d4', '#f97316'];
+    let particles = [];
 
-          const dataArray = new Uint8Array(analyser.frequencyBinCount);
-          function updateMeter() {
-            if (!isRunning) return;
-            analyser.getByteFrequencyData(dataArray);
-            let sum = 0;
-            for(let i = 0; i < dataArray.length; i++) {
-              sum += dataArray[i];
-            }
-            let average = sum / dataArray.length;
-            let db = Math.round(average * (100 / 255));
-            display.textContent = db;
-            animationId = requestAnimationFrame(updateMeter);
-          }
-          updateMeter();
-        }).catch(err => {
-          alert("Microphone access denied or not supported by your browser.");
-          console.error(err);
+    function initParticles(w, h) {
+      particles = [];
+      const count = 24;
+      for (let i = 0; i < count; i++) {
+        const r = 12 + (i % 4) * 4;
+        particles.push({
+          x: r + Math.random() * Math.max(40, w - r * 2),
+          y: h - r - Math.random() * 20,
+          vx: (Math.random() - 0.5) * 1.8,
+          vy: 0,
+          r,
+          color: BALL_COLORS[i % BALL_COLORS.length]
         });
-      } else {
-        isRunning = false;
-        cancelAnimationFrame(animationId);
-        if (micStream) {
-          micStream.getTracks().forEach(track => track.stop());
-        }
-        if (audioCtx) {
-          audioCtx.close();
-        }
-        btn.textContent = "Start Sound Meter";
-        btn.classList.remove('stop');
-        ring.classList.remove('active');
-        display.textContent = "0";
       }
     }
+
+    // View Switching
+    function switchView(view) {
+      activeView = view;
+      document.getElementById('tab-pro').classList.toggle('active', view === 'pro');
+      document.getElementById('tab-classroom').classList.toggle('active', view === 'classroom');
+      document.getElementById('proStage').style.display = view === 'pro' ? 'grid' : 'none';
+      document.getElementById('classroomStage').classList.toggle('show', view === 'classroom');
+
+      // Helpful default alarm threshold when switching into Classroom Mode if untouched
+      if (view === 'classroom' && alarmLimit === 85 && !isRunning) {
+        document.getElementById('alarmSlider').value = 72;
+        updateAlarmLimit(72);
+      }
+
+      requestAnimationFrame(() => {
+        if (view === 'pro') {
+          drawGauge(isRunning ? smoothedDb : 0);
+          drawGraph();
+        } else {
+          resizeClassCanvas();
+          renderClassVisual(isRunning ? smoothedDb : 30);
+        }
+      });
+    }
+
+    function setClassVisual(mode) {
+      classVisual = mode;
+      ['balls', 'bubbles', 'stoplight'].forEach(m => {
+        const el = document.getElementById('cvis-' + m);
+        if (el) el.classList.toggle('active', m === mode);
+      });
+      const isStop = mode === 'stoplight';
+      document.getElementById('classCanvas').style.display = isStop ? 'none' : 'block';
+      document.getElementById('stoplightView').classList.toggle('show', isStop);
+      if (!isStop) resizeClassCanvas();
+    }
+
+    function toggleClassroomFullscreen() {
+      const stage = document.getElementById('classroomStage');
+      if (!document.fullscreenElement) {
+        if (stage.requestFullscreen) stage.requestFullscreen().catch(() => {});
+        else if (stage.webkitRequestFullscreen) stage.webkitRequestFullscreen();
+      } else {
+        if (document.exitFullscreen) document.exitFullscreen();
+      }
+    }
+
+    document.addEventListener('fullscreenchange', () => {
+      setTimeout(() => resizeClassCanvas(), 120);
+    });
+
+    function updateCalOffset(val) {
+      calOffset = parseInt(val, 10) || 0;
+      document.getElementById('calBadge').textContent = (calOffset > 0 ? '+' : '') + calOffset + ' dB';
+    }
+
+    function autoCalibrateQuiet() {
+      if (!isRunning) {
+        showStatus("🎙️ Tap Start Sound Meter first, wait 2 seconds in a quiet room, then click Quiet Room = 30 dB.");
+        return;
+      }
+      const needed = Math.round(30 - lastRawUnCalDb);
+      const clamped = Math.max(-20, Math.min(20, needed));
+      document.getElementById('calSlider').value = clamped;
+      updateCalOffset(clamped);
+      showStatus(`✨ Calibrated offset to ${clamped > 0 ? '+' : ''}${clamped} dB to match a 30 dB quiet room.`);
+    }
+
+    function setWeighting(w) {
+      weighting = w;
+      document.getElementById('wt-dba').classList.toggle('active', w === 'dBA');
+      document.getElementById('wt-dbc').classList.toggle('active', w === 'dBC');
+      document.getElementById('dbUnitLabel').textContent = `${w} SPL`;
+      applyWeightingFilters();
+    }
+
+    function applyWeightingFilters() {
+      if (!audioCtx || !hpFilter || !presenceFilter) return;
+      const now = audioCtx.currentTime;
+      if (weighting === 'dBA') {
+        // Approximate A-weighting: roll off sub-bass below ~200 Hz + mild ear-canal presence peak
+        hpFilter.frequency.setTargetAtTime(210, now, 0.03);
+        presenceFilter.gain.setTargetAtTime(2.5, now, 0.03);
+      } else {
+        // Approximate C-weighting: nearly flat down into deep subwoofer bass
+        hpFilter.frequency.setTargetAtTime(30, now, 0.03);
+        presenceFilter.gain.setTargetAtTime(0.0, now, 0.03);
+      }
+    }
+
+    function updateAlarmLimit(val) {
+      alarmLimit = parseInt(val, 10) || 85;
+      document.getElementById('alarmBadge').textContent = `${alarmLimit} dB`;
+      if (activeView === 'pro') drawGraph();
+    }
+
+    function showStatus(msg) {
+      const el = document.getElementById('statusBanner');
+      el.style.display = 'block';
+      el.textContent = msg;
+    }
+
+    // Start / Stop Meter
+    async function toggleMeter() {
+      if (isRunning) stopMeter();
+      else await startMeter();
+    }
+
+    async function startMeter() {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        showStatus("⚠️ Your browser doesn't support microphone input here. Try Chrome, Safari, Edge, or Firefox over HTTPS.");
+        return;
+      }
+
+      try {
+        // Request raw microphone without browser AGC / noise suppression for real SPL math
+        try {
+          micStream = await navigator.mediaDevices.getUserMedia({
+            audio: {
+              echoCancellation: false,
+              noiseSuppression: false,
+              autoGainControl: false
+            },
+            video: false
+          });
+        } catch (constraintErr) {
+          micStream = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
+        }
+
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') await audioCtx.resume();
+
+        micSource = audioCtx.createMediaStreamSource(micStream);
+
+        hpFilter = audioCtx.createBiquadFilter();
+        hpFilter.type = 'highpass';
+        hpFilter.Q.value = 0.7;
+
+        presenceFilter = audioCtx.createBiquadFilter();
+        presenceFilter.type = 'peaking';
+        presenceFilter.frequency.value = 2600;
+        presenceFilter.Q.value = 0.8;
+
+        analyser = audioCtx.createAnalyser();
+        analyser.fftSize = 2048;
+        analyser.smoothingTimeConstant = 0.2;
+
+        micSource.connect(hpFilter);
+        hpFilter.connect(presenceFilter);
+        presenceFilter.connect(analyser);
+        applyWeightingFilters();
+
+        floatBuf = new Float32Array(analyser.fftSize);
+        byteBuf = new Uint8Array(analyser.fftSize);
+
+        isRunning = true;
+        isPaused = false;
+        sessionStartMs = performance.now();
+        lastHistTs = 0;
+
+        const btn = document.getElementById('toggleBtn');
+        btn.textContent = "⏹ Stop Meter";
+        btn.classList.add('stop');
+        document.getElementById('pauseBtn').disabled = false;
+        document.getElementById('pauseBtn').textContent = "⏸ Pause";
+        document.getElementById('csvBtn').disabled = false;
+
+        showStatus("🎙️ Live monitoring active — nothing is being recorded or uploaded.");
+        if (activeView === 'classroom') resizeClassCanvas();
+        meterLoop();
+      } catch (err) {
+        console.error("Mic error:", err);
+        showStatus("⚠️ Microphone permission denied. Please allow mic access in your browser address bar and try again.");
+      }
+    }
+
+    function stopMeter() {
+      isRunning = false;
+      isPaused = false;
+      if (animId) { cancelAnimationFrame(animId); animId = null; }
+
+      if (micStream) {
+        micStream.getTracks().forEach(track => track.stop());
+        micStream = null;
+      }
+      if (audioCtx) {
+        try { audioCtx.close(); } catch (e) {}
+        audioCtx = null;
+      }
+
+      document.getElementById('toolCard').classList.remove('alarm-flash');
+      const btn = document.getElementById('toggleBtn');
+      btn.textContent = "🎙️ Start Sound Meter";
+      btn.classList.remove('stop');
+      document.getElementById('pauseBtn').disabled = true;
+      document.getElementById('pauseBtn').textContent = "⏸ Pause";
+      showStatus("🔒 Microphone released. Click Export Log (.CSV) if you want to keep your session data.");
+    }
+
+    function togglePause() {
+      if (!isRunning) return;
+      isPaused = !isPaused;
+      if (isPaused) {
+        elapsedBaseSec += (performance.now() - sessionStartMs) / 1000;
+        document.getElementById('pauseBtn').textContent = "▶ Resume";
+        document.getElementById('toolCard').classList.remove('alarm-flash');
+      } else {
+        sessionStartMs = performance.now();
+        document.getElementById('pauseBtn').textContent = "⏸ Pause";
+      }
+    }
+
+    function resetStats() {
+      minDb = Infinity;
+      peakDb = -Infinity;
+      sumDb = 0;
+      sampleCount = 0;
+      alertCount = 0;
+      wasOverAlarm = false;
+      elapsedBaseSec = 0;
+      sessionStartMs = performance.now();
+      lastLogSec = -1;
+      historyDb = [];
+      csvRows = [];
+
+      document.getElementById('statMin').textContent = '--';
+      document.getElementById('statAvg').textContent = '--';
+      document.getElementById('statPeak').textContent = '--';
+      document.getElementById('statTimer').textContent = '00:00';
+      document.getElementById('alarmCountTag').textContent = 'Alerts: 0';
+      if (!isRunning) {
+        document.getElementById('dbDisplay').textContent = '--';
+        document.getElementById('envLabel').textContent = 'Ready to Measure';
+        document.getElementById('envLabel').className = 'env-badge';
+        document.getElementById('csvBtn').disabled = true;
+        drawGauge(0);
+      }
+      drawGraph();
+    }
+
+    // Gentle non-startling alarm chime (with self-trigger immunity)
+    function playGentleAlarmBeep() {
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const g = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(880, now);
+      g.gain.setValueAtTime(0.001, now);
+      g.gain.linearRampToValueAtTime(0.18, now + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+      osc.connect(g);
+      g.connect(audioCtx.destination);
+      osc.start(now);
+      osc.stop(now + 0.26);
+      ignoreUntilTs = performance.now() + 450;
+    }
+
+    function classifyEnvironment(db) {
+      if (db < 35) return { text: 'Quiet Room / Library', cls: '', niosh: 'Safe: Restful quiet environment' };
+      if (db < 55) return { text: 'Calm Office / Home', cls: '', niosh: 'Safe: Comfortable all day' };
+      if (db < 70) return { text: 'Normal Conversation', cls: 'mid', niosh: 'Safe: Normal speech level' };
+      if (db < 85) return { text: 'Busy Traffic / Loud Room', cls: 'loud', niosh: 'Moderate: Watch fatigue over hours' };
+      if (db < 95) return { text: 'Loud — Ear Protection Advised', cls: 'danger', niosh: 'NIOSH: ~1–8 hrs max unprotected' };
+      if (db < 105) return { text: 'Very Loud — Hearing Risk', cls: 'danger', niosh: 'NIOSH: < 15–30 min safe limit' };
+      return { text: 'Dangerously Loud!', cls: 'danger', niosh: 'NIOSH: Immediate ear protection!' };
+    }
+
+    // Main Real-Time Measurement Loop
+    function meterLoop() {
+      if (!isRunning) return;
+      const nowMs = performance.now();
+
+      if (!isPaused && analyser) {
+        let rms = 0;
+        if (typeof analyser.getFloatTimeDomainData === 'function') {
+          analyser.getFloatTimeDomainData(floatBuf);
+          let sumSq = 0;
+          for (let i = 0; i < floatBuf.length; i++) sumSq += floatBuf[i] * floatBuf[i];
+          rms = Math.sqrt(sumSq / floatBuf.length);
+        } else {
+          analyser.getByteTimeDomainData(byteBuf);
+          let sumSq = 0;
+          for (let i = 0; i < byteBuf.length; i++) {
+            const v = (byteBuf[i] - 128) / 128;
+            sumSq += v * v;
+          }
+          rms = Math.sqrt(sumSq / byteBuf.length);
+        }
+
+        // Convert dBFS to realistic approximate dB SPL (typical consumer mic full-scale ~100 dB SPL)
+        const dbfs = 20 * Math.log10(Math.max(rms, 1e-6));
+        const uncalSpl = Math.max(15, Math.min(125, dbfs + 100));
+
+        if (nowMs >= ignoreUntilTs) {
+          lastRawUnCalDb = uncalSpl;
+          const targetDb = Math.max(15, Math.min(130, uncalSpl + calOffset));
+          // Fast attack, smooth decay (IEC "Fast" response feel)
+          const alpha = targetDb > smoothedDb ? 0.34 : 0.14;
+          smoothedDb = sampleCount === 0 ? targetDb : (smoothedDb * (1 - alpha) + targetDb * alpha);
+
+          // Update session stats
+          sampleCount++;
+          if (smoothedDb < minDb) minDb = smoothedDb;
+          if (smoothedDb > peakDb) peakDb = smoothedDb;
+          sumDb += smoothedDb;
+          const avgDb = sumDb / sampleCount;
+
+          const elapsedSec = elapsedBaseSec + (nowMs - sessionStartMs) / 1000;
+          const roundedDb = Math.round(smoothedDb);
+
+          // Update DOM readouts
+          document.getElementById('dbDisplay').textContent = roundedDb;
+          document.getElementById('statMin').textContent = `${Math.round(minDb)} dB`;
+          document.getElementById('statAvg').textContent = `${Math.round(avgDb)} dB`;
+          document.getElementById('statPeak').textContent = `${Math.round(peakDb)} dB`;
+          document.getElementById('statTimer').textContent = formatTime(elapsedSec);
+
+          const env = classifyEnvironment(smoothedDb);
+          const envEl = document.getElementById('envLabel');
+          envEl.textContent = env.text;
+          envEl.className = 'env-badge' + (env.cls ? ' ' + env.cls : '');
+          document.getElementById('nioshNote').textContent = env.niosh;
+
+          // Too-Loud Alarm Check
+          const isOver = smoothedDb >= alarmLimit;
+          const flashOn = document.getElementById('alarmEnableCheck').checked;
+          const beepOn = document.getElementById('alarmBeepCheck').checked;
+          document.getElementById('toolCard').classList.toggle('alarm-flash', isOver && flashOn);
+
+          if (isOver && !wasOverAlarm) {
+            alertCount++;
+            document.getElementById('alarmCountTag').textContent = `Alerts: ${alertCount}`;
+          }
+          if (isOver && beepOn && (nowMs - lastBeepTs > 4000)) {
+            lastBeepTs = nowMs;
+            playGentleAlarmBeep();
+          }
+          wasOverAlarm = isOver;
+
+          // Push graph sample ~3 times/sec
+          if (nowMs - lastHistTs >= 330) {
+            lastHistTs = nowMs;
+            historyDb.push(smoothedDb);
+            if (historyDb.length > 180) historyDb.shift();
+          }
+
+          // Log 1 row per second to CSV buffer
+          const wholeSec = Math.floor(elapsedSec);
+          if (wholeSec > lastLogSec) {
+            lastLogSec = wholeSec;
+            const timeStr = new Date().toLocaleTimeString();
+            csvRows.push([
+              timeStr,
+              wholeSec,
+              smoothedDb.toFixed(1),
+              weighting,
+              env.text.replace(/,/g, ''),
+              minDb.toFixed(1),
+              avgDb.toFixed(1),
+              peakDb.toFixed(1)
+            ]);
+          }
+
+          // Render Active View
+          if (activeView === 'pro') {
+            drawGauge(smoothedDb);
+            drawGraph();
+          } else {
+            renderClassVisual(smoothedDb);
+          }
+        }
+      }
+
+      animId = requestAnimationFrame(meterLoop);
+    }
+
+    // Arc Gauge Canvas (Pro View)
+    function drawGauge(db) {
+      const canvas = document.getElementById('gaugeCanvas');
+      if (!canvas) return;
+      const w = 182, h = 148;
+      const dpr = window.devicePixelRatio || 1;
+      if (canvas.width !== w * dpr || canvas.height !== h * dpr) {
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+      }
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, w, h);
+
+      const cx = w / 2;
+      const cy = 96;
+      const r = 74;
+      const startAng = Math.PI * 0.8;
+      const endAng = Math.PI * 2.2;
+      const span = endAng - startAng;
+
+      // Track arc
+      ctx.beginPath();
+      ctx.arc(cx, cy, r, startAng, endAng);
+      ctx.strokeStyle = '#e2e8f0';
+      ctx.lineWidth = 14;
+      ctx.lineCap = 'round';
+      ctx.stroke();
+
+      // Active arc
+      const pct = Math.max(0, Math.min(1, db / 120));
+      if (pct > 0.005) {
+        let color = '#10b981';
+        if (db >= 85) color = '#ef4444';
+        else if (db >= 70) color = '#f97316';
+        else if (db >= 55) color = '#f59e0b';
+
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, startAng, startAng + span * pct);
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 14;
+        ctx.lineCap = 'round';
+        ctx.stroke();
+      }
+    }
+
+    // 60-Second Scrolling History Graph Canvas
+    function drawGraph() {
+      const canvas = document.getElementById('graphCanvas');
+      if (!canvas) return;
+      const wrap = canvas.parentElement;
+      const w = wrap.clientWidth || 480;
+      const h = wrap.clientHeight || 128;
+      const dpr = window.devicePixelRatio || 1;
+      if (canvas.width !== w * dpr || canvas.height !== h * dpr) {
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+      }
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, w, h);
+
+      const yForDb = val => h - (Math.max(0, Math.min(120, val)) / 120) * (h - 16) - 8;
+
+      // Horizontal reference lines (30, 60, 85, 100 dB)
+      [30, 60, 85, 100].forEach(lvl => {
+        const y = yForDb(lvl);
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(w, y);
+        if (lvl === 85) {
+          ctx.strokeStyle = 'rgba(239, 68, 68, 0.45)';
+          ctx.setLineDash([4, 4]);
+          ctx.lineWidth = 1.5;
+        } else {
+          ctx.strokeStyle = 'rgba(148, 163, 184, 0.22)';
+          ctx.setLineDash([]);
+          ctx.lineWidth = 1;
+        }
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        ctx.fillStyle = lvl === 85 ? '#dc2626' : '#94a3b8';
+        ctx.font = '700 10px ui-monospace, monospace';
+        ctx.fillText(`${lvl}`, 4, y - 3);
+      });
+
+      // Alarm line if different from 85
+      if (alarmLimit !== 85) {
+        const ay = yForDb(alarmLimit);
+        ctx.beginPath();
+        ctx.moveTo(0, ay);
+        ctx.lineTo(w, ay);
+        ctx.strokeStyle = 'rgba(245, 158, 11, 0.65)';
+        ctx.setLineDash([3, 3]);
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+        ctx.setLineDash([]);
+      }
+
+      if (historyDb.length < 2) return;
+
+      const stepX = w / 179;
+      const startX = w - (historyDb.length - 1) * stepX;
+
+      // Gradient fill beneath line
+      const grad = ctx.createLinearGradient(0, 0, 0, h);
+      grad.addColorStop(0, 'rgba(79, 70, 229, 0.3)');
+      grad.addColorStop(1, 'rgba(79, 70, 229, 0.02)');
+
+      ctx.beginPath();
+      ctx.moveTo(startX, h);
+      for (let i = 0; i < historyDb.length; i++) {
+        ctx.lineTo(startX + i * stepX, yForDb(historyDb[i]));
+      }
+      ctx.lineTo(startX + (historyDb.length - 1) * stepX, h);
+      ctx.closePath();
+      ctx.fillStyle = grad;
+      ctx.fill();
+
+      // Main line
+      ctx.beginPath();
+      for (let i = 0; i < historyDb.length; i++) {
+        const x = startX + i * stepX;
+        const y = yForDb(historyDb[i]);
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = '#4f46e5';
+      ctx.lineWidth = 2.4;
+      ctx.lineJoin = 'round';
+      ctx.stroke();
+    }
+
+    // Classroom Visuals (Bouncing Balls, Bubbles & Stoplight)
+    function resizeClassCanvas() {
+      const area = document.getElementById('classVisualArea');
+      const canvas = document.getElementById('classCanvas');
+      if (!area || !canvas) return;
+      const w = area.clientWidth || 600;
+      const h = area.clientHeight || 255;
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+      if (particles.length === 0) initParticles(w, h);
+    }
+
+    function renderClassVisual(db) {
+      const rounded = Math.round(db);
+      document.getElementById('classDbText').textContent = `${rounded} ${weighting}`;
+
+      const warnStart = Math.max(45, alarmLimit - 12);
+      const isRed = db >= alarmLimit;
+      const isYellow = !isRed && db >= warnStart;
+
+      const dotEl = document.getElementById('classStateDot');
+      if (isRed) dotEl.textContent = '🔴 Too Loud!';
+      else if (isYellow) dotEl.textContent = '🟡 Getting Loud';
+      else dotEl.textContent = '🟢 Quiet';
+
+      if (classVisual === 'stoplight') {
+        document.getElementById('lampRed').classList.toggle('lit', isRed);
+        document.getElementById('lampYellow').classList.toggle('lit', isYellow);
+        document.getElementById('lampGreen').classList.toggle('lit', !isRed && !isYellow);
+
+        const hEl = document.getElementById('stoplightHeading');
+        const sEl = document.getElementById('stoplightSub');
+        if (isRed) {
+          hEl.textContent = 'Too Loud — Voices Down!';
+          hEl.style.color = '#dc2626';
+          sEl.textContent = `Volume reached ${rounded} dB (limit: ${alarmLimit} dB).`;
+        } else if (isYellow) {
+          hEl.textContent = 'Getting a Bit Noisy';
+          hEl.style.color = '#d97706';
+          sEl.textContent = `Currently at ${rounded} dB — keep voices below ${alarmLimit} dB.`;
+        } else {
+          hEl.textContent = 'Great Job — Quiet & Focused';
+          hEl.style.color = '#16a34a';
+          sEl.textContent = `Steady at ${rounded} dB (alarm threshold: ${alarmLimit} dB).`;
+        }
+        return;
+      }
+
+      // Physics Canvas (Bouncing Balls or Floating Bubbles)
+      const canvas = document.getElementById('classCanvas');
+      const area = document.getElementById('classVisualArea');
+      if (!canvas || !area) return;
+      const w = area.clientWidth || 600;
+      const h = area.clientHeight || 255;
+      const dpr = window.devicePixelRatio || 1;
+      if (canvas.width !== w * dpr || canvas.height !== h * dpr) {
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+      }
+      if (particles.length === 0) initParticles(w, h);
+
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, w, h);
+
+      // Subtle background tint when loud
+      if (isRed) {
+        ctx.fillStyle = 'rgba(254, 226, 226, 0.55)';
+        ctx.fillRect(0, 0, w, h);
+      }
+
+      // Normalize sound energy above 35 dB
+      const energy = Math.max(0, Math.min(1.5, (db - 35) / Math.max(20, alarmLimit - 30)));
+      const gravity = classVisual === 'bubbles' ? 0.14 : 0.48;
+      const bounceRest = classVisual === 'bubbles' ? 0.72 : 0.76;
+
+      for (let i = 0; i < particles.length; i++) {
+        const p = particles[i];
+        if (energy > 0.08 && p.y >= h - p.r - 12) {
+          const kick = (classVisual === 'bubbles' ? 5.5 : 13.5) * energy * (0.65 + Math.random() * 0.65);
+          p.vy = -kick;
+          p.vx += (Math.random() - 0.5) * energy * 2.2;
+        }
+
+        if (classVisual === 'bubbles' && energy > 0.2) {
+          p.vy -= energy * 0.24; // gentle upward buoyancy when loud
+        }
+
+        p.vy += gravity;
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vx *= 0.99;
+
+        if (p.x < p.r) { p.x = p.r; p.vx = Math.abs(p.vx); }
+        if (p.x > w - p.r) { p.x = w - p.r; p.vx = -Math.abs(p.vx); }
+        if (p.y < p.r) { p.y = p.r; p.vy = Math.abs(p.vy) * 0.5; }
+        if (p.y > h - p.r) {
+          p.y = h - p.r;
+          p.vy = -Math.abs(p.vy) * bounceRest;
+          if (Math.abs(p.vy) < 0.8) p.vy = 0;
+        }
+
+        if (classVisual === 'bubbles') {
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r * 1.15, 0, Math.PI * 2);
+          ctx.fillStyle = isRed ? 'rgba(239, 68, 68, 0.28)' : 'rgba(59, 130, 246, 0.22)';
+          ctx.fill();
+          ctx.strokeStyle = isRed ? '#ef4444' : p.color;
+          ctx.lineWidth = 2.2;
+          ctx.stroke();
+
+          // Glossy bubble highlight
+          ctx.beginPath();
+          ctx.arc(p.x - p.r * 0.35, p.y - p.r * 0.35, p.r * 0.25, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.85)';
+          ctx.fill();
+        } else {
+          // Bouncing Ball
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = isRed ? '#ef4444' : p.color;
+          ctx.fill();
+
+          // Specular shine
+          ctx.beginPath();
+          ctx.arc(p.x - p.r * 0.3, p.y - p.r * 0.3, p.r * 0.28, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.45)';
+          ctx.fill();
+        }
+      }
+    }
+
+    // Export Timestamped CSV Data Log
+    function downloadCsvLog() {
+      if (csvRows.length === 0) {
+        showStatus("ℹ️ Run the meter for at least 1 second before exporting a CSV log.");
+        return;
+      }
+      const header = ['Timestamp', 'Elapsed_Seconds', 'Sound_Level_dB', 'Weighting', 'Status', 'Session_Min_dB', 'Session_Avg_dB', 'Session_Peak_dB'];
+      const lines = [header.join(',')].concat(csvRows.map(r => r.join(',')));
+      const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.style.display = 'none';
+      a.href = url;
+      a.download = `mimusic-decibel-log-${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(() => { document.body.removeChild(a); URL.revokeObjectURL(url); }, 1000);
+      showStatus(`✅ Exported ${csvRows.length} seconds of readings to CSV!`);
+    }
+
+    function formatTime(sec) {
+      const safe = Math.max(0, Math.floor(sec || 0));
+      const m = Math.floor(safe / 60).toString().padStart(2, '0');
+      const s = (safe % 60).toString().padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    window.addEventListener('resize', () => {
+      if (activeView === 'pro') {
+        drawGauge(isRunning ? smoothedDb : 0);
+        drawGraph();
+      } else {
+        resizeClassCanvas();
+      }
+    });
+
+    // Initial Idle Render
+    drawGauge(0);
+    drawGraph();
   </script>
 </body>
 </html>
