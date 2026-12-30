@@ -1,22 +1,175 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PTZ0GYNKVJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-PTZ0GYNKVJ');
+  </script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="canonical" href="https://mimusic.net/reverse-audio/" /> 
-  <!-- تایتل، کیووردز جامع و دسکریپشن غنی‌شده مخصوص ابزار معکوس‌سازی صدا -->
-  <title>Reverse Audio Tool - Play Sound Backwards Online | MiMusic.net</title>
-  <meta name="keywords" content="reverse audio tool, play sound backwards online, reverse audio file, backmasking tool, flip audio backwards, play music backwards, reverse audio generator, backward voice effect, reverse mp3 online, client-side audio processing, lossless wav export, uncompressed reversed audio">
-  <meta name="description" content="Use our free reverse audio tool to play sound backwards online. Easily reverse an audio file, create backmasking effects, and flip audio backwards natively in your browser.">
-  
-  <link rel="icon" type="image/png" href="https://via.placeholder.com/32x32/4f46e5/ffffff?text=M">
+  <link rel="canonical" href="https://mimusic.net/reverse-audio/" />
+
+  <!-- SEO Title, Keywords & Description -->
+  <title>Free Reverse Audio Online &amp; Voice Reverser (MP3, Video &amp; Mic) | MiMusic.net</title>
+  <meta name="keywords" content="reverse audio, reverse audio online, audio reverser, audio reversed, audio in reverse, audio reverser online, reverse audio effect, reverse audio recorder, reverse voice, reverse voice recorder, reverse voice changer, reverse your voice, record and reverse audio online, reverse audio game, reverse audio challenge, reverse song, reverse a song, reverse song player, reverse audio video, how to reverse audio, how to reverse audio on iphone, how to reverse voice memos, how to reverse audio on capcut, reverse audio logic pro x, reverse audio in audacity, play sound backwards online">
+  <meta name="description" content="Free online reverse audio tool & voice reverser. Flip MP3, WAV, iPhone Voice Memos, or MP4 video audio backwards, or record your mic for the 2-step Reverse Singing Challenge with speed control, waveform preview, and lossless WAV download.">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mimusic.net/reverse-audio/">
+  <meta property="og:title" content="Free Reverse Audio Online & Voice Reverser (MP3, Video & Mic) | MiMusic.net">
+  <meta property="og:description" content="Play songs, MP4 video audio, or your own microphone recordings backwards online. Features a 2-step Reverse Voice Challenge, waveform player, speed control, and lossless WAV export.">
+  <meta property="og:image" content="https://mimusic.net/reverse-audio/reverse-audio.jpg">
+
+  <link rel="icon" type="image/jpeg" href="/logo.jpg">
+
+  <!-- Structured Data: SoftwareApplication + HowTo + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "MiMusic Free Reverse Audio Online & Voice Reverser",
+        "url": "https://mimusic.net/reverse-audio/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web Browser (iPhone iOS, Android, Windows 11, macOS, Chromebook, Linux)",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Instant client-side audio reversal for MP3, WAV, M4A, AAC, OGG, and MP4/WebM video audio tracks",
+          "Built-in Reverse Voice Recorder with live microphone level meter and automatic instant reversal",
+          "2-Step Reverse Singing & Backwards Speech Challenge mode (Record original, listen backwards, record imitation, flip back to compare)",
+          "Interactive dual waveform visualizer with instant Play Reversed vs. Play Original preview",
+          "Adjustable playback speed (0.5x to 1.5x) and Loop toggle for learning backwards phrases or inspecting backmasking",
+          "Lossless 16-bit PCM WAV export with zero server uploads and full mobile browser compatibility"
+        ],
+        "description": "Free browser-based audio reverser and reverse voice recorder for flipping songs, video audio, and microphone recordings backwards with instant preview and WAV download."
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Reverse Audio, Songs, or Your Own Voice Online",
+        "description": "Flip any MP3, iPhone Voice Memo, MP4 video track, or live microphone recording backwards directly in your browser.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Choose File Reverser or Voice Recorder",
+            "text": "Drop an audio or video file (MP3, WAV, M4A, MP4) into Tab 1, or switch to Tab 2 to record your voice directly through your microphone."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Preview Reversed vs. Original Instantly",
+            "text": "Your browser decodes and reverses the audio automatically in local memory. Tap Play Reversed or Play Original to compare them immediately on the interactive waveform."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Adjust Speed, Loop, or Try Round 2 Challenge",
+            "text": "Slow playback down to 0.75x or turn Loop ON to hear hidden syllables or practice the Reverse Singing Challenge, then record Round 2 to hear your backwards imitation flipped right-side up."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Download Lossless Reversed WAV",
+            "text": "Click Download Reversed (.WAV) to save an uncompressed 16-bit WAV file directly to your phone or computer with zero cloud uploads."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do you play the Reverse Voice / Reverse Singing Challenge game?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Switch to Tab 2 (Reverse Voice Recorder) above. In Step 1, record yourself singing or saying a short phrase—it automatically flips backwards. Play the reversed clip (try 0.75x speed and Loop ON) and practice mimicking the weird sounds out loud. In Step 2, click Record Backwards Imitation to sing your reversed version; our tool flips your attempt back around so you can compare it directly against Step 1!"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I reverse an iPhone Voice Memo or MP3 song on my phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On iPhone, open the Voice Memos app, tap the three dots on your recording, and choose Save to Files (this saves an M4A file). Then open this page in Safari, tap the upload box in Tab 1, select that saved M4A file or any MP3, preview it backwards immediately, and tap Download Reversed (.WAV)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I reverse the audio from an MP4 video file online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Tab 1 accepts standard MP4 and WebM video files directly—your browser extracts the audio track locally, reverses it in memory, lets you preview it, and exports a clean reversed WAV file you can drop straight into CapCut, Premiere Pro, or DaVinci Resolve."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does reversed audio sound creepy or spooky?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In real life, natural sounds start with a sharp impact and fade out gradually (fast attack, slow decay). Reversing audio flips that physics backwards: silence swells upward into a sudden sharp cutoff, creating unnatural rising breathy textures and alien speech syllables that human brains immediately perceive as eerie or dreamlike."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you reverse audio in CapCut, Logic Pro, Premiere Pro, or Audacity?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In CapCut, select a video/audio clip and tap Reverse (or extract audio first, reverse it here, and import the WAV). In Logic Pro, select the audio region, open the Region Inspector, expand More, and check Reverse. In Premiere Pro, right-click the clip > Speed/Duration > Reverse Speed. In Audacity, highlight your waveform and choose Effect > Special > Reverse."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does reversing audio reduce the original sound quality?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Reversing reverses the chronological order of uncompressed PCM audio samples mathematically without applying lossy re-compression. Exporting as 16-bit PCM WAV preserves full audio fidelity."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my voice recordings or songs uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never. Microphone capture, audio decoding, sample reversal, and WAV file creation all run 100% locally in your browser's RAM. Nothing is uploaded, stored, or shared."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the tool export reversed audio in WAV format?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WAV is uncompressed, lossless, and opens instantly in every video editor (CapCut, Premiere, DaVinci Resolve, Final Cut), DAW (FL Studio, Ableton, Logic Pro, GarageBand), and phone media player without adding MP3 compression artifacts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I slow down or loop a reversed audio clip before downloading?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Use the 0.5x, 0.75x, 1.0x, 1.25x, or 1.5x speed buttons and the Loop toggle to inspect backmasking or rehearse backwards vocals—and if you download while a custom speed is selected, the WAV export can match your chosen playback speed."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
-    /* تم یخی کریستالی و شیشه‌ای منطبق با صفحه اصلی */
+    /* Bright Frosted Crystal Glassmorphism Theme */
     :root {
       --bg-gradient: radial-gradient(circle at 15% 15%, #e0e7ff 0%, #f8fafc 45%, #dbeafe 85%, #eff6ff 100%);
-      --surface-glass: rgba(255, 255, 255, 0.72);
-      --surface-glass-hover: rgba(255, 255, 255, 0.92);
-      --glass-border: rgba(255, 255, 255, 0.85);
+      --surface-glass: rgba(255, 255, 255, 0.78);
+      --surface-glass-hover: rgba(255, 255, 255, 0.94);
+      --glass-border: rgba(255, 255, 255, 0.9);
       --accent: #4f46e5;
       --accent-gradient: linear-gradient(135deg, #4f46e5 0%, #6366f1 50%, #3b82f6 100%);
       --accent-hover: #4338ca;
@@ -31,31 +184,28 @@
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body { background: var(--bg-gradient); color: var(--text-main); line-height: 1.8; min-height: 100vh; overflow-x: hidden; }
 
-    /* هدر ناوبری شیشه‌ای */
-    .header-nav { 
-      width: 100%; 
-      background: rgba(255, 255, 255, 0.75); 
-      backdrop-filter: blur(18px); 
+    /* Glass Header */
+    .header-nav {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--glass-border); 
-      position: sticky; 
-      top: 0; 
-      z-index: 1000; 
+      border-bottom: 1px solid var(--glass-border);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
     }
-    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
-    
-    /* استایل لوگو تایپ مدرن همراه با موج صوتی متحرک CSS */
+    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+
+    /* Brand Logotype */
     .brand-logotype {
       display: inline-flex;
       align-items: center;
       text-decoration: none;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
       padding: 6px 0;
     }
-    .brand-logotype:hover {
-      transform: translateY(-2px);
-    }
+    .brand-logotype:hover { transform: translateY(-2px); }
     .logo-wave {
       display: inline-flex;
       align-items: flex-end;
@@ -74,7 +224,6 @@
     .logo-wave span:nth-child(1) { height: 12px; }
     .logo-wave span:nth-child(2) { height: 24px; }
     .logo-wave span:nth-child(3) { height: 16px; }
-    
     .brand-logotype:hover .logo-wave span:nth-child(1) { height: 22px; }
     .brand-logotype:hover .logo-wave span:nth-child(2) { height: 14px; }
     .brand-logotype:hover .logo-wave span:nth-child(3) { height: 24px; }
@@ -87,12 +236,11 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       letter-spacing: -1px;
-      filter: drop-shadow(0 2px 4px rgba(79, 70, 229, 0.15));
     }
     .brand-logotype .text-music {
       font-size: 28px;
       font-weight: 800;
-      color: #0f172a; 
+      color: #0f172a;
       letter-spacing: -0.5px;
       margin-left: 2px;
     }
@@ -104,204 +252,451 @@
       -webkit-text-fill-color: transparent;
       margin-left: 3px;
     }
-    
-    .nav-links { display: flex; gap: 28px; align-items: center; }
+
+    .nav-links { display: flex; gap: 26px; align-items: center; }
     .nav-link { color: var(--text-main); text-decoration: none; font-size: 0.95rem; font-weight: 600; transition: 0.2s; }
     .nav-link:hover { color: var(--accent); }
 
     .hamburger { display: none; background: none; border: none; font-size: 1.8rem; color: var(--text-dark); cursor: pointer; z-index: 1001; }
-    .mobile-menu { 
-      position: fixed; 
-      top: 0; 
-      right: -100%; 
-      width: 290px; 
-      height: 100vh; 
-      background: rgba(255, 255, 255, 0.96); 
+    .mobile-menu {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 290px;
+      height: 100vh;
+      background: rgba(255, 255, 255, 0.97);
       backdrop-filter: blur(25px);
-      box-shadow: -15px 0 35px rgba(0, 0, 0, 0.1); 
-      transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
-      padding: 80px 24px 24px; 
-      display: flex; 
-      flex-direction: column; 
-      gap: 20px; 
-      z-index: 999; 
+      box-shadow: -15px 0 35px rgba(0, 0, 0, 0.1);
+      transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      padding: 80px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      z-index: 999;
     }
     .mobile-menu.open { right: 0; }
     .mobile-menu .nav-link { font-size: 1.1rem; border-bottom: 1px solid rgba(0,0,0,0.06); padding-bottom: 12px; }
     .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.35); opacity: 0; visibility: hidden; transition: 0.3s; z-index: 998; }
     .overlay.active { opacity: 1; visibility: visible; }
 
-    /* فضای تعاملی ابزار */
-    .workspace { padding: 60px 24px 35px; text-align: center; }
-    .tool-container { 
-      max-width: 720px; 
-      margin: 0 auto; 
-      background: var(--surface-glass); 
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border-radius: 30px; 
-      padding: 45px 35px; 
-      box-shadow: var(--glass-shadow); 
-      border: 1px solid var(--glass-border); 
+    /* Interactive Reverse Audio & Voice Challenge Workspace */
+    .workspace { padding: 38px 16px 30px; text-align: center; }
+    .tool-container {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--surface-glass);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border-radius: 30px;
+      padding: 34px 26px;
+      box-shadow: var(--glass-shadow);
+      border: 1.5px solid var(--glass-border);
+      text-align: left;
+    }
+    .tool-top { text-align: center; margin-bottom: 20px; }
+    .tool-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(79, 70, 229, 0.1);
+      border: 1px solid rgba(79, 70, 229, 0.22);
+      color: var(--accent);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .tool-title { font-size: 2.2rem; font-weight: 900; color: var(--text-dark); margin-bottom: 10px; letter-spacing: -0.03em; line-height: 1.25; }
+    .tool-desc { font-size: 1.02rem; color: var(--text-muted); max-width: 680px; margin: 0 auto; line-height: 1.65; }
+
+    /* 2 Mode Tabs */
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .mode-tab {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid rgba(148, 163, 184, 0.34);
+      border-radius: 16px;
+      padding: 13px 16px;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.2s ease;
+    }
+    .mode-tab:hover { border-color: var(--accent); background: #ffffff; }
+    .mode-tab.active {
+      background: linear-gradient(135deg, rgba(238, 242, 255, 0.98) 0%, rgba(255, 255, 255, 0.98) 100%);
+      border-color: var(--accent);
+      box-shadow: 0 8px 18px rgba(79, 70, 229, 0.16);
+    }
+    .mode-tab strong { display: block; font-size: 0.94rem; font-weight: 900; color: var(--text-dark); }
+    .mode-tab span { display: block; font-size: 0.77rem; color: var(--text-muted); line-height: 1.4; margin-top: 2px; }
+
+    .panel-view { display: none; }
+    .panel-view.active { display: block; }
+
+    .stage-card {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 22px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 18px rgba(148, 163, 184, 0.12);
+    }
+
+    /* Upload Row + Demo Button */
+    .upload-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      margin-bottom: 16px;
+      align-items: stretch;
+    }
+    .file-drop {
+      border: 2px dashed rgba(79, 70, 229, 0.42);
+      background: linear-gradient(135deg, rgba(238, 242, 255, 0.65) 0%, rgba(255, 255, 255, 0.95) 100%);
+      padding: 18px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .file-drop:hover, .file-drop.dragover {
+      border-color: var(--accent);
+      background: rgba(238, 242, 255, 0.96);
+    }
+    .file-drop input { display: none; }
+    .file-drop .dz-icon { font-size: 2rem; line-height: 1; flex-shrink: 0; }
+    .file-drop strong { display: block; font-size: 0.96rem; font-weight: 900; color: var(--text-dark); word-break: break-word; }
+    .file-drop span { display: block; font-size: 0.8rem; color: var(--text-muted); font-weight: 600; }
+
+    .btn-demo {
+      background: rgba(255, 255, 255, 0.95);
+      border: 1.5px solid rgba(79, 70, 229, 0.35);
+      color: var(--accent);
+      padding: 12px 18px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 900;
+      cursor: pointer;
+      transition: 0.2s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      min-width: 145px;
+    }
+    .btn-demo:hover { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    .btn-demo small { font-size: 0.7rem; font-weight: 700; opacity: 0.85; }
+
+    /* Interactive Waveform Shell */
+    .wave-shell {
+      width: 100%;
+      height: 118px;
+      background: #0f172a;
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 14px;
       position: relative;
+      border: 1.5px solid #cbd5e1;
+      cursor: pointer;
     }
-    .tool-title { font-size: 2.3rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.03em; }
-    .tool-desc { font-size: 1.05rem; color: var(--text-muted); margin-bottom: 30px; line-height: 1.7; max-width: 580px; margin-left: auto; margin-right: auto; }
-    
-    .status-ring { 
-      width: 110px; 
-      height: 110px; 
-      border-radius: 50%; 
-      background: rgba(255, 255, 255, 0.9); 
-      margin: 0 auto 30px; 
-      display: flex; 
-      align-items: center; 
-      justify-content: center; 
-      font-size: 2.8rem; 
-      border: 3px solid var(--glass-border); 
-      box-shadow: 0 8px 24px rgba(236, 72, 153, 0.15);
-      transition: all 0.3s ease; 
+    .wave-shell canvas { width: 100%; height: 100%; display: block; }
+    .wave-badge-left {
+      position: absolute;
+      top: 8px;
+      left: 10px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #e2e8f0;
+      background: rgba(15, 23, 42, 0.72);
+      padding: 3px 9px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      pointer-events: none;
     }
-    .status-ring.active { 
-      border-color: #ec4899; 
-      color: #ec4899; 
-      animation: reverseSpin 1.8s linear infinite; 
+    .wave-badge-right {
+      position: absolute;
+      top: 8px;
+      right: 10px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #f472b6;
+      background: rgba(236, 72, 153, 0.18);
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(244, 114, 182, 0.35);
+      pointer-events: none;
     }
-    @keyframes reverseSpin { 100% { transform: rotate(-360deg); } }
-
-    .file-upload-wrapper { margin-bottom: 30px; }
-    .file-upload-label { 
-      display: inline-block; 
-      background: rgba(255, 255, 255, 0.85); 
-      border: 2px dashed rgba(99, 102, 241, 0.35); 
-      padding: 22px 30px; 
-      border-radius: 20px; 
-      cursor: pointer; 
-      font-weight: 700; 
-      color: var(--text-dark); 
-      transition: all 0.3s ease; 
-      width: 100%; 
-      max-width: 440px; 
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
-    }
-    .file-upload-label:hover { 
-      border-color: var(--accent); 
-      background: #ffffff; 
-      transform: translateY(-2px);
-      box-shadow: 0 10px 25px rgba(79, 70, 229, 0.15);
-    }
-    input[type="file"] { display: none; }
-
-    /* دکمه‌های ترکیبی معکوس‌سازی و دانلود */
-    .btn-group { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 15px; }
-    .btn-main { 
-      background: var(--accent-gradient); 
-      color: #fff; 
-      border: none; 
-      padding: 16px 36px; 
-      border-radius: 50px; 
-      font-size: 1.08rem; 
-      font-weight: 800; 
-      cursor: pointer; 
-      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
-      box-shadow: 0 10px 25px -4px rgba(79, 70, 229, 0.4); 
-      flex: 1; 
-      max-width: 240px; 
-    }
-    .btn-main:hover:not(:disabled) { 
-      transform: translateY(-3px) scale(1.02); 
-      box-shadow: 0 16px 32px -4px rgba(79, 70, 229, 0.55); 
-    }
-    .btn-main:disabled { 
-      background: #cbd5e1; 
-      color: #94a3b8; 
-      cursor: not-allowed; 
-      transform: none; 
-      box-shadow: none; 
-    }
-    
-    .btn-secondary { 
-      background: rgba(255, 255, 255, 0.85); 
-      color: var(--text-dark); 
-      border: 1.5px solid var(--glass-border); 
-      display: inline-flex; 
-      align-items: center; 
-      justify-content: center; 
-      gap: 8px; 
-      padding: 16px 36px; 
-      border-radius: 50px; 
-      font-size: 1.08rem; 
-      font-weight: 800; 
-      cursor: pointer; 
-      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03); 
-      flex: 1; 
-      max-width: 240px; 
-    }
-    .btn-secondary:hover:not(:disabled) { 
-      background: #ffffff; 
-      border-color: rgba(99, 102, 241, 0.4); 
-      transform: translateY(-3px) scale(1.02); 
-      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.07); 
-    }
-    .btn-secondary:disabled { 
-      opacity: 0.5; 
-      cursor: not-allowed; 
-      transform: none; 
-      box-shadow: none; 
+    .wave-badge-right.orig {
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.18);
+      border-color: rgba(56, 189, 248, 0.35);
     }
 
-    /* باکس‌های ویژگی کلیدی دقیقاً زیر کادر ابزار */
-    .features-row { 
-      max-width: 1000px; 
-      margin: 10px auto 50px; 
-      padding: 0 24px; 
-      display: grid; 
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
-      gap: 18px; 
+    /* Playback Speed & Loop Controls Strip */
+    .controls-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
     }
-    .feature-box { 
-      background: var(--surface-glass); 
+    .seg-group { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+    .seg-label { font-size: 0.77rem; font-weight: 800; color: var(--text-muted); }
+    .seg-btn {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      color: var(--text-main);
+      padding: 6px 10px;
+      border-radius: 9px;
+      font-size: 0.77rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.18s;
+    }
+    .seg-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .seg-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+
+    /* Action Buttons */
+    .action-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+    .btn-main {
+      background: var(--accent-gradient);
+      color: #ffffff;
+      border: none;
+      padding: 14px 26px;
+      border-radius: 50px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 10px 22px -4px rgba(79, 70, 229, 0.42);
+      min-width: 185px;
+    }
+    .btn-main:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 14px 28px -4px rgba(79, 70, 229, 0.54); }
+    .btn-main:disabled { background: #cbd5e1; color: #94a3b8; box-shadow: none; cursor: not-allowed; }
+    .btn-main.rec-active {
+      background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+      box-shadow: 0 10px 24px -4px rgba(239, 68, 68, 0.48);
+      animation: recPulse 1.2s infinite;
+    }
+    @keyframes recPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.45); }
+      50% { box-shadow: 0 0 0 12px rgba(239, 68, 68, 0); }
+    }
+
+    .btn-sec {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      color: var(--text-dark);
+      padding: 12px 18px;
+      border-radius: 50px;
+      font-size: 0.87rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .btn-sec:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+    .btn-sec:disabled { opacity: 0.48; cursor: not-allowed; }
+    .btn-sec.green { background: #ecfdf5; border-color: #10b981; color: #065f46; }
+    .btn-sec.green:hover:not(:disabled) { background: #10b981; color: #ffffff; }
+    .btn-sec.pink { background: #fdf2f8; border-color: #ec4899; color: #9d174d; }
+    .btn-sec.pink:hover:not(:disabled) { background: #ec4899; color: #ffffff; }
+
+    /* TAB 2: Voice Recorder & 2-Step Singing Challenge Cards */
+    .challenge-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .round-card {
+      background: #f8fafc;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 16px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .round-card.ready { border-color: rgba(79, 70, 229, 0.35); background: #ffffff; }
+    .round-badge {
+      display: inline-block;
+      margin: 0 auto;
+      font-size: 0.72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #eef2ff;
+      color: var(--accent);
+    }
+    .round-badge.r2 { background: #fdf2f8; color: #be185d; }
+    .round-card h3 { font-size: 1rem; font-weight: 900; color: var(--text-dark); }
+    .round-card p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.5; }
+
+    /* Live Mic Level Meter */
+    .mic-meter-wrap {
+      width: 100%;
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .mic-meter-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, #4f46e5, #ec4899);
+      transition: width 0.06s linear;
+    }
+    .rec-timer {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9rem;
+      font-weight: 900;
+      color: var(--text-dark);
+    }
+
+    .mini-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
+    .mini-btn {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      color: var(--text-dark);
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.18s;
+    }
+    .mini-btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+    .mini-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .mini-btn.primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    .mini-btn.pink { background: #ec4899; color: #ffffff; border-color: #ec4899; }
+
+    .status-banner {
+      padding: 11px 16px;
+      border-radius: 14px;
+      background: #eef2ff;
+      border: 1px solid rgba(79, 70, 229, 0.24);
+      color: #3730a3;
+      font-size: 0.87rem;
+      font-weight: 700;
+    }
+    .status-banner.error { background: #fee2e2; border-color: #fca5a5; color: #b91c1c; }
+
+    /* Key Feature Cards */
+    .features-row {
+      max-width: 1000px;
+      margin: 12px auto 48px;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .feature-box {
+      background: var(--surface-glass);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      border: 1px solid var(--glass-border); 
-      border-radius: 20px; 
-      padding: 22px 18px; 
-      box-shadow: var(--glass-shadow); 
-      transition: all 0.3s ease; 
-      display: flex; 
-      gap: 14px; 
-      align-items: flex-start; 
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 22px 18px;
+      box-shadow: var(--glass-shadow);
+      transition: all 0.3s ease;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
     }
-    .feature-box:hover { 
-      transform: translateY(-4px); 
-      background: var(--surface-glass-hover); 
-      box-shadow: var(--glass-shadow-hover); 
+    .feature-box:hover { transform: translateY(-4px); background: var(--surface-glass-hover); box-shadow: var(--glass-shadow-hover); }
+    .feature-box .f-icon {
+      font-size: 1.8rem;
+      line-height: 1;
+      background: #ffffff;
+      border: 1px solid var(--glass-border);
+      padding: 10px;
+      border-radius: 14px;
     }
-    .feature-box .f-icon { 
-      font-size: 1.8rem; 
-      line-height: 1; 
-      background: #ffffff; 
-      border: 1px solid var(--glass-border); 
-      padding: 10px; 
-      border-radius: 14px; 
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03); 
-    }
-    .feature-box h4 { font-size: 1.05rem; font-weight: 800; color: var(--text-dark); margin-bottom: 4px; }
+    .feature-box h4 { font-size: 1.04rem; font-weight: 800; color: var(--text-dark); margin-bottom: 4px; }
     .feature-box p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.55; }
 
-    /* کادر عکس هوش مصنوعی */
-    .feature-wrapper { max-width: 880px; margin: 10px auto 50px; padding: 0 24px; text-align: center; }
-    .feature-image { 
-      width: 100%; 
-      border-radius: 28px; 
-      box-shadow: 0 22px 45px -10px rgba(79, 70, 229, 0.18), 0 0 0 1.5px var(--glass-border); 
-      display: block; 
+    /* Feature Banner Image */
+    .feature-wrapper { max-width: 880px; margin: 10px auto 46px; padding: 0 24px; text-align: center; }
+    .feature-image {
+      width: 100%;
+      border-radius: 28px;
+      box-shadow: 0 22px 45px -10px rgba(79, 70, 229, 0.18), 0 0 0 1.5px var(--glass-border);
+      display: block;
     }
 
-    /* ساختار بصری، کارت‌محور و خردشده مقاله سئو */
+    /* Editorial SEO Content */
     .content-container { max-width: 1000px; margin: 0 auto 70px; padding: 0 24px; }
-    
+
+    .quick-answer-box {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(238, 242, 255, 0.92) 100%);
+      border: 1.5px solid rgba(79, 70, 229, 0.38);
+      border-left: 6px solid var(--accent);
+      border-radius: 24px;
+      padding: 32px 34px;
+      margin-bottom: 26px;
+      box-shadow: var(--glass-shadow);
+    }
+    .qa-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: rgba(79, 70, 229, 0.11);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .quick-answer-box h2 { font-size: 1.65rem; font-weight: 900; color: var(--text-dark); margin-bottom: 12px; line-height: 1.35; }
+    .quick-answer-box p { font-size: 1.03rem; color: var(--text-main); line-height: 1.85; margin-bottom: 14px; }
+    .quick-answer-box a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .quick-answer-box a:hover { text-decoration: underline; }
+    .qa-points {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      list-style: none;
+    }
+    .qa-points li {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 14px;
+      padding: 10px 14px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
     .content-hero-card {
       background: var(--surface-glass);
       backdrop-filter: blur(18px);
@@ -312,10 +707,11 @@
       box-shadow: var(--glass-shadow);
       margin-bottom: 26px;
     }
-    .content-hero-card h2 { font-size: 2rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.02em; }
-    .content-hero-card p { font-size: 1.05rem; color: var(--text-main); line-height: 1.9; }
+    .content-hero-card h2 { font-size: 1.95rem; font-weight: 900; color: var(--text-dark); margin-bottom: 14px; letter-spacing: -0.02em; }
+    .content-hero-card p { font-size: 1.04rem; color: var(--text-main); line-height: 1.9; margin-bottom: 12px; }
+    .content-hero-card a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .content-hero-card a:hover { text-decoration: underline; }
 
-    /* کارت‌های گام‌به‌گام مراحل */
     .steps-container {
       background: var(--surface-glass);
       border: 1px solid var(--glass-border);
@@ -324,14 +720,13 @@
       margin-bottom: 26px;
       box-shadow: var(--glass-shadow);
     }
-    .steps-container h3 { font-size: 1.5rem; font-weight: 800; color: var(--text-dark); margin-bottom: 20px; }
-    .step-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 24px; }
+    .steps-container h3 { font-size: 1.5rem; font-weight: 800; color: var(--text-dark); margin-bottom: 16px; }
+    .step-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-top: 24px; }
     .step-card {
-      background: rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.88);
       border: 1px solid var(--glass-border);
       border-radius: 18px;
-      padding: 22px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+      padding: 20px;
       transition: 0.3s;
     }
     .step-card:hover { transform: translateY(-3px); background: #ffffff; }
@@ -342,28 +737,46 @@
       padding: 4px 10px;
       border-radius: 8px;
       font-weight: 800;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       margin-bottom: 10px;
     }
-    .step-card h4 { font-size: 1.1rem; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
-    .step-card p { font-size: 0.95rem; color: var(--text-main); line-height: 1.65; }
+    .step-card h4 { font-size: 1.06rem; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
+    .step-card p { font-size: 0.94rem; color: var(--text-main); line-height: 1.65; }
 
-    .tutorial-image { 
-      width: 100%; 
-      max-width: 620px; 
-      height: auto; 
-      border-radius: 20px; 
-      border: 1px solid var(--glass-border); 
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06); 
-      margin: 15px auto; 
-      display: block; 
+    .tutorial-image {
+      width: 100%;
+      max-width: 620px;
+      height: auto;
+      border-radius: 20px;
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+      margin: 15px auto;
+      display: block;
     }
-    .image-caption { text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 25px; font-style: italic; }
+    .image-caption { text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 24px; font-style: italic; }
 
-    /* گرید دو ستونه مباحث تخصصی */
-    .topics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 22px; margin-bottom: 26px; }
+    /* Creative Uses & DAW Shortcuts Table */
+    .guide-table-card {
+      background: var(--surface-glass);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      padding: 34px;
+      margin-bottom: 26px;
+      box-shadow: var(--glass-shadow);
+      overflow-x: auto;
+    }
+    .guide-table-card h3 { font-size: 1.45rem; font-weight: 900; color: var(--text-dark); margin-bottom: 8px; }
+    .guide-table-card p.sub { font-size: 0.96rem; color: var(--text-muted); margin-bottom: 18px; }
+    .guide-table { width: 100%; border-collapse: collapse; font-size: 0.93rem; min-width: 580px; }
+    .guide-table th, .guide-table td { text-align: left; padding: 12px 13px; border-bottom: 1px solid rgba(148, 163, 184, 0.22); }
+    .guide-table th { background: rgba(238, 242, 255, 0.78); color: var(--text-dark); font-weight: 800; }
+    .guide-table td a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .guide-table td a:hover { text-decoration: underline; }
+
+    .topics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 22px; margin-bottom: 26px; }
     .topic-card {
-      background: rgba(255, 255, 255, 0.82);
+      background: rgba(255, 255, 255, 0.85);
       border: 1px solid var(--glass-border);
       border-radius: 22px;
       padding: 30px;
@@ -371,24 +784,27 @@
       transition: 0.3s;
     }
     .topic-card:hover { transform: translateY(-3px); background: #ffffff; }
-    .topic-card h3 { font-size: 1.3rem; font-weight: 800; color: var(--text-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    .topic-card h3 { font-size: 1.28rem; font-weight: 800; color: var(--text-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .topic-card p { font-size: 0.98rem; color: var(--text-main); line-height: 1.85; }
+    .topic-card a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .topic-card a:hover { text-decoration: underline; }
 
-    /* باکس هایلایت تحلیلی حریم خصوصی و پردازش محلی */
     .callout-box {
-      background: linear-gradient(135deg, rgba(238, 242, 255, 0.9) 0%, rgba(255, 255, 255, 0.9) 100%);
-      border: 1.5px solid rgba(99, 102, 241, 0.3);
-      border-radius: 22px;
-      padding: 30px;
+      background: linear-gradient(135deg, rgba(238, 242, 255, 0.92) 0%, rgba(255, 255, 255, 0.95) 100%);
+      border: 1.5px solid rgba(99, 102, 241, 0.35);
+      border-radius: 24px;
+      padding: 32px;
       margin-bottom: 26px;
       box-shadow: var(--glass-shadow);
     }
     .callout-box h3 { font-size: 1.35rem; font-weight: 900; color: var(--text-dark); margin-bottom: 12px; }
     .callout-box p { font-size: 1rem; color: var(--text-main); line-height: 1.85; margin-bottom: 14px; }
-    .callout-box ul { padding-left: 20px; }
-    .callout-box li { font-size: 0.96rem; color: var(--text-main); margin-bottom: 6px; }
+    .callout-box ul { padding-left: 22px; }
+    .callout-box li { font-size: 0.96rem; color: var(--text-main); margin-bottom: 8px; }
+    .callout-box a { color: var(--accent); font-weight: 800; text-decoration: none; }
+    .callout-box a:hover { text-decoration: underline; }
 
-    /* آکاردئون سوالات متداول */
+    /* FAQ Accordion */
     .faq-wrapper-card {
       background: var(--surface-glass);
       border: 1px solid var(--glass-border);
@@ -397,54 +813,55 @@
       box-shadow: var(--glass-shadow);
     }
     .faq-container { margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
-    .faq-item { 
-      background: rgba(255, 255, 255, 0.85); 
-      border: 1px solid var(--glass-border); 
-      border-radius: 16px; 
-      overflow: hidden; 
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02); 
-      transition: all 0.2s ease; 
+    .faq-item {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: all 0.2s ease;
     }
     .faq-item:hover { border-color: rgba(99, 102, 241, 0.4); }
-    .faq-question { 
-      width: 100%; 
-      background: none; 
-      border: none; 
-      padding: 20px 24px; 
-      text-align: left; 
-      font-size: 1.05rem; 
-      font-weight: 800; 
-      color: var(--text-dark); 
-      display: flex; 
-      justify-content: space-between; 
-      align-items: center; 
-      cursor: pointer; 
-      transition: 0.2s; 
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      text-align: left;
+      font-size: 1.03rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
     }
     .faq-question:hover { color: var(--accent); }
-    .faq-icon { font-size: 0.85rem; transition: transform 0.3s ease; color: var(--accent); }
-    .faq-answer { 
-      max-height: 0; 
-      overflow: hidden; 
-      transition: max-height 0.35s ease, padding 0.35s ease; 
-      padding: 0 24px; 
-      color: var(--text-main); 
-      font-size: 0.98rem; 
-      line-height: 1.8; 
+    .faq-icon { font-size: 0.85rem; transition: transform 0.3s ease; color: var(--accent); flex-shrink: 0; }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+      padding: 0 24px;
+      color: var(--text-main);
+      font-size: 0.98rem;
+      line-height: 1.82;
     }
-    .faq-item.active .faq-answer { max-height: 250px; padding: 0 24px 22px 24px; }
+    .faq-answer a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    .faq-answer a:hover { text-decoration: underline; }
+    .faq-item.active .faq-answer { max-height: 460px; padding: 0 24px 22px 24px; }
     .faq-item.active .faq-icon { transform: rotate(180deg); }
 
-    /* فوتر کریستالی */
-    footer { 
-      border-top: 1px solid var(--glass-border); 
-      background: rgba(255, 255, 255, 0.75); 
-      backdrop-filter: blur(18px); 
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
-      padding: 65px 24px 45px; 
-      color: var(--text-muted); 
-      font-size: 0.95rem; 
-      margin-top: 80px; 
+      padding: 65px 24px 45px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-top: 70px;
     }
     .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 40px; margin-bottom: 50px; }
     .footer-col h5 { color: var(--text-dark); font-size: 1.05rem; font-weight: 800; margin-bottom: 20px; text-transform: uppercase; }
@@ -457,22 +874,23 @@
     @media (max-width: 900px) {
       .nav-links { display: none; }
       .hamburger { display: block; }
+      .mode-tabs, .upload-row, .challenge-grid { grid-template-columns: 1fr; }
+      .btn-demo { flex-direction: row; gap: 8px; padding: 12px 16px; }
       .footer-grid { grid-template-columns: 1fr 1fr; }
       .topics-grid { grid-template-columns: 1fr; }
-      .content-hero-card, .steps-container, .callout-box, .faq-wrapper-card { padding: 24px; }
-      .tool-container { padding: 35px 20px; }
-      .btn-group { flex-direction: column; align-items: stretch; }
-      .btn-main, .btn-secondary { max-width: 100%; }
+      .content-hero-card, .steps-container, .callout-box, .faq-wrapper-card, .quick-answer-box, .guide-table-card { padding: 24px 20px; }
+      .tool-container { padding: 24px 16px; }
+      .tool-title { font-size: 1.75rem; }
     }
     @media (max-width: 600px) {
-      .footer-grid { grid-template-columns: 1fr; }
-      .features-row { grid-template-columns: 1fr; }
+      .footer-grid, .features-row { grid-template-columns: 1fr; }
+      .btn-main, .btn-sec { width: 100%; }
     }
   </style>
 </head>
 <body>
 
-  <!-- ناوبری شیشه‌ای با لوگوتایپ متحرک -->
+  <!-- Glass Header -->
   <header class="header-nav">
     <div class="nav-inner">
       <a href="/" class="brand-logotype">
@@ -482,16 +900,17 @@
         <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
       </a>
       <nav class="nav-links">
-        <a href="/about.html" class="nav-link">About App</a>
-        <a href="/install.html" class="nav-link">Installation</a>
-        <a href="/troubleshooting.html" class="nav-link">Troubleshooting</a>
+        <a href="/blog/" class="nav-link">Blog</a>
+        <a href="/about" class="nav-link">About App</a>
+        <a href="/install" class="nav-link">Installation</a>
+        <a href="/troubleshooting" class="nav-link">Troubleshooting</a>
         <a href="/#tools" class="nav-link" style="color: var(--accent); font-weight: 800;">Free Audio Tools</a>
       </nav>
-      <button class="hamburger" id="menuBtn">☰</button>
+      <button class="hamburger" id="menuBtn" aria-label="Open menu">☰</button>
     </div>
   </header>
 
-  <!-- منوی موبایل با لوگوتایپ متحرک -->
+  <!-- Mobile Menu -->
   <div class="overlay" id="overlay"></div>
   <nav class="mobile-menu" id="mobileMenu">
     <a href="/" class="brand-logotype" style="margin-bottom: 20px;">
@@ -500,186 +919,422 @@
       </div>
       <span class="text-mi">Mi</span><span class="text-music">Music</span><span class="text-dot">.net</span>
     </a>
-    <a href="/about.html" class="nav-link">About App</a>
-    <a href="/install.html" class="nav-link">Installation</a>
-    <a href="/troubleshooting.html" class="nav-link">Troubleshooting</a>
+    <a href="/blog/" class="nav-link">Blog</a>
+    <a href="/about" class="nav-link">About App</a>
+    <a href="/install" class="nav-link">Installation</a>
+    <a href="/troubleshooting" class="nav-link">Troubleshooting</a>
     <a href="/#tools" class="nav-link" style="color: var(--accent); font-weight: 800;">Free Audio Tools</a>
   </nav>
 
-  <!-- فضای تعاملی ابزار -->
+  <!-- Interactive Reverse Audio & Reverse Voice Challenge Workspace -->
   <main class="workspace">
     <div class="tool-container">
-      <h1 class="tool-title">Reverse Audio Tool</h1>
-      <p class="tool-desc">Flip MP3, WAV, or AAC recordings backward with millisecond precision. Generate eerie sound effects, backward vocals, and transitional risers right in your browser.</p>
-      
-      <div class="status-ring" id="statusIcon">🔄</div>
-      
-      <div class="file-upload-wrapper">
-        <label class="file-upload-label" for="audioFile">
-          <span id="fileNameDisplay">📁 Select Audio File (MP3, WAV, AAC)</span>
-        </label>
-        <input type="file" id="audioFile" accept="audio/*" onchange="handleFileSelect(event)">
+      <div class="tool-top">
+        <div class="tool-badge">🔄 MP3 / WAV / MP4 REVERSER • MIC VOICE CHALLENGE • SPEED &amp; LOOP • WAV</div>
+        <h1 class="tool-title">Reverse Audio &amp; Voice Reverser</h1>
+        <p class="tool-desc">Play songs, MP4 video audio, iPhone Voice Memos, or your own live microphone recordings backwards instantly—with waveform preview, speed control, and lossless WAV export.</p>
       </div>
-      
-      <div class="btn-group">
-        <button class="btn-main" id="reverseBtn" onclick="processReversal()" disabled>Reverse Audio</button>
-        <button class="btn-secondary" id="downloadBtn" onclick="downloadReversed()" disabled>💾 Download Reversed</button>
+
+      <!-- 2 Mode Tabs -->
+      <div class="mode-tabs">
+        <button class="mode-tab active" id="tab-file" onclick="switchTab('file')">
+          <strong>📁 1. Reverse Audio, Song or Video File</strong>
+          <span>Drop MP3, WAV, M4A, OGG, or MP4 — preview backwards &amp; export WAV</span>
+        </button>
+        <button class="mode-tab" id="tab-mic" onclick="switchTab('mic')">
+          <strong>🎙️ 2. Reverse Voice Recorder &amp; Challenge</strong>
+          <span>Record your mic, auto-reverse instantly &amp; play the 2-step Singing Game</span>
+        </button>
       </div>
+
+      <!-- TAB 1: Reverse Audio / Song / Video File -->
+      <div class="panel-view active" id="panel-file">
+        <div class="stage-card">
+          <div class="upload-row">
+            <label class="file-drop" id="fileDropZone" for="audioFile">
+              <span class="dz-icon">📂</span>
+              <div>
+                <strong id="fileNameDisplay">Select or Drop Audio / Video File (MP3, WAV, M4A, MP4)</strong>
+                <span id="fileMetaSub">100% private in-browser reversal — extracts &amp; flips audio locally</span>
+              </div>
+              <input type="file" id="audioFile" accept="audio/*,video/*,.mp3,.wav,.m4a,.aac,.ogg,.flac,.mp4,.webm,.mov">
+            </label>
+
+            <button class="btn-demo" onclick="loadDemoClip()">
+              <span>🎵 Try Demo Clip</span>
+              <small>Hear Reverse Now</small>
+            </button>
+          </div>
+
+          <div class="wave-shell" id="fileWaveShell" onclick="seekWaveform(event)">
+            <canvas id="fileWaveCanvas"></canvas>
+            <span class="wave-badge-left" id="waveTimeLabel">00:00 / 00:00</span>
+            <span class="wave-badge-right" id="waveModeBadge">REVERSED PREVIEW</span>
+          </div>
+
+          <div class="controls-strip">
+            <div class="seg-group">
+              <span class="seg-label">Speed:</span>
+              <button class="seg-btn" data-spd="0.5" onclick="setPlaybackSpeed(0.5)">0.5x</button>
+              <button class="seg-btn" data-spd="0.75" onclick="setPlaybackSpeed(0.75)">0.75x</button>
+              <button class="seg-btn active" data-spd="1" onclick="setPlaybackSpeed(1)">1.0x</button>
+              <button class="seg-btn" data-spd="1.25" onclick="setPlaybackSpeed(1.25)">1.25x</button>
+              <button class="seg-btn" data-spd="1.5" onclick="setPlaybackSpeed(1.5)">1.5x</button>
+            </div>
+            <div class="seg-group">
+              <button class="seg-btn" id="loopBtn" onclick="toggleLoop()">🔁 Loop: OFF</button>
+            </div>
+          </div>
+
+          <div class="action-row">
+            <button class="btn-main" id="playRevBtn" onclick="playFileBuffer('reversed')" disabled>◀ Play Reversed</button>
+            <button class="btn-sec" id="playOrigBtn" onclick="playFileBuffer('original')" disabled>▶ Play Original</button>
+            <button class="btn-sec" id="stopFileBtn" onclick="stopActivePlayback()" disabled>⏹ Stop</button>
+            <button class="btn-sec green" id="downloadFileBtn" onclick="downloadReversedFile()" disabled>⬇️ Download Reversed (.WAV)</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: Reverse Voice Recorder & 2-Step Singing Challenge -->
+      <div class="panel-view" id="panel-mic">
+        <div class="stage-card">
+          <div class="controls-strip" style="margin-bottom:14px;">
+            <div class="seg-group">
+              <span class="seg-label">Challenge Speed:</span>
+              <button class="seg-btn" data-mspd="0.75" onclick="setPlaybackSpeed(0.75)">0.75x (Slow Practice)</button>
+              <button class="seg-btn active" data-mspd="1" onclick="setPlaybackSpeed(1)">1.0x (Normal)</button>
+              <button class="seg-btn" data-mspd="1.25" onclick="setPlaybackSpeed(1.25)">1.25x</button>
+            </div>
+            <div class="seg-group">
+              <button class="seg-btn" id="micLoopBtn" onclick="toggleLoop()">🔁 Loop: OFF</button>
+              <button class="seg-btn" onclick="stopActivePlayback()">⏹ Stop Audio</button>
+            </div>
+          </div>
+
+          <div class="challenge-grid">
+            <!-- Round 1: Record Original Phrase -> Auto Reverse -->
+            <div class="round-card" id="round1Card">
+              <span class="round-badge">Step 1 • Original Phrase</span>
+              <h3>🎙️ Record Your Voice or Song</h3>
+              <p>Say a phrase or sing a short line. Stop recording to hear it flipped backwards right away!</p>
+
+              <div class="mic-meter-wrap"><div class="mic-meter-fill" id="meter1"></div></div>
+              <div class="rec-timer" id="timer1">00:00</div>
+
+              <button class="btn-main" id="rec1Btn" style="width:100%;min-width:0;" onclick="toggleMicRecord(1)">🎙️ Record Voice</button>
+
+              <div class="mini-btn-row">
+                <button class="mini-btn primary" id="r1PlayRev" onclick="playRoundClip(1, 'reversed')" disabled>◀ Play Backwards</button>
+                <button class="mini-btn" id="r1PlayOrig" onclick="playRoundClip(1, 'original')" disabled>▶ Play Original</button>
+                <button class="mini-btn" id="r1Download" onclick="downloadRoundClip(1)" disabled>⬇️ Save WAV</button>
+              </div>
+            </div>
+
+            <!-- Round 2: Reverse Singing Challenge Attempt -->
+            <div class="round-card" id="round2Card">
+              <span class="round-badge r2">Step 2 • Singing Challenge</span>
+              <h3>🎤 Imitate the Backwards Sound</h3>
+              <p>Practice mimicking Step 1's backwards clip, then record yourself—we'll flip it forward to reveal the result!</p>
+
+              <div class="mic-meter-wrap"><div class="mic-meter-fill" id="meter2"></div></div>
+              <div class="rec-timer" id="timer2">00:00</div>
+
+              <button class="btn-sec pink" id="rec2Btn" style="width:100%;" onclick="toggleMicRecord(2)">🎤 Record Attempt #2</button>
+
+              <div class="mini-btn-row">
+                <button class="mini-btn pink" id="r2PlayRev" onclick="playRoundClip(2, 'reversed')" disabled>🎉 Hear Flipped Result</button>
+                <button class="mini-btn" id="r2PlayOrig" onclick="playRoundClip(2, 'original')" disabled>▶ Hear Raw Attempt</button>
+                <button class="mini-btn" id="r2Download" onclick="downloadRoundClip(2)" disabled>⬇️ Save WAV</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="status-banner" id="statusBanner">Select an MP3, WAV, M4A, or MP4 file—or click "Try Demo Clip"—to preview it backwards instantly. Switch to Tab 2 for the Reverse Voice Challenge!</div>
     </div>
   </main>
 
-  <!-- ردیف باکس‌های ویژگی کلیدی ابزار -->
+  <!-- Key Feature Cards -->
   <section class="features-row">
     <div class="feature-box">
       <span class="f-icon">🔄</span>
       <div>
-        <h4>Instant Array Flip</h4>
-        <p>Inverts millions of PCM stereo sample pointers across browser threads in under one second.</p>
+        <h4>Instant Audio &amp; Video Flip</h4>
+        <p>Reverses MP3, WAV, M4A, iPhone Voice Memos, and MP4 video audio tracks in under a second.</p>
+      </div>
+    </div>
+
+    <div class="feature-box">
+      <span class="f-icon">🎙️</span>
+      <div>
+        <h4>Reverse Voice Challenge</h4>
+        <p>Record directly from your mic, listen backwards at 0.75x, and test your backwards singing imitation.</p>
+      </div>
+    </div>
+
+    <div class="feature-box">
+      <span class="f-icon">📊</span>
+      <div>
+        <h4>Live Waveform Preview</h4>
+        <p>Compare Original vs. Reversed playback instantly with speed controls and Loop before downloading.</p>
       </div>
     </div>
 
     <div class="feature-box">
       <span class="f-icon">🔒</span>
       <div>
-        <h4>100% Client-Side</h4>
-        <p>Sound clips process entirely in local RAM; zero files are transmitted over the web.</p>
-      </div>
-    </div>
-
-    <div class="feature-box">
-      <span class="f-icon">💾</span>
-      <div>
-        <h4>Lossless WAV Export</h4>
-        <p>Generates uncompressed 16-bit PCM WAV master files ready for video editors and DAWs.</p>
-      </div>
-    </div>
-
-    <div class="feature-box">
-      <span class="f-icon">⚡</span>
-      <div>
-        <h4>Zero Generation Lag</h4>
-        <p>Immediate export generation without server render queues, timeouts, or watermarks.</p>
+        <h4>100% Local &amp; Private</h4>
+        <p>Everything runs inside browser RAM with zero server uploads and lossless 16-bit WAV export.</p>
       </div>
     </div>
   </section>
 
-  <!-- تصویر هوش مصنوعی با نام reverse-audio.jpg -->
+  <!-- Main Feature Image (Original filename preserved) -->
   <div class="feature-wrapper">
-    <img src="reverse-audio.jpg" alt="A swirling vortex visualization representing audio playing backward" class="feature-image">
+    <img src="reverse-audio.jpg" alt="Swirling audio waveform representing sound and voice playing backwards" class="feature-image">
   </div>
 
-  <!-- محتوای سئو و آموزشی به صورت بلوک‌ها و کارت‌های تفکیک‌شده بصری -->
+  <!-- Natural, Human-Written SEO Content -->
   <section class="content-container">
 
-    <!-- کارت معرفی تحلیلی -->
-    <div class="content-hero-card">
-      <h2>The Art and Science of Audio Inversion: From Magnetic Tape to Browser DSP</h2>
-      <p>Playing sound backwards—historically known as <em>backmasking</em>—has been one of the most transformative creative techniques in audio production since the mid-20th century. During the analog era of the 1960s, recording pioneers like The Beatles and Jimi Hendrix accidentally discovered backward audio by manually threading physical reel-to-reel magnetic tapes across playback heads in reverse. What resulted was an entirely new acoustic dimension: sharp percussive attacks transformed into gentle, swelling fade-ins, while vocal syllables melted into surreal, dreamlike phrases.</p>
-      <p style="margin-top: 12px;">In contemporary music genres—from modern trap and hip-hop to cinematic film scoring and ambient electronic music—audio reversal remains an essential sound design pillar. The <strong>MiMusic Reverse Audio Tool</strong> executes instantaneous, lossless sample inversion right inside your web browser. Utilizing high-performance client-side digital signal processing (DSP), our tool decodes, mirrors, and compiles backward audio streams without requiring heavy DAW software or external plugins.</p>
+    <!-- Quick Answer Box -->
+    <div class="quick-answer-box">
+      <div class="qa-badge">⚡ Quick Answer</div>
+      <h2>How to Reverse a Song, Video Audio, or Your Voice Online</h2>
+      <p>To reverse an existing file, select any <strong>MP3, WAV, M4A (iPhone Voice Memo), or MP4 video</strong> in <strong>Tab 1</strong>—your browser flips the audio backwards immediately so you can tap <strong>Play Reversed</strong>, slow it down to 0.75x, or click <strong>Download Reversed (.WAV)</strong>. Want to play the viral <strong>Reverse Voice / Singing Challenge</strong>? Switch to <strong>Tab 2</strong>, record a line on your mic, listen to it backwards, and record your imitation in Step 2 to hear how close you got!</p>
+      <ul class="qa-points">
+        <li>✅ <strong>MP4 Video Audio Ready:</strong> Drop an MP4 clip to reverse its audio (or extract full audio with our <a href="/video-to-audio/">Video to Audio Converter</a>)</li>
+        <li>✅ <strong>Instant Preview:</strong> Listen to Original vs. Reversed on the interactive waveform before saving</li>
+        <li>✅ <strong>2-Step Voice Game:</strong> Built-in Step 1 &amp; Step 2 recorder for backwards speech challenges</li>
+        <li>✅ <strong>Zero Uploads:</strong> Private in-browser Web Audio processing on iPhone, Android, Windows &amp; Mac</li>
+      </ul>
     </div>
 
-    <!-- کارت راهنمای گام‌به‌گام همراه تصویر -->
-    <div class="steps-container">
-      <h3>Step-by-Step Guide: How to Reverse Any Sound File</h3>
-      <p style="color: var(--text-muted); font-size: 1.02rem;">Follow these three quick steps to flip your audio files backward:</p>
+    <!-- Main Practical Explanation -->
+    <div class="content-hero-card">
+      <h2>From Classic Tape Backmasking to Viral Reverse Voice Challenges</h2>
+      <p>Reversing audio started in 1960s recording studios when artists like The Beatles and Jimi Hendrix physically threaded reel-to-reel tape backwards across playback heads. Turning sound backwards flips every acoustic rule upside down: sharp drum hits and piano chords become hypnotic swelling risers, and spoken sentences turn into surreal, otherworldly phrases.</p>
+      <p>Today, an online <strong>audio reverser</strong> is just as popular with content creators and friends playing the <strong>Reverse Singing Challenge</strong> as it is with beatmakers crafting cinematic cymbal swells and horror sound effects. Because our tool reverses uncompressed PCM samples locally inside your browser, you get instant playback, clean 0.5x–1.5x speed control, and studio-grade WAV exports with zero upload wait times.</p>
+    </div>
 
-      <img src="reverse-guide.jpg" alt="Step by step reverse audio tool guide" class="tutorial-image">
-      <p class="image-caption">Upload your audio file, click Reverse Audio, and download the lossless reversed WAV file.</p>
+    <!-- Step-by-Step Guide (Original image preserved) -->
+    <div class="steps-container">
+      <h3>How to Reverse Audio Files or Play the Reverse Voice Game</h3>
+      <p style="color: var(--text-muted); font-size: 1.01rem;">Follow these four quick steps on any smartphone or desktop browser:</p>
+
+      <img src="reverse-guide.jpg" alt="Step-by-step guide to reversing audio files and voice recordings online" class="tutorial-image">
+      <p class="image-caption">Upload an audio/video file or record your mic, preview Original vs. Reversed on the waveform, and save a lossless WAV.</p>
 
       <div class="step-cards-grid">
         <div class="step-card">
           <span class="step-badge">Step 1</span>
-          <h4>Select Audio File</h4>
-          <p>Tap the dashed file picker to load any audio recording from your phone or desktop, including MP3, WAV, AAC, or OGG tracks.</p>
+          <h4>Load File or Record Mic</h4>
+          <p>Drop an MP3, WAV, M4A, or MP4 into Tab 1—or tap <strong>Record Voice</strong> in Tab 2 to capture live speech or singing.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 2</span>
-          <h4>Initiate Inversion</h4>
-          <p>Tap "Reverse Audio". The status icon spins while the Web Audio engine mirrors the PCM buffer data in local device memory.</p>
+          <h4>Preview Backwards Live</h4>
+          <p>Tap <strong>Play Reversed</strong> immediately (no render queue) and click anywhere along the waveform to jump to a specific lyric or beat.</p>
         </div>
 
         <div class="step-card">
           <span class="step-badge">Step 3</span>
-          <h4>Download WAV Master</h4>
-          <p>Once processed, the "Download Reversed" button lights up. Tap it to download an uncompressed 16-bit PCM WAV file.</p>
+          <h4>Slow Down or Try Step 2</h4>
+          <p>Drop speed to <strong>0.75x</strong> and turn <strong>Loop ON</strong> to decode hidden backmasking or practice your Step 2 Reverse Singing imitation.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-badge">Step 4</span>
+          <h4>Export Lossless WAV</h4>
+          <p>Click <strong>Download Reversed (.WAV)</strong> to save an uncompressed file ready for CapCut, Premiere Pro, FL Studio, or sharing.</p>
         </div>
       </div>
     </div>
 
-    <!-- گرید موضوعی تخصصی دو ستونه -->
+    <!-- Creative Uses & App Shortcuts Table -->
+    <div class="guide-table-card">
+      <h3>📊 Quick Guide: Reverse Audio Workflows &amp; Editing App Shortcuts</h3>
+      <p class="sub">Whether you are reversing audio here or inside a desktop/mobile editor, here is the fastest path for each setup:</p>
+      <table class="guide-table">
+        <thead>
+          <tr>
+            <th>Use Case / App</th>
+            <th>Fastest Way to Reverse Audio</th>
+            <th>Pro Tip</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Reverse Singing Challenge</strong></td>
+            <td>Use <strong>Tab 2</strong> above (Step 1 Record &rarr; Step 2 Imitate)</td>
+            <td>Keep phrases short (2–4 seconds) and rehearse at 0.75x speed on Loop</td>
+          </tr>
+          <tr>
+            <td><strong>iPhone Voice Memos (M4A)</strong></td>
+            <td>Voice Memos &rarr; <em>&bull;&bull;&bull; &rarr; Save to Files</em> &rarr; Upload in Tab 1</td>
+            <td>Cut extra silence before or after flipping with our <a href="/audio-trimmer/">Audio Trimmer</a></td>
+          </tr>
+          <tr>
+            <td><strong>CapCut / TikTok Edits</strong></td>
+            <td>Drop your MP4 in Tab 1 &rarr; Download WAV &rarr; Import to CapCut</td>
+            <td>Works cleanly even when CapCut disables reverse on extracted audio clips</td>
+          </tr>
+          <tr>
+            <td><strong>Logic Pro / GarageBand</strong></td>
+            <td>Select Audio Region &rarr; <em>Region Inspector &rarr; More &rarr; Reverse</em></td>
+            <td>Bounce MIDI instruments to audio first before reversing reverb tails</td>
+          </tr>
+          <tr>
+            <td><strong>Premiere Pro / DaVinci Resolve</strong></td>
+            <td>Right-click clip &rarr; <em>Speed/Duration &rarr; Reverse Speed</em></td>
+            <td>Unlink video &amp; audio if you only want the soundtrack flipped backwards</td>
+          </tr>
+          <tr>
+            <td><strong>Audacity / FL Studio</strong></td>
+            <td>Audacity: <em>Effect &rarr; Special &rarr; Reverse</em> • FL: Sampler <em>Reverse</em> toggle</td>
+            <td>Combine reverse with pitch changes in our <a href="/pitch-shifter/">Pitch &amp; Tempo Shifter</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Four Practical Topic Cards -->
     <div class="topics-grid">
       <div class="topic-card">
-        <h3>🌀 Creative Production & Backmasking Techniques</h3>
-        <p>Reversing audio turns percussive transients into rising atmospheric risers. Sound designers frequently reverse crash cymbal hits to create dramatic whoosh transitions before beat drops. Similarly, adding heavy reverb to a vocal note, bouncing the track, and flipping it backward generates eerie, ghostly vocal tails favored in thriller movie trailers.</p>
+        <h3>🎤 How to Nail the Reverse Voice Challenge</h3>
+        <p>The secret to winning the viral <strong>Reverse Voice Game</strong> is listening phonetically—don't try to spell the word backwards in your head! Words like <em>"hello"</em> sound completely different backwards because vowel transitions and breath puffs reverse direction. Record a crisp 3-second clip in Tab 2, switch speed to <strong>0.75x</strong> with <strong>Loop ON</strong>, copy the exact strange syllables you hear into Step 2, and prepare to laugh when it flips forward. Want even wilder voice effects? Try our <a href="/voice-transformer/">Voice Transformer</a> next.</p>
       </div>
 
       <div class="topic-card">
-        <h3>🔬 Mathematical In-Memory PCM Reversal</h3>
-        <p>Standard 44.1 kHz digital audio stores 44,100 discrete amplitude measurements per second. Our tool isolates the left and right stereo channels in an uncompressed <code>AudioBuffer</code> and executes a symmetrical array loop: the sample at index <code>[length - 1 - i]</code> is written to index <code>[i]</code>, mirroring 15 million points in less than a second.</p>
+        <h3>🎬 Reversing MP4 Video Audio &amp; Sound Effects</h3>
+        <p>Need a quick backwards dialogue clip or reverse swell for a YouTube Short, TikTok edit, or horror game? Drop your MP4 or WebM video directly into Tab 1—your browser automatically pulls the audio stream, reverses it, and exports a clean 16-bit WAV without needing desktop converters. If you need just the normal extracted soundtrack first, use our <a href="/video-to-audio/">Video to Audio Extractor</a>, or shape bass and treble afterward in our <a href="/audio-equalizer/">10-Band Audio Equalizer</a>.</p>
+      </div>
+
+      <div class="topic-card">
+        <h3>🌀 Music Production: Reverse Risers &amp; Ghost Reverb</h3>
+        <p>Beatmakers use reverse audio constantly to glue transitions together. Flip a single crash cymbal or snare hit to create an instant tension-building riser right before a chorus drop. For the famous <em>"ghost vocal"</em> intro effect: record a single sung note with long reverb, reverse it here, trim the swelling tail in our <a href="/audio-trimmer/">Audio Trimmer</a>, and place it leading straight into the dry first word.</p>
+      </div>
+
+      <div class="topic-card">
+        <h3>👻 Why Does Reversed Speech Sound So Creepy?</h3>
+        <p>Real-world sounds obey gravity and friction: a clap, guitar pluck, or spoken syllable starts sharply and decays gently into silence. Playing audio in reverse defies physical intuition—silence builds backward into an abrupt cutoff, and human speech consonants flip into sucking, breathless swells. Your brain recognizes a human voice trying to speak, yet the physics feels impossible—which is why reversed audio is an instant shortcut for eerie movie sound design.</p>
       </div>
     </div>
 
-    <!-- باکس هایلایت تحلیلی حریم خصوصی و پردازش محلی -->
+    <!-- Privacy & Audio Tips Callout Box -->
     <div class="callout-box">
-      <h3>🔒 Local RAM Sandboxing: Studio Privacy Without Cloud Hazards</h3>
-      <p>Standard online file converters require uploading private vocal takes, proprietary song stems, or sensitive voice memos to external cloud servers. Beyond obvious bandwidth overhead, storing user media creates serious privacy liabilities:</p>
+      <h3>🔒 100% Private In-Browser Reversal (Zero Cloud Uploads)</h3>
+      <p>Unlike cloud audio converters that upload your private voice notes or unreleased song demos to remote servers:</p>
       <ul>
-        <li><strong>Zero Remote Uploads:</strong> Audio stays 100% inside your browser memory; no data packets leave your device.</li>
-        <li><strong>No File Resampling Artifacts:</strong> Generates studio-grade WAV files without introducing lossy MP3 compression noise.</li>
-        <li><strong>Zero Permanent Footprint:</strong> Closing your browser tab immediately destroys in-memory audio buffers.</li>
+        <li><strong>Local RAM Execution:</strong> Both file decoding and microphone recording stay strictly inside your browser's temporary memory—closing the tab wipes everything cleanly.</li>
+        <li><strong>Mic Instantly Released:</strong> In Tab 2, your microphone turns off the exact millisecond you tap Stop Recording. If your mic sounds quiet, check input gain first in our <a href="/mic-tester/">Online Mic Tester</a>.</li>
+        <li><strong>Lossless 16-Bit WAV Output:</strong> Reversing raw PCM samples preserves 100% of your original clarity with zero lossy MP3 re-encoding noise.</li>
       </ul>
     </div>
 
-    <!-- آکاردئون سوالات متداول -->
+    <!-- FAQ Accordion (9 Natural Questions matching Schema) -->
     <div class="faq-wrapper-card">
       <h2 style="font-size: 1.8rem; font-weight: 900; color: var(--text-dark); margin-bottom: 10px;">Frequently Asked Questions</h2>
       <div class="faq-container">
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How do you play the Reverse Voice / Reverse Singing Challenge game?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Open <strong>Tab 2 (Reverse Voice Recorder)</strong> above. In Step 1, record yourself singing or saying a short phrase—it automatically flips backwards when you stop. Listen to the backwards clip (turn on <strong>0.75x</strong> and <strong>Loop</strong> to memorize the sounds), then tap <strong>Record Attempt #2</strong> and mimic it out loud. Our tool flips Attempt #2 forward so you can hear how close your backwards singing sounds to the original!</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How can I reverse an iPhone Voice Memo or MP3 song on my phone?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>In Apple's Voice Memos app, tap the three dots (&bull;&bull;&bull;) next to your clip and pick <strong>Save to Files</strong>. Then tap the upload box in Tab 1 above, choose that saved M4A file (or any MP3/WAV), preview it backwards right away, and tap <strong>Download Reversed (.WAV)</strong>.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Can I reverse the audio from an MP4 video file online?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Select any standard <strong>MP4 or WebM</strong> video directly in Tab 1—your browser extracts the audio track locally, reverses it in memory, and lets you preview or download the reversed WAV file to drop back into CapCut, Premiere Pro, or DaVinci Resolve.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Why does reversed audio sound creepy or spooky?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Natural sounds have a fast attack and a gradual fade-out. Reversing audio flips those envelopes so quiet air swells into a sudden sharp stop—creating alien, backwards-breathing speech textures that human ears instantly find eerie.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How do you reverse audio in CapCut, Logic Pro, Premiere Pro, or Audacity?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>In <strong>CapCut</strong>, tap a clip and choose Reverse (or import the reversed WAV from here). In <strong>Logic Pro</strong>, open the Region Inspector &rarr; More &rarr; check <em>Reverse</em>. In <strong>Premiere Pro</strong>, right-click the clip &rarr; Speed/Duration &rarr; <em>Reverse Speed</em>. In <strong>Audacity</strong>, select the waveform &rarr; Effect &rarr; Special &rarr; <em>Reverse</em>.</p>
+          </div>
+        </div>
+
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
             <span>Does reversing audio reduce the original sound quality?</span>
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>Not at all. Our tool inverts raw uncompressed PCM sample points chronologically without applying lossy compression. The resulting reversed file is packaged as an uncompressed 16-bit WAV file, preserving 100% of the original acoustic fidelity.</p>
+            <p>Not at all. The tool flips uncompressed PCM sample values chronologically without lossy compression and exports a clean 16-bit WAV file that preserves full fidelity.</p>
           </div>
         </div>
 
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
-            <span>Are my uploaded songs or voice notes uploaded to your server?</span>
+            <span>Are my voice recordings or songs uploaded to a server?</span>
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>No. Every step of the decoding, reversal, and file generation pipeline executes locally on your device's hardware via HTML5 and Web Audio APIs. Your files never leave your computer or phone.</p>
+            <p>No. Every part of file decoding, microphone recording, reversal, and WAV export runs strictly inside your browser's local RAM. Nothing is sent over the internet.</p>
           </div>
         </div>
 
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
-            <span>Why is the downloaded file in WAV format?</span>
+            <span>Why does the tool export reversed audio in WAV format?</span>
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>WAV is the universally accepted uncompressed audio standard across all video editors (Premiere, Final Cut, CapCut) and music DAWs (FL Studio, Ableton, Logic). It ensures pristine sound quality without the compression artifacts of MP3 re-encoding.</p>
+            <p>WAV is an uncompressed master format supported universally by CapCut, Premiere Pro, DaVinci Resolve, FL Studio, Logic Pro, GarageBand, and every phone player without adding MP3 compression hiss.</p>
           </div>
         </div>
 
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
-            <span>Can I reverse audio files directly on my mobile phone?</span>
+            <span>Can I slow down or loop a reversed audio clip before downloading?</span>
             <span class="faq-icon">▼</span>
           </button>
           <div class="faq-answer">
-            <p>Yes. The tool is fully optimized for mobile touchscreens and works smoothly on mobile browsers such as Chrome, Safari, and Firefox on both Android and iOS devices.</p>
+            <p>Yes. Pick <strong>0.5x, 0.75x, 1.0x, 1.25x, or 1.5x</strong> speed and toggle <strong>Loop ON</strong> anytime. If you click Download Reversed (.WAV) while a custom speed is selected, the exported WAV reflects your selected speed automatically.</p>
           </div>
         </div>
+
       </div>
     </div>
 
   </section>
 
-  <!-- فوتر کریستالی با لوگوتایپ متحرک -->
+  <!-- Global Footer (Unified email info@mimusic.net, clean URLs without .html) -->
   <footer>
     <div class="footer-grid">
       <div class="footer-col">
@@ -695,28 +1350,31 @@
       <div class="footer-col">
         <h5>Popular Tools</h5>
         <ul>
-          <li><a href="/volume-booster/">Volume Booster</a></li>
-          <li><a href="/speaker-cleaner/">Speaker Cleaner</a></li>
+          <li><a href="/reverse-audio/" style="color: var(--accent); font-weight: 700;">Reverse Audio</a></li>
+          <li><a href="/audio-equalizer/">Audio Equalizer</a></li>
+          <li><a href="/audio-trimmer/">Audio Trimmer</a></li>
+          <li><a href="/pitch-shifter/">Pitch &amp; Tempo</a></li>
           <li><a href="/8d-audio/">8D Spatial Audio</a></li>
-          <li><a href="/pitch-shifter/">Pitch & Tempo</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h5>Analysis & Fixes</h5>
+        <h5>Analysis &amp; Fixes</h5>
         <ul>
-          <li><a href="/vocal-clarity/">Vocal Clarity</a></li>
+          <li><a href="/voice-transformer/">Voice Transformer</a></li>
           <li><a href="/video-to-audio/">Video to Audio</a></li>
-          <li><a href="/reverse-audio/" style="color: var(--accent);">Reverse Audio</a></li>
-          <li><a href="/decibel-meter/">Decibel Meter</a></li>
+          <li><a href="/mic-tester/">Mic Tester</a></li>
+          <li><a href="/bpm-tapper/">BPM &amp; Key Finder</a></li>
+          <li><a href="/volume-booster/">Volume Booster</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h5>Legal & Resources</h5>
+        <h5>Legal &amp; Resources</h5>
         <ul>
-          <li><a href="/privacy.html">Privacy Policy</a></li>
-          <li><a href="/terms.html">Terms of Service</a></li>
-          <li><a href="/contact.html">Contact Us</a></li>
-          <li><a href="/about.html">About Mi Music</a></li>
+          <li><a href="/blog/" style="color: var(--accent); font-weight: 700;">Blog Articles</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms of Service</a></li>
+          <li><a href="/contact">Contact Us</a></li>
+          <li><a href="/about">About Mi Music</a></li>
         </ul>
       </div>
     </div>
@@ -725,8 +1383,9 @@
     </div>
   </footer>
 
-  <!-- اسکریپت‌های منو و وارونگی صوتی -->
+  <!-- Client-Side Reverse Audio File Engine, 2-Step Mic Voice Challenge, Interactive Waveform & Lossless WAV Exporter -->
   <script>
+    // Mobile Menu & FAQ
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     const overlay = document.getElementById('overlay');
@@ -735,140 +1394,706 @@
       mobileMenu.classList.toggle('open');
       overlay.classList.toggle('active');
     }
-
     menuBtn.addEventListener('click', toggleMenu);
     overlay.addEventListener('click', toggleMenu);
+    function toggleFaq(button) { button.parentElement.classList.toggle('active'); }
 
-    function toggleFaq(button) {
-      const item = button.parentElement;
-      item.classList.toggle('active');
-    }
-
+    // Shared AudioContext & Playback State
     let audioCtx = null;
-    let originalAudioBuffer = null;
-    let reversedAudioBlob = null;
+    function getAudioCtx() {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    }
 
-    function handleFileSelect(event) {
-      const file = event.target.files[0];
-      if (file && file.type.startsWith('audio/')) {
-        document.getElementById('fileNameDisplay').textContent = "🎵 " + file.name;
-        document.getElementById('reverseBtn').disabled = false;
-        document.getElementById('downloadBtn').disabled = true;
-        
-        const reader = new FileReader();
-        reader.onload = function(e) {
-          const arrayBuffer = e.target.result;
-          if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-          audioCtx.decodeAudioData(arrayBuffer, function(decodedBuffer) {
-            originalAudioBuffer = decodedBuffer;
-          });
-        };
-        reader.readAsArrayBuffer(file);
+    let activeTab = 'file';
+    let playbackSpeed = 1.0;
+    let isLoopOn = false;
+
+    // Tab 1: File AudioBuffers
+    let fileOrigBuf = null;
+    let fileRevBuf = null;
+    let fileBaseName = 'reversed-audio';
+    let filePreviewMode = 'reversed'; // 'reversed' | 'original'
+    let fileWavePeaks = [];
+
+    // Active Playback Node Tracking
+    let activeSource = null;
+    let playStartCtxTime = 0;
+    let playOffsetSec = 0;
+    let playActiveBuf = null;
+    let playAnimId = null;
+
+    // Tab 2: 2-Step Mic Recorder & Challenge State
+    let micStream = null;
+    let mediaRecorder = null;
+    let micChunks = [];
+    let recordingRound = 0; // 0 = idle, 1 = Round 1, 2 = Round 2
+    let recStartMs = 0;
+    let recTimerId = null;
+    let micAnalyser = null;
+    let micMeterAnimId = null;
+    const roundBuffers = {
+      1: { orig: null, rev: null },
+      2: { orig: null, rev: null }
+    };
+
+    function setBanner(msg, isErr) {
+      const el = document.getElementById('statusBanner');
+      el.textContent = msg;
+      el.classList.toggle('error', !!isErr);
+    }
+
+    function fmtSec(sec) {
+      const s = Math.max(0, Math.floor(sec || 0));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+    }
+
+    function switchTab(tab) {
+      stopActivePlayback();
+      if (recordingRound !== 0) stopMicRecording();
+      activeTab = tab;
+
+      document.getElementById('tab-file').classList.toggle('active', tab === 'file');
+      document.getElementById('tab-mic').classList.toggle('active', tab === 'mic');
+      document.getElementById('panel-file').classList.toggle('active', tab === 'file');
+      document.getElementById('panel-mic').classList.toggle('active', tab === 'mic');
+
+      if (tab === 'file') {
+        drawFileWaveform(0);
+        setBanner(fileRevBuf
+          ? `Ready: "${fileBaseName}" — tap Play Reversed, Play Original, or Download Reversed (.WAV).`
+          : 'Select an MP3, WAV, M4A, or MP4 file—or click "Try Demo Clip"—to preview it backwards instantly.');
       } else {
-        alert("Please select a valid audio file.");
+        setBanner('🎙️ Tap "Record Voice" in Step 1 to record a short phrase or song line—it reverses automatically as soon as you stop!');
       }
     }
 
-    function reverseBuffer(buffer) {
-      const numberOfChannels = buffer.numberOfChannels;
-      const newBuffer = audioCtx.createBuffer(numberOfChannels, buffer.length, buffer.sampleRate);
-      for (let channel = 0; channel < numberOfChannels; channel++) {
-        const originalData = buffer.getChannelData(channel);
-        const newData = newBuffer.getChannelData(channel);
-        for (let i = 0; i < buffer.length; i++) {
-          newData[i] = originalData[buffer.length - 1 - i];
+    // Core Math: Reverse Every Channel of an AudioBuffer Cleanly in Local RAM
+    function reverseAudioBuffer(ctx, srcBuf) {
+      const numCh = srcBuf.numberOfChannels;
+      const len = srcBuf.length;
+      const out = ctx.createBuffer(numCh, len, srcBuf.sampleRate);
+      for (let c = 0; c < numCh; c++) {
+        const src = srcBuf.getChannelData(c);
+        const dst = out.getChannelData(c);
+        for (let i = 0; i < len; i++) {
+          dst[i] = src[len - 1 - i];
         }
       }
-      return newBuffer;
+      return out;
     }
 
-    function bufferToWave(abuffer, len) {
-      const numOfChan = abuffer.numberOfChannels;
-      const length = len * numOfChan * 2 + 44;
-      const buffer = new ArrayBuffer(length);
+    // Clean, Bug-Free 16-bit PCM WAV Encoder (Supports optional playback speed resampling)
+    function encodeBufferToWav(audioBuf, speedRate) {
+      const rate = speedRate || 1.0;
+      const numCh = Math.min(2, audioBuf.numberOfChannels);
+      const sr = audioBuf.sampleRate;
+      const srcLen = audioBuf.length;
+      const outLen = Math.max(1, Math.floor(srcLen / rate));
+
+      const blockAlign = numCh * 2;
+      const dataSize = outLen * blockAlign;
+      const buffer = new ArrayBuffer(44 + dataSize);
       const view = new DataView(buffer);
+
+      function writeStr(pos, str) {
+        for (let i = 0; i < str.length; i++) view.setUint8(pos + i, str.charCodeAt(i));
+      }
+
+      writeStr(0, 'RIFF');
+      view.setUint32(4, 36 + dataSize, true);
+      writeStr(8, 'WAVE');
+      writeStr(12, 'fmt ');
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true);
+      view.setUint16(22, numCh, true);
+      view.setUint32(24, sr, true);
+      view.setUint32(28, sr * blockAlign, true);
+      view.setUint16(32, blockAlign, true);
+      view.setUint16(34, 16, true);
+      writeStr(36, 'data');
+      view.setUint32(40, dataSize, true);
+
       const channels = [];
-      let offset = 0;
-      let pos = 0;
+      for (let c = 0; c < numCh; c++) channels.push(audioBuf.getChannelData(c));
 
-      function writeString(str) {
-        for (let i = 0; i < str.length; i++) {
-          view.setUint8(pos++, str.charCodeAt(i));
-        }
-      }
+      let pos = 44;
+      for (let i = 0; i < outLen; i++) {
+        const srcIdx = i * rate;
+        const i0 = Math.min(srcLen - 1, Math.floor(srcIdx));
+        const i1 = Math.min(srcLen - 1, i0 + 1);
+        const frac = srcIdx - i0;
 
-      function setUint16(data) {
-        view.setUint16(pos, data, true);
-        pos += 2;
-      }
-
-      function setUint32(data) {
-        view.setUint32(pos, data, true);
-        pos += 4;
-      }
-
-      writeString("RIFF");
-      setUint32(length - 8);
-      writeString("WAVE");
-
-      writeString("fmt ");
-      setUint32(16);
-      setUint16(1);
-      setUint16(numOfChan);
-      setUint32(abuffer.sampleRate);
-      setUint32(abuffer.sampleRate * 2 * numOfChan);
-      setUint16(numOfChan * 2);
-      setUint16(16);
-
-      writeString("data");
-      setUint32(length - pos - 4);
-
-      for (let i = 0; i < numOfChan; i++) {
-        channels.push(abuffer.getChannelData(i));
-      }
-
-      while (pos < length) {
-        for (let i = 0; i < numOfChan; i++) {
-          let sample = Math.max(-1, Math.min(1, channels[i][offset]));
-          sample = (0.5 + sample < 0 ? sample * 32768 : sample * 32767) | 0;
-          view.setInt16(pos, sample, true);
+        for (let c = 0; c < numCh; c++) {
+          const s = channels[c][i0] + (channels[c][i1] - channels[c][i0]) * frac;
+          const clamped = Math.max(-1, Math.min(1, s));
+          const intSample = clamped < 0 ? Math.round(clamped * 32768) : Math.round(clamped * 32767);
+          view.setInt16(pos, Math.max(-32768, Math.min(32767, intSample)), true);
           pos += 2;
         }
-        offset++;
       }
 
-      return new Blob([buffer], { type: "audio/wav" });
+      return new Blob([buffer], { type: 'audio/wav' });
     }
 
-    function processReversal() {
-      if (!originalAudioBuffer) return;
-      const btn = document.getElementById('reverseBtn');
-      const icon = document.getElementById('statusIcon');
-      btn.disabled = true;
-      btn.textContent = "Reversing...";
-      icon.classList.add('active');
-
-      setTimeout(() => {
-        const reversedBuffer = reverseBuffer(originalAudioBuffer);
-        const wavBlob = bufferToWave(reversedBuffer, reversedBuffer.length);
-        reversedAudioBlob = wavBlob;
-        
-        btn.textContent = "Audio Reversed!";
-        icon.classList.remove('active');
-        document.getElementById('downloadBtn').disabled = false;
-      }, 500);
-    }
-
-    function downloadReversed() {
-      if (!reversedAudioBlob) return;
-      const url = URL.createObjectURL(reversedAudioBlob);
+    function triggerDownload(blob, filename) {
+      const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.style.display = 'none';
       a.href = url;
-      a.download = "reversed_audio.wav";
+      a.download = filename;
       document.body.appendChild(a);
       a.click();
-      window.URL.revokeObjectURL(url);
+      // Delayed revoke so iOS Safari finishes initiating download reliably
+      setTimeout(() => {
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }, 2000);
+    }
+
+    // Playback Speed & Loop Controls
+    function setPlaybackSpeed(spd) {
+      playbackSpeed = spd;
+      document.querySelectorAll('[data-spd]').forEach(b => b.classList.toggle('active', parseFloat(b.dataset.spd) === spd));
+      document.querySelectorAll('[data-mspd]').forEach(b => b.classList.toggle('active', parseFloat(b.dataset.mspd) === spd));
+
+      if (activeSource && audioCtx) {
+        // Recalculate offset smoothly when changing speed live
+        const now = audioCtx.currentTime;
+        const prevRate = activeSource.playbackRate.value;
+        playOffsetSec = (playOffsetSec + (now - playStartCtxTime) * prevRate) % (playActiveBuf ? playActiveBuf.duration : 1);
+        playStartCtxTime = now;
+        activeSource.playbackRate.setValueAtTime(spd, now);
+      }
+    }
+
+    function toggleLoop() {
+      isLoopOn = !isLoopOn;
+      ['loopBtn', 'micLoopBtn'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.textContent = isLoopOn ? '🔁 Loop: ON' : '🔁 Loop: OFF';
+          el.classList.toggle('active', isLoopOn);
+        }
+      });
+      if (activeSource) activeSource.loop = isLoopOn;
+    }
+
+    function stopActivePlayback() {
+      if (activeSource) {
+        try {
+          activeSource.onended = null;
+          activeSource.stop();
+          activeSource.disconnect();
+        } catch (e) {}
+        activeSource = null;
+      }
+      if (playAnimId) {
+        cancelAnimationFrame(playAnimId);
+        playAnimId = null;
+      }
+      playActiveBuf = null;
+      const stopBtn = document.getElementById('stopFileBtn');
+      if (stopBtn) stopBtn.disabled = true;
+      if (fileRevBuf && activeTab === 'file') {
+        drawFileWaveform(0);
+        document.getElementById('waveTimeLabel').textContent = `00:00 / ${fmtSec(fileRevBuf.duration)}`;
+      }
+    }
+
+    function playBufferGeneric(buf, startSec, onTick, onFinish) {
+      stopActivePlayback();
+      if (!buf) return;
+      const ctx = getAudioCtx();
+
+      const src = ctx.createBufferSource();
+      src.buffer = buf;
+      src.playbackRate.value = playbackSpeed;
+      src.loop = isLoopOn;
+      src.connect(ctx.destination);
+
+      const safeStart = Math.max(0, Math.min(buf.duration - 0.01, startSec || 0));
+      playStartCtxTime = ctx.currentTime;
+      playOffsetSec = safeStart;
+      playActiveBuf = buf;
+      activeSource = src;
+
+      src.onended = () => {
+        if (activeSource === src) {
+          activeSource = null;
+          if (playAnimId) { cancelAnimationFrame(playAnimId); playAnimId = null; }
+          if (onFinish) onFinish();
+        }
+      };
+
+      src.start(0, safeStart);
+
+      if (onTick) {
+        const tick = () => {
+          if (activeSource !== src) return;
+          const elapsed = (ctx.currentTime - playStartCtxTime) * playbackSpeed;
+          const pos = isLoopOn ? ((playOffsetSec + elapsed) % buf.duration) : Math.min(buf.duration, playOffsetSec + elapsed);
+          onTick(pos, buf.duration);
+          playAnimId = requestAnimationFrame(tick);
+        };
+        playAnimId = requestAnimationFrame(tick);
+      }
+    }
+
+    // ==============================================
+    // TAB 1: Audio / Song / Video File Reverser
+    // ==============================================
+    const fileDropZone = document.getElementById('fileDropZone');
+    const audioFileInput = document.getElementById('audioFile');
+
+    fileDropZone.addEventListener('dragover', e => { e.preventDefault(); fileDropZone.classList.add('dragover'); });
+    fileDropZone.addEventListener('dragleave', () => fileDropZone.classList.remove('dragover'));
+    fileDropZone.addEventListener('drop', e => {
+      e.preventDefault();
+      fileDropZone.classList.remove('dragover');
+      if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+        decodeAndReverseFile(e.dataTransfer.files[0]);
+      }
+    });
+    audioFileInput.addEventListener('change', e => {
+      if (e.target.files && e.target.files[0]) {
+        decodeAndReverseFile(e.target.files[0]);
+      }
+    });
+
+    async function decodeAndReverseFile(file) {
+      stopActivePlayback();
+      document.getElementById('fileNameDisplay').textContent = `⏳ Decoding "${file.name}"...`;
+      document.getElementById('fileMetaSub').textContent = 'Decoding and flipping PCM samples locally in browser RAM...';
+      ['playRevBtn', 'playOrigBtn', 'downloadFileBtn', 'stopFileBtn'].forEach(id => {
+        document.getElementById(id).disabled = true;
+      });
+      setBanner(`⏳ Decoding "${file.name}" locally (zero upload)...`);
+
+      try {
+        const arrayBuf = await file.arrayBuffer();
+        const ctx = getAudioCtx();
+        const decoded = await ctx.decodeAudioData(arrayBuf.slice(0));
+
+        fileOrigBuf = decoded;
+        fileRevBuf = reverseAudioBuffer(ctx, decoded);
+        fileBaseName = file.name.replace(/\.[^/.]+$/, '') || 'audio';
+        filePreviewMode = 'reversed';
+
+        computeWavePeaks(fileRevBuf);
+        drawFileWaveform(0);
+        updateWaveBadges();
+
+        document.getElementById('fileNameDisplay').textContent = `🎵 ${file.name}`;
+        document.getElementById('fileMetaSub').textContent = `Ready! ${fmtSec(decoded.duration)} • ${(decoded.sampleRate / 1000).toFixed(1)} kHz • ${decoded.numberOfChannels === 1 ? 'Mono' : 'Stereo'}`;
+        document.getElementById('waveTimeLabel').textContent = `00:00 / ${fmtSec(decoded.duration)}`;
+
+        document.getElementById('playRevBtn').disabled = false;
+        document.getElementById('playOrigBtn').disabled = false;
+        document.getElementById('downloadFileBtn').disabled = false;
+
+        setBanner(`✅ Reversed "${file.name}" cleanly in local memory! Tap "Play Reversed" to preview or "Download Reversed (.WAV)" to save.`);
+      } catch (err) {
+        console.error('File decode error:', err);
+        document.getElementById('fileNameDisplay').textContent = 'Select or Drop Audio / Video File (MP3, WAV, M4A, MP4)';
+        document.getElementById('fileMetaSub').textContent = 'Could not decode that file format — try MP3, WAV, M4A, or standard MP4';
+        setBanner('❌ Unable to decode that file in your browser. Try a standard MP3, WAV, M4A, or MP4 file—or use Tab 2 to record directly.', true);
+      }
+    }
+
+    // Built-in Demo Clip (Crisp Descending Piano/Pluck Melody + Cymbal Crash -> Sounds Magical Reversed!)
+    function loadDemoClip() {
+      stopActivePlayback();
+      const ctx = getAudioCtx();
+      const sr = ctx.sampleRate || 44100;
+      const dur = 3.2;
+      const len = Math.floor(sr * dur);
+      const buf = ctx.createBuffer(2, len, sr);
+      const chL = buf.getChannelData(0);
+      const chR = buf.getChannelData(1);
+
+      const notes = [
+        { t: 0.05, f: 523.25 }, // C5
+        { t: 0.48, f: 659.25 }, // E5
+        { t: 0.92, f: 783.99 }, // G5
+        { t: 1.38, f: 1046.50 }, // C6
+        { t: 1.95, f: 440.00 }  // A4 chord bloom
+      ];
+
+      let seed = 42;
+      function rand() { seed = (seed * 16807) % 2147483647; return (seed / 1073741823.5) - 1; }
+      let hp = 0, prevN = 0;
+
+      for (let i = 0; i < len; i++) {
+        const t = i / sr;
+        let sL = 0, sR = 0;
+
+        for (let n = 0; n < notes.length; n++) {
+          const dt = t - notes[n].t;
+          if (dt >= 0) {
+            const env = Math.min(1, dt / 0.008) * Math.exp(-dt * 3.1);
+            const f = notes[n].f;
+            const tone = (Math.sin(2 * Math.PI * f * dt) * 0.65 + Math.sin(2 * Math.PI * f * 2 * dt) * 0.25 + Math.sin(2 * Math.PI * f * 3 * dt) * 0.1) * env * 0.32;
+            sL += tone * (n % 2 === 0 ? 1.0 : 0.72);
+            sR += tone * (n % 2 === 0 ? 0.72 : 1.0);
+          }
+        }
+
+        // Sharp cymbal crash at t = 1.95s (becomes a classic cinematic riser when reversed!)
+        if (t >= 1.95) {
+          const ct = t - 1.95;
+          const r = rand();
+          hp = 0.88 * (hp + r - prevN);
+          prevN = r;
+          const cym = hp * Math.min(1, ct / 0.004) * Math.exp(-ct * 2.2) * 0.26;
+          sL += cym;
+          sR += cym * 0.92;
+        }
+
+        chL[i] = Math.max(-0.92, Math.min(0.92, sL));
+        chR[i] = Math.max(-0.92, Math.min(0.92, sR));
+      }
+
+      fileOrigBuf = buf;
+      fileRevBuf = reverseAudioBuffer(ctx, buf);
+      fileBaseName = 'mimusic-demo-melody';
+      filePreviewMode = 'reversed';
+
+      computeWavePeaks(fileRevBuf);
+      updateWaveBadges();
+
+      document.getElementById('fileNameDisplay').textContent = '🎵 Demo Melody + Cymbal Riser (3.2s)';
+      document.getElementById('fileMetaSub').textContent = 'Compare Play Original vs. Play Reversed to hear the cymbal turn into a swelling riser!';
+      document.getElementById('playRevBtn').disabled = false;
+      document.getElementById('playOrigBtn').disabled = false;
+      document.getElementById('downloadFileBtn').disabled = false;
+
+      playFileBuffer('reversed');
+    }
+
+    function updateWaveBadges() {
+      const badge = document.getElementById('waveModeBadge');
+      if (filePreviewMode === 'reversed') {
+        badge.textContent = '◀ REVERSED PREVIEW';
+        badge.classList.remove('orig');
+      } else {
+        badge.textContent = '▶ ORIGINAL PREVIEW';
+        badge.classList.add('orig');
+      }
+    }
+
+    function computeWavePeaks(buf) {
+      const bars = 120;
+      const data = buf.getChannelData(0);
+      const step = Math.max(1, Math.floor(data.length / bars));
+      const peaks = [];
+      for (let b = 0; b < bars; b++) {
+        let max = 0;
+        const start = b * step;
+        const end = Math.min(data.length, start + step);
+        for (let i = start; i < end; i++) {
+          const a = Math.abs(data[i]);
+          if (a > max) max = a;
+        }
+        peaks.push(max);
+      }
+      fileWavePeaks = peaks;
+    }
+
+    function drawFileWaveform(progressRatio) {
+      const canvas = document.getElementById('fileWaveCanvas');
+      if (!canvas) return;
+      const shell = canvas.parentElement;
+      const w = shell.clientWidth || 640;
+      const h = shell.clientHeight || 118;
+      const dpr = window.devicePixelRatio || 1;
+      if (canvas.width !== w * dpr || canvas.height !== h * dpr) {
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+      }
+
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.fillStyle = '#0f172a';
+      ctx.fillRect(0, 0, w, h);
+
+      const midY = h / 2;
+      ctx.beginPath();
+      ctx.moveTo(0, midY);
+      ctx.lineTo(w, midY);
+      ctx.strokeStyle = 'rgba(148, 163, 184, 0.22)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+
+      if (!fileWavePeaks.length) {
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = '700 13px -apple-system, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('Load an audio/video file or click "Try Demo Clip" to view waveform', w / 2, midY + 5);
+        return;
+      }
+
+      const bars = fileWavePeaks.length;
+      const slotW = w / bars;
+      const barW = Math.max(2, slotW - 2);
+      const activeColor = filePreviewMode === 'reversed' ? '#ec4899' : '#38bdf8';
+      const idleColor = filePreviewMode === 'reversed' ? 'rgba(236, 72, 153, 0.38)' : 'rgba(56, 189, 248, 0.38)';
+      const progX = Math.max(0, Math.min(1, progressRatio || 0)) * w;
+
+      for (let i = 0; i < bars; i++) {
+        const x = i * slotW + 1;
+        const barH = Math.max(4, fileWavePeaks[i] * (h * 0.78));
+        ctx.fillStyle = x <= progX ? activeColor : idleColor;
+        ctx.fillRect(x, midY - barH / 2, barW, barH);
+      }
+
+      if (progressRatio > 0 && progressRatio < 1) {
+        ctx.beginPath();
+        ctx.moveTo(progX, 0);
+        ctx.lineTo(progX, h);
+        ctx.strokeStyle = '#ffffff';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      }
+    }
+    drawFileWaveform(0);
+    window.addEventListener('resize', () => {
+      if (activeTab === 'file') drawFileWaveform(0);
+    });
+
+    function playFileBuffer(mode, startAtSec) {
+      const targetBuf = mode === 'reversed' ? fileRevBuf : fileOrigBuf;
+      if (!targetBuf) return;
+
+      filePreviewMode = mode;
+      computeWavePeaks(targetBuf);
+      updateWaveBadges();
+      document.getElementById('stopFileBtn').disabled = false;
+
+      setBanner(mode === 'reversed'
+        ? `◀ Playing REVERSED audio at ${playbackSpeed}x speed${isLoopOn ? ' (Loop ON)' : ''}... Click anywhere on the waveform to seek.`
+        : `▶ Playing ORIGINAL forward audio at ${playbackSpeed}x speed for comparison.`);
+
+      playBufferGeneric(
+        targetBuf,
+        startAtSec || 0,
+        (pos, dur) => {
+          drawFileWaveform(pos / dur);
+          document.getElementById('waveTimeLabel').textContent = `${fmtSec(pos)} / ${fmtSec(dur)}`;
+        },
+        () => {
+          document.getElementById('stopFileBtn').disabled = true;
+          drawFileWaveform(0);
+          document.getElementById('waveTimeLabel').textContent = `00:00 / ${fmtSec(targetBuf.duration)}`;
+        }
+      );
+    }
+
+    function seekWaveform(e) {
+      const targetBuf = filePreviewMode === 'reversed' ? fileRevBuf : fileOrigBuf;
+      if (!targetBuf) return;
+      const rect = e.currentTarget.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(0.99, (e.clientX - rect.left) / rect.width));
+      playFileBuffer(filePreviewMode, ratio * targetBuf.duration);
+    }
+
+    function downloadReversedFile() {
+      if (!fileRevBuf) return;
+      const btn = document.getElementById('downloadFileBtn');
+      btn.disabled = true;
+      btn.textContent = '⏳ Building WAV...';
+
+      setTimeout(() => {
+        try {
+          const blob = encodeBufferToWav(fileRevBuf, playbackSpeed);
+          const speedSuffix = playbackSpeed !== 1 ? `-${playbackSpeed}x` : '';
+          triggerDownload(blob, `${fileBaseName}-reversed${speedSuffix}.wav`);
+          setBanner(`✅ Downloaded "${fileBaseName}-reversed${speedSuffix}.wav" (lossless 16-bit WAV)!`);
+        } catch (err) {
+          setBanner('❌ Could not export WAV file on this device.', true);
+        } finally {
+          btn.disabled = false;
+          btn.textContent = '⬇️ Download Reversed (.WAV)';
+        }
+      }, 30);
+    }
+
+    // ==============================================
+    // TAB 2: Reverse Voice Recorder & 2-Step Challenge
+    // ==============================================
+    function pickSupportedRecorderMime() {
+      if (typeof MediaRecorder === 'undefined') return '';
+      const candidates = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg;codecs=opus'];
+      for (const m of candidates) {
+        if (MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(m)) return m;
+      }
+      return '';
+    }
+
+    async function toggleMicRecord(roundNum) {
+      if (recordingRound === roundNum) {
+        stopMicRecording();
+        return;
+      }
+      if (recordingRound !== 0) {
+        stopMicRecording();
+      }
+      stopActivePlayback();
+
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        setBanner('❌ Microphone recording is not supported in this browser. Try Safari or Chrome over HTTPS.', true);
+        return;
+      }
+
+      try {
+        const ctx = getAudioCtx();
+        micStream = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
+
+        // Live Mic Level Meter
+        const micSrc = ctx.createMediaStreamSource(micStream);
+        micAnalyser = ctx.createAnalyser();
+        micAnalyser.fftSize = 256;
+        micSrc.connect(micAnalyser);
+        const meterBuf = new Uint8Array(micAnalyser.frequencyBinCount);
+        const meterEl = document.getElementById('meter' + roundNum);
+
+        const updateMeter = () => {
+          if (recordingRound !== roundNum || !micAnalyser) return;
+          micAnalyser.getByteTimeDomainData(meterBuf);
+          let peak = 0;
+          for (let i = 0; i < meterBuf.length; i++) {
+            const v = Math.abs(meterBuf[i] - 128) / 128;
+            if (v > peak) peak = v;
+          }
+          if (meterEl) meterEl.style.width = `${Math.min(100, Math.round(peak * 165))}%`;
+          micMeterAnimId = requestAnimationFrame(updateMeter);
+        };
+
+        const mimeType = pickSupportedRecorderMime();
+        mediaRecorder = mimeType ? new MediaRecorder(micStream, { mimeType }) : new MediaRecorder(micStream);
+        micChunks = [];
+        recordingRound = roundNum;
+
+        mediaRecorder.ondataavailable = e => {
+          if (e.data && e.data.size > 0) micChunks.push(e.data);
+        };
+
+        mediaRecorder.onstop = async () => {
+          const finishedRound = roundNum;
+          releaseMicHardware();
+
+          try {
+            const rawBlob = new Blob(micChunks, { type: mimeType || 'audio/webm' });
+            const arrayBuf = await rawBlob.arrayBuffer();
+            const decoded = await ctx.decodeAudioData(arrayBuf.slice(0));
+            const reversed = reverseAudioBuffer(ctx, decoded);
+
+            roundBuffers[finishedRound].orig = decoded;
+            roundBuffers[finishedRound].rev = reversed;
+
+            document.getElementById(`round${finishedRound}Card`).classList.add('ready');
+            document.getElementById(`r${finishedRound}PlayRev`).disabled = false;
+            document.getElementById(`r${finishedRound}PlayOrig`).disabled = false;
+            document.getElementById(`r${finishedRound}Download`).disabled = false;
+
+            if (finishedRound === 1) {
+              setBanner('🎉 Step 1 reversed automatically! Playing your voice backwards now—listen closely, then try Step 2!');
+            } else {
+              setBanner('🎉 Step 2 flipped forward! Hear how close your backwards imitation came to your Step 1 original!');
+            }
+            playRoundClip(finishedRound, 'reversed');
+          } catch (decodeErr) {
+            console.error('Mic decode error:', decodeErr);
+            setBanner('⚠️ Recording was too short or could not be decoded. Speak for at least 1–2 seconds and try again.', true);
+          }
+        };
+
+        mediaRecorder.start();
+        recStartMs = performance.now();
+        updateMeter();
+
+        const btn = document.getElementById(`rec${roundNum}Btn`);
+        btn.textContent = '⏹ Stop & Auto-Reverse';
+        btn.classList.add('rec-active');
+
+        const timerEl = document.getElementById(`timer${roundNum}`);
+        timerEl.textContent = '00:00';
+        recTimerId = setInterval(() => {
+          const sec = (performance.now() - recStartMs) / 1000;
+          timerEl.textContent = fmtSec(sec);
+          // Safety cap at 60 seconds for smooth mobile RAM usage
+          if (sec >= 60) stopMicRecording();
+        }, 200);
+
+        setBanner(roundNum === 1
+          ? '🔴 Recording Step 1... Say a short phrase or sing a line, then tap Stop to flip it backwards!'
+          : '🔴 Recording Step 2... Imitate the backwards sounds from Step 1, then tap Stop to flip it right-side up!');
+      } catch (err) {
+        releaseMicHardware();
+        setBanner('❌ Microphone permission denied. Allow microphone access in your browser address bar to use the Voice Reverser.', true);
+      }
+    }
+
+    function stopMicRecording() {
+      if (mediaRecorder && mediaRecorder.state === 'recording') {
+        try { mediaRecorder.stop(); } catch (e) {}
+      } else {
+        releaseMicHardware();
+      }
+    }
+
+    function releaseMicHardware() {
+      const prevRound = recordingRound;
+      recordingRound = 0;
+      if (recTimerId) { clearInterval(recTimerId); recTimerId = null; }
+      if (micMeterAnimId) { cancelAnimationFrame(micMeterAnimId); micMeterAnimId = null; }
+      if (micStream) {
+        micStream.getTracks().forEach(t => t.stop());
+        micStream = null;
+      }
+      micAnalyser = null;
+
+      [1, 2].forEach(r => {
+        const m = document.getElementById('meter' + r);
+        if (m) m.style.width = '0%';
+      });
+
+      const b1 = document.getElementById('rec1Btn');
+      const b2 = document.getElementById('rec2Btn');
+      if (b1) { b1.textContent = prevRound === 1 ? '🎙️ Re-Record Voice' : (roundBuffers[1].rev ? '🎙️ Re-Record Voice' : '🎙️ Record Voice'); b1.classList.remove('rec-active'); }
+      if (b2) { b2.textContent = prevRound === 2 ? '🎤 Re-Record Attempt #2' : (roundBuffers[2].rev ? '🎤 Re-Record Attempt #2' : '🎤 Record Attempt #2'); b2.classList.remove('rec-active'); }
+    }
+
+    function playRoundClip(roundNum, which) {
+      const entry = roundBuffers[roundNum];
+      const buf = which === 'reversed' ? entry.rev : entry.orig;
+      if (!buf) return;
+
+      if (roundNum === 1) {
+        setBanner(which === 'reversed'
+          ? `◀ Playing Step 1 BACKWARDS (${playbackSpeed}x${isLoopOn ? ', Looping' : ''}) — memorize the syllables for Step 2!`
+          : `▶ Playing Step 1 ORIGINAL recording (${playbackSpeed}x).`);
+      } else {
+        setBanner(which === 'reversed'
+          ? `🎉 Playing Step 2 FLIPPED FORWARD (${playbackSpeed}x) — compare it to Step 1's Original!`
+          : `▶ Playing your raw Step 2 backwards imitation (${playbackSpeed}x).`);
+      }
+
+      playBufferGeneric(buf, 0, null, null);
+    }
+
+    function downloadRoundClip(roundNum) {
+      const buf = roundBuffers[roundNum].rev;
+      if (!buf) return;
+      const blob = encodeBufferToWav(buf, playbackSpeed);
+      const name = roundNum === 1 ? 'mimusic-voice-reversed.wav' : 'mimusic-reverse-challenge-result.wav';
+      triggerDownload(blob, name);
+      setBanner(`✅ Downloaded "${name}" (lossless 16-bit WAV)!`);
     }
   </script>
 </body>
